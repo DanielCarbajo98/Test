@@ -1,5 +1,5 @@
 {
- "generated_at": 1795893957,
+ "generated_at": 1795896056,
  "days": 30,
  "version": "0a8077c0df43",
  "crypto": {
@@ -7,25 +7,25 @@
    "mode": "paper",
    "strategy": "ml v1 (cerebro)",
    "paused": false,
-   "equity": 9151.57386533343,
-   "cash": 9012.127959672149,
+   "equity": 9138.881506423266,
+   "cash": 8845.549930257148,
    "start_equity": 10000.0,
-   "daily_pnl": -98.26609699784862,
+   "daily_pnl": -118.09412641284862,
    "risk_off": "",
    "last_scan": {
-    "ts": 1795893820,
+    "ts": 1795895910,
     "discovered": 200,
-    "with_data": 198,
-    "prefilter": 12,
+    "with_data": 200,
+    "prefilter": 13,
     "analyzed": 8,
-    "signals": 0,
+    "signals": 1,
     "rejected": {
-     "liquidez": 103,
-     "volumen": 152,
-     "pocas": 113,
-     "dex": 23,
-     "edad": 67,
-     "sin": 3,
+     "liquidez": 110,
+     "edad": 62,
+     "dex": 25,
+     "volumen": 149,
+     "pocas": 101,
+     "sin": 6,
      "FDV": 3
     },
     "filters": {
@@ -35,21 +35,21 @@
      "max_age_h": 2160.0,
      "relaxed": true
     },
-    "queue": 4
+    "queue": 5
    },
    "interval": 20,
    "joint": {
-    "cash": 2593.963084672149,
-    "equity": 9063.189147124036,
+    "cash": 2427.385055257148,
+    "equity": 9050.496788213872,
     "stocks_invested_usd": 6300.576,
     "stocks_pnl_usd": -88.38471820939431,
-    "crypto_equity": 9151.57386533343,
-    "crypto_cash": 9012.127959672149,
+    "crypto_equity": 9138.881506423266,
+    "crypto_cash": 8845.549930257148,
     "usd_per_eur": 1.09385
    },
-   "heat_pct": 0.3
+   "heat_pct": 0.8
   },
-  "open_positions": 2,
+  "open_positions": 4,
   "closed_last_days": [
    {
     "symbol": "BOOBS",
@@ -812,12 +812,23 @@
     "reasons": [
      "candado de beneficio (+11.7%, máximo +23%)"
     ]
+   },
+   {
+    "symbol": "SI",
+    "opened": "2026-11-28T19:33:03+00:00",
+    "closed": "2026-11-28T19:47:27+00:00",
+    "ret": -0.2693927455508762,
+    "cost": 73.61,
+    "got": 53.78,
+    "reasons": [
+     "stop loss -25.7%"
+    ]
    }
   ],
   "closed_stats": {
-   "n": 69,
-   "win_rate": 37.7,
-   "avg_ret_pct": -8.32
+   "n": 70,
+   "win_rate": 37.1,
+   "avg_ret_pct": -8.59
   }
  },
  "crypto_brain": {
@@ -894,9 +905,9 @@
    "promoted_at": 1795727038
   },
   "reality": {
-   "n": 24,
-   "expectancy": -7.99,
-   "win_rate": 41.7,
+   "n": 25,
+   "expectancy": -8.75,
+   "win_rate": 40.0,
    "expected": 8.69,
    "by_exit": {
     "time": {
@@ -908,8 +919,8 @@
      "avg": 14.9
     },
     "stop": {
-     "n": 10,
-     "avg": -29.7
+     "n": 11,
+     "avg": -29.4
     }
    }
   },
@@ -918,76 +929,8 @@
    "samples": 3000,
    "pools": 60
   },
-  "updated_at": 1795892172,
+  "updated_at": 1795895794,
   "history": [
-   {
-    "ts": 1795814405,
-    "decision": "defensivo",
-    "version": 1,
-    "best": "ml",
-    "best_score": -4.01,
-    "samples": 15227,
-    "pools": 283,
-    "mode": "rápido",
-    "champion": "ml",
-    "champion_exp": 11.08,
-    "candidates": [
-     {
-      "s": "momentum",
-      "e": -5.54,
-      "n": 17
-     },
-     {
-      "s": "dip",
-      "e": -14.33,
-      "n": 4
-     },
-     {
-      "s": "breakout",
-      "e": -16.33,
-      "n": 3
-     },
-     {
-      "s": "ml",
-      "e": 2.98,
-      "n": 27
-     }
-    ]
-   },
-   {
-    "ts": 1795816213,
-    "decision": "defensivo",
-    "version": 1,
-    "best": "ml",
-    "best_score": -4.01,
-    "samples": 15227,
-    "pools": 283,
-    "mode": "rápido",
-    "champion": "ml",
-    "champion_exp": 11.08,
-    "candidates": [
-     {
-      "s": "momentum",
-      "e": -5.54,
-      "n": 17
-     },
-     {
-      "s": "dip",
-      "e": -14.33,
-      "n": 4
-     },
-     {
-      "s": "breakout",
-      "e": -16.33,
-      "n": 3
-     },
-     {
-      "s": "ml",
-      "e": 2.98,
-      "n": 27
-     }
-    ]
-   },
    {
     "ts": 1795818022,
     "decision": "defensivo",
@@ -1924,6 +1867,74 @@
       "n": 5
      }
     ]
+   },
+   {
+    "ts": 1795893987,
+    "decision": "defensivo",
+    "version": 1,
+    "best": "ml",
+    "best_score": -14.14,
+    "samples": 15227,
+    "pools": 283,
+    "mode": "rápido",
+    "champion": "ml",
+    "champion_exp": 11.08,
+    "candidates": [
+     {
+      "s": "momentum",
+      "e": -17.69,
+      "n": 9
+     },
+     {
+      "s": "dip",
+      "e": -19.84,
+      "n": 4
+     },
+     {
+      "s": "breakout",
+      "e": -14.8,
+      "n": 5
+     },
+     {
+      "s": "ml",
+      "e": -9.1,
+      "n": 48
+     }
+    ]
+   },
+   {
+    "ts": 1795895795,
+    "decision": "defensivo",
+    "version": 1,
+    "best": "ml",
+    "best_score": -14.14,
+    "samples": 15227,
+    "pools": 283,
+    "mode": "rápido",
+    "champion": "ml",
+    "champion_exp": 11.08,
+    "candidates": [
+     {
+      "s": "momentum",
+      "e": -17.69,
+      "n": 9
+     },
+     {
+      "s": "dip",
+      "e": -19.84,
+      "n": 4
+     },
+     {
+      "s": "breakout",
+      "e": -14.8,
+      "n": 5
+     },
+     {
+      "s": "ml",
+      "e": -9.1,
+      "n": 48
+     }
+    ]
    }
   ]
  },
@@ -1934,7 +1945,7 @@
    "broker": "XTB",
    "broker_note": "0 € hasta 100.000 €/mes; 0,5 % de cambio de divisa fuera del euro; 10 €/mes tras 1 año sin operar",
    "capital": 10000.0,
-   "cash": 2371.41,
+   "cash": 2219.12,
    "equity": 2697.02,
    "ret_pct": -73.03,
    "history": [
@@ -2741,6 +2752,14 @@
     [
      1795893377,
      2697.02
+    ],
+    [
+     1795894449,
+     2697.02
+    ],
+    [
+     1795895527,
+     2697.02
     ]
    ],
    "open": 29,
@@ -2758,8 +2777,8 @@
    "joint": true
   },
   "universe": 471,
-  "ts": 1795893377,
-  "live_ts": 1795893936,
+  "ts": 1795895527,
+  "live_ts": 1795896024,
   "committed_eur": 5760.0,
   "market_up": false,
   "closed": [
@@ -3788,14 +3807,14 @@
     "mean_pct": -16.66
    },
    "copia": {
-    "equity": 1428.68,
-    "pnl": 428.68,
-    "open": 24,
-    "closed": 148,
-    "win_rate": 35.1,
+    "equity": 1478.8,
+    "pnl": 478.8,
+    "open": 25,
+    "closed": 151,
+    "win_rate": 34.4,
     "best_x": 19.94,
     "worst_pct": -100.0,
-    "mean_pct": 14.02
+    "mean_pct": 12.4
    }
   },
   "closed": {
@@ -5782,75 +5801,6 @@
     }
    ],
    "copia": [
-    {
-     "pair": "F99AdMksAhPxvRX5556UdKsihKu7qZZ91EZfYVApkbwi",
-     "mint": "E6k59N3sarjWEmTpfUpMz3MbuoVJFRCmbGq6PM8YcgrL",
-     "name": "穗穗与羊",
-     "source": "copia",
-     "wallet": "Fn9n3ftUzjhcmoLwXbTqJdATzamCp3xPEu4LmLSS8ELr",
-     "entry": 1.5110100000000001e-05,
-     "qty": 661808.9886896843,
-     "cost_usd": 10.0,
-     "got_usd": 0.003964070390004037,
-     "ts": 1795630173,
-     "half": false,
-     "peak": 1.0,
-     "last": 6.175e-09,
-     "stop": 0.5,
-     "trail": 0.4,
-     "hours": 24,
-     "missing_since": null,
-     "exit": 6.175e-09,
-     "exit_ts": 1795630713,
-     "reason": "stop −50 %",
-     "ret": -0.9996035929609995
-    },
-    {
-     "pair": "VFNkqPcG3fzsFpKY7s9GzzMgM8EDYL1YT6wLLMpfgCK",
-     "mint": "AthyqxiUfwJ4BZLCTd3Sc6yL9w99ZveNuAEvU91pZqQA",
-     "name": "英伟达",
-     "source": "copia",
-     "wallet": "Fn9n3ftUzjhcmoLwXbTqJdATzamCp3xPEu4LmLSS8ELr",
-     "entry": 1.47599e-05,
-     "qty": 677511.3652531521,
-     "cost_usd": 10.0,
-     "got_usd": 3.0467144086342048e-05,
-     "ts": 1795630773,
-     "half": false,
-     "peak": 1.0,
-     "last": 4.636e-11,
-     "stop": 0.5,
-     "trail": 0.4,
-     "hours": 24,
-     "missing_since": null,
-     "exit": 4.636e-11,
-     "exit_ts": 1795631133,
-     "reason": "stop −50 %",
-     "ret": -0.9999969532855914
-    },
-    {
-     "pair": "591YTNkrjpQFpQ3X9G1CRrk5JQw6NBRfP7rrVYp9VQMM",
-     "mint": "g7Stw2wWMTTDa4aGpuwBTDkbyL77Uc8a2iUK7q7pump",
-     "name": "FOMO",
-     "source": "copia",
-     "wallet": "Fn9n3ftUzjhcmoLwXbTqJdATzamCp3xPEu4LmLSS8ELr",
-     "entry": 3.37119e-05,
-     "qty": 148315.57995841233,
-     "cost_usd": 10.0,
-     "got_usd": 14.688730092341281,
-     "ts": 1795631253,
-     "half": true,
-     "peak": 2.1645175739130695,
-     "last": 3.449e-05,
-     "stop": 0.5,
-     "trail": 0.4,
-     "hours": 24,
-     "missing_since": null,
-     "exit": 3.449e-05,
-     "exit_ts": 1795633053,
-     "reason": "stop dinámico (40 % desde el máximo 2.2x)",
-     "ret": 0.468873009234128
-    },
     {
      "pair": "FFvLkptVeSr4BabqVYQywSxBeeqCECgy1oazWCa64Vuz",
      "mint": "3aGDeS1VmffiS4wR62AZfpbb1eVcq7cAizAQC441HvNm",
@@ -8081,11 +8031,80 @@
      "exit_ts": 1795893851,
      "reason": "plazo de 24 h",
      "ret": -0.2389215072352434
+    },
+    {
+     "pair": "B7vaeUrE34VGrmq64MbdJCGHfAkJ64vdixFemhDpgrGP",
+     "mint": "HMTEALgGxnNi1AZag2Cu7BP4u33pemHX6xVQN8wDSpn",
+     "name": "rice",
+     "source": "copia",
+     "wallet": "H9SaZazTkfFYgqXoEYDzfQNVLnDLph7C65BB4vX9c9Sw",
+     "entry": 2.1321,
+     "qty": 4.690211528539938,
+     "cost_usd": 10.0,
+     "got_usd": 0.0,
+     "ts": 1795803695,
+     "half": false,
+     "peak": 1.0,
+     "last": 0.0,
+     "stop": 0.3,
+     "trail": 0.3,
+     "hours": 24,
+     "missing_since": 1795890370.9949996,
+     "exit": 0.0,
+     "exit_ts": 1795893971,
+     "reason": "desaparecido (posible rug)",
+     "ret": -1.0
+    },
+    {
+     "pair": "CucWBKyDdAkkTGPXp5kaAn93J1F1LH9Mn2EVhuTrDjPr",
+     "mint": "9dNk9y2WVfsifkACBXVt3jBSKrhhLeoRFS2kdCMdUimB",
+     "name": "英伟达",
+     "source": "copia",
+     "wallet": "Fn9n3ftUzjhcmoLwXbTqJdATzamCp3xPEu4LmLSS8ELr",
+     "entry": 1.6742731045012615e-05,
+     "qty": 298637.06145416567,
+     "cost_usd": 10.0,
+     "got_usd": 9.761805272718421,
+     "ts": 1795800575,
+     "half": true,
+     "peak": 2.6254412875301854,
+     "last": 0.0,
+     "stop": 0.3,
+     "trail": 0.3,
+     "hours": 24,
+     "missing_since": 1795890430.995088,
+     "exit": 0.0,
+     "exit_ts": 1795894031,
+     "reason": "desaparecido (posible rug)",
+     "ret": -0.023819472728157876
+    },
+    {
+     "pair": "GCaMEXCQqcwCf2WBccANXchtHfZwDxkfVL8Vp9gghXsp",
+     "mint": "H3MDmNUSMsesU29TMWjgEW5E1tcjUKwUBi6RwPNXdSCr",
+     "name": "BROCCOLI",
+     "source": "copia",
+     "wallet": "Fn9n3ftUzjhcmoLwXbTqJdATzamCp3xPEu4LmLSS8ELr",
+     "entry": 6.71251e-05,
+     "qty": 148975.5694963583,
+     "cost_usd": 10.0,
+     "got_usd": 0.0,
+     "ts": 1795805735,
+     "half": false,
+     "peak": 1.0,
+     "last": 0.0,
+     "stop": 0.3,
+     "trail": 0.3,
+     "hours": 24,
+     "missing_since": 1795892170.9979227,
+     "exit": 0.0,
+     "exit_ts": 1795895816,
+     "reason": "desaparecido (posible rug)",
+     "ret": -1.0
     }
    ]
   },
   "study": {
-   "ts": 1795872611,
+   "ts": 1795894213,
    "launches": 165,
    "cost_side_pct": 3.0,
    "distribution": {
@@ -8137,7 +8156,7 @@
    "note": "Ninguna regla demuestra ganar después de costes en datos no vistos: el cazador solo opera en simulado y en silencio, para seguir midiendo."
   },
   "copy": {
-   "ts": 1795872611,
+   "ts": 1795894213,
    "pools": 9,
    "observations": 318,
    "bots_excluded": 0,
@@ -8155,8 +8174,8 @@
   },
   "traders": {
    "tally": {
-    "bot": 71,
-    "pocos datos": 10,
+    "bot": 67,
+    "pocos datos": 14,
     "pierde": 1
    },
    "skilled": {}
