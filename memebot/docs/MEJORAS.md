@@ -37,3 +37,37 @@ qué métrica hay que revisar la vez siguiente.
   merece más atención.
 - Stops de cripto: si el deslizamiento medio sobre −25 % sigue > 3 puntos, estudiar stop más ajustado o salida por
   liquidez/volumen antes del stop (con backtest).
+
+## 2026-11-29 · Sesión programada (domingo) · informes del 27 23:01 al 29 08:03
+
+**Evaluación de los cambios del 27**
+- Saldo conjunto: liquidez positiva (2.645 $) y acciones comprometidas 5.760 € ≈ 63 % del saldo (límite 70 %).
+  ✅ El reequilibrio y el cálculo conjunto funcionan.
+- Defensivo ×0,25: importe medio por operación de cripto 75,9 $ (antes ~390 $). ✅ Las 21 operaciones desde el
+  viernes perdieron −120 $ en total, frente a −740 $ de los días anteriores.
+
+**Datos**
+- Cripto (21 operaciones): stop loss 7 (−171 $; media −31 %, una a −47 %: el deslizamiento sobre el −25 % sigue
+  siendo de ~6 puntos), candado de beneficio 7 (+96 $), time stop 7 (−45 $). El candado es la única salida rentable.
+- Cerebro: la realidad (−6,4 %/op) frente a lo esperado (+8,7 %) ya llevó la corrección de costes al máximo
+  (+8 pts). Todas las estrategias suspenden en datos no vistos → defensivo. Correcto.
+- **Fallo grave detectado: los recolectores están parados desde el jueves 26 ~23:00.** Ejemplos del cerebro fijos
+  en 15.227 (pools 283→284), lanzamientos 165→166, copia 9 lanzamientos desde el inicio. Sin velas nuevas, el
+  cerebro reentrena con los mismos datos y no puede aprender nada. Nada avisaba (el vigilante solo miraba el bot,
+  las acciones y el cerebro).
+- Copia: +572 $ en 172 cerradas, pero en las 100 últimas la media es +0,1 % y sin la mejor −11 % (sin las 3
+  mejores −21 %). Confirmado: suerte de unas pocas operaciones, no habilidad. Cazador: −164 $, acierto 2 %.
+- Acciones: fin de semana (sin cambios de precio). 9 de las 17 cerradas son ventas del reequilibrio.
+
+**Cambio**
+- El vigilante comprueba cada minuto que llegan velas nuevas a `data/` (máx. 3 h) y `data_launches/` (máx. 6 h);
+  si no, avisa por Telegram con el comando para ver el registro, y avisa cuando vuelven. El informe incluye
+  `data_health` con la antigüedad de los últimos datos.
+- Evidencia: test que reproduce un recolector parado 10 h (alerta una vez, recuperación). La parada se ve en los
+  20 últimos informes (muestras constantes desde el 26 23:01).
+
+**Qué revisar el miércoles**
+- `data_health.data.age_h` < 3 y `crypto_brain.samples` creciendo. Si el recolector sigue parado, buscar la causa
+  (registro del servicio `collector`; probablemente GeckoTerminal limitando la IP) y repartir mejor el cupo.
+- Deslizamiento de los stops (~6 pts): con datos nuevos, probar en backtest un stop por cierre de vela de 1 min
+  o salir por caída de liquidez/volumen antes de tocar el −25 %.

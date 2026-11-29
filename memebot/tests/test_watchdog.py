@@ -46,3 +46,24 @@ def test_market_radar(tmp_path):
     txt = "\n".join(w.market_radar(tmp_path, cg))
     assert "Miedo y codicia: 25" in txt and "BTC 90,000 $ (+1.5%)" in txt and "SOL 150 $ (-2.0%)" in txt
     assert "alcista" in txt and "ETF inflows" in txt and "meh" not in txt
+
+
+def test_alerts_when_data_collectors_stop(tmp_path):
+    import os
+    state = tmp_path / "state"
+    state.mkdir()
+    ohlcv = tmp_path / "data" / "ohlcv"
+    ohlcv.mkdir(parents=True)
+    f = ohlcv / "POOL.json"
+    f.write_text("[]")
+    now = time.time()
+    os.utime(f, (now - 10 * 3600, now - 10 * 3600))          # última vela nueva hace 10 h
+    sent, memo = [], {}
+    w.check_health(state, memo, now, sent.append)
+    assert len(sent) == 1 and "recolector de datos del cerebro" in sent[0] and "logs" in sent[0]
+    w.check_health(state, memo, now + 60, sent.append)        # no repite
+    assert len(sent) == 1
+    os.utime(f, (now, now))                                   # vuelve a traer datos
+    w.check_health(state, memo, now + 120, sent.append)
+    assert len(sent) == 2 and sent[1].startswith("✅")
+    assert w.data_health(tmp_path, now)["data"]["age_h"] == 0.0

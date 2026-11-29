@@ -23,6 +23,33 @@ CHECKS = {
     "cerebro de cripto": ("brain.json", "updated_at", 120),
 }
 SUMMARY_HOUR = 21
+# fuentes de datos del cerebro y del cazador: carpeta -> (nombre, horas máximas sin un archivo de velas nuevo)
+DATA_CHECKS = {"data": ("recolector de datos del cerebro", 3), "data_launches": ("recolector de lanzamientos", 6)}
+
+
+def newest_mtime(folder: Path) -> float | None:
+    """Fecha del archivo más reciente de velas (None si la carpeta no existe o está vacía)."""
+    d = folder / "ohlcv"
+    if not d.is_dir():
+        return None
+    best = 0.0
+    try:
+        with os.scandir(d) as it:
+            for e in it:
+                if e.is_file():
+                    best = max(best, e.stat().st_mtime)
+    except OSError:
+        return None
+    return best or None
+
+
+def data_health(work: Path, now: float | None = None) -> dict:
+    now = now or time.time()
+    out = {}
+    for sub, (name, max_h) in DATA_CHECKS.items():
+        m = newest_mtime(work / sub)
+        out[sub] = {"name": name, "age_h": None if m is None else round((now - m) / 3600, 1), "max_h": max_h}
+    return out
 
 
 def madrid_now(now: float | None = None) -> datetime:
@@ -72,6 +99,19 @@ def check_health(state: Path, memo: dict, now: float | None = None, send=notify)
         elif age <= max_min and name in down:
             mins = (now - down.pop(name)) / 60
             send(f"✅ VIGILANTE · El {name} vuelve a funcionar (estuvo parado unos {mins:.0f} min).")
+    # el cerebro solo aprende si llegan velas nuevas: avisar si los recolectores dejan de traerlas
+    for sub, h in data_health(state.parent, now).items():
+        name = h["name"]
+        if h["age_h"] is None:
+            continue
+        if h["age_h"] > h["max_h"] and name not in down:
+            down[name] = now
+            send(f"⚠️ VIGILANTE · El {name} no trae datos nuevos desde hace {h['age_h']:.0f} h: el cerebro deja de "
+                 f"aprender. Suele ser GeckoTerminal limitando peticiones. Mira el registro con: "
+                 f"docker compose logs --tail 50 {'collector' if sub == 'data' else 'launches'}")
+        elif h["age_h"] <= h["max_h"] and name in down:
+            mins = (now - down.pop(name)) / 60
+            send(f"✅ VIGILANTE · El {name} vuelve a traer datos (estuvo parado unos {mins / 60:.0f} h).")
     return memo
 
 

@@ -84,8 +84,17 @@ def build(state: Path, days: int = 30) -> dict:
                                "skilled": {w[:6]: {k: x for k, x in v.items() if k != "why"} for w, v in
                                            (_read(state / "traders.json").get("profiles") or {}).items()
                                            if v.get("verdict") == "habilidad probable"}}},
+        "data_health": _data_health(state),
         "updates": _pick(_read(state / "update.json"), ("state", "current", "applied_at", "error")),
     }
+
+
+def _data_health(state: Path) -> dict:
+    try:
+        from .watchdog import data_health
+        return data_health(state.parent)
+    except Exception:  # noqa: BLE001
+        return {}
 
 
 def _gh(token: str) -> httpx.Client:
