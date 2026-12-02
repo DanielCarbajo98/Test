@@ -56,6 +56,9 @@ def test_hunt_buys_only_when_rule_and_rugcheck_pass(tmp_path):
         u = str(req.url)
         if "geckoterminal" in u:
             return httpx.Response(200, json={"data": []})
+        if "price/v3" in u:                                   # Jupiter: precio para entrar
+            ids = dict(req.url.params)["ids"].split(",")
+            return httpx.Response(200, json={m: {"usdPrice": 0.001} for m in ids})
         if "/pairs/solana/" in u:
             return httpx.Response(200, json={"pairs": [
                 {"pairAddress": "GOOD", "priceUsd": "0.001", "volume": {"h1": 50000}, "priceChange": {"m5": 10, "h1": 80}},
@@ -182,3 +185,16 @@ def test_absurd_prices_do_not_inflate_the_sleeve(tmp_path):
     assert h.db["summary"]["copia"]["equity"] < 1_100      # reparado al cargar
     h.manage(time.time())
     assert h.db["sleeves"]["copia"]["positions"]["P"]["last"] == 1.0 and "P" in h.db["sleeves"]["copia"]["positions"]
+
+
+def test_impossible_closed_trades_are_voided_and_entries_need_jupiter(tmp_path):
+    import httpx
+    s = hunter.new_sleeve()
+    s["closed"] = [{"name": "OK", "ret": 2.0, "cost_usd": 10, "got_usd": 30},
+                   {"name": "BAD", "ret": 1685.6, "cost_usd": 10, "got_usd": 16866}]
+    s["cash"] += 20 + 16856
+    (tmp_path / "hunter.json").write_text(json.dumps({"sleeves": {"cazador": hunter.new_sleeve(), "copia": s}}))
+    h = hunter.Hunter(tmp_path, tmp_path, http=httpx.Client(transport=httpx.MockTransport(lambda r: httpx.Response(404))))
+    sm = h.db["summary"]["copia"]
+    assert abs(sm["equity"] - (hunter.START_USD + 20)) < 1e-6 and sm["best_x"] == 3.0
+    assert h.entry_price("MINT", 0.5) == 0.0                 # sin precio de Jupiter no se compra

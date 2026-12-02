@@ -52,10 +52,30 @@ def sample(g: Gecko, out: Path, minutes: float, every: float):
         time.sleep(every)
 
 
+WINDOW_H = 26          # el estudio solo usa las primeras ~25 h de vida de cada lanzamiento
+
+
+def pending(index: dict, out: Path, now: float | None = None) -> list[str]:
+    """Lanzamientos a los que aún les faltan velas de su ventana. Los completos no se vuelven a descargar:
+    antes se repasaba TODO el índice en cada vuelta, y con cientos de lanzamientos cada vuelta tardaba horas
+    (y apenas se apuntaban lanzamientos nuevos)."""
+    now = now or time.time()
+    todo = []
+    for addr, m in index.items():
+        if m.get("complete") and (out / "ohlcv" / f"{addr}.json").exists():
+            continue
+        todo.append(addr)
+    # primero los más jóvenes (su ventana sigue abierta); luego los atrasados
+    return sorted(todo, key=lambda a: -index[a].get("created_at", 0))
+
+
 def fetch(g: Gecko, out: Path):
     index = json.loads((out / "pools.json").read_text())
     (out / "ohlcv").mkdir(exist_ok=True)
-    for i, (addr, meta) in enumerate(index.items(), 1):
+    todo = pending(index, out)
+    log.info("Velas: %d lanzamientos pendientes de %d", len(todo), len(index))
+    for i, addr in enumerate(todo, 1):
+        meta = index[addr]
         f = out / "ohlcv" / f"{addr}.json"
         old = json.loads(f.read_text()) if f.exists() else []
         since = int(old[-1][0]) + 60 if old else meta["created_at"]
@@ -72,9 +92,11 @@ def fetch(g: Gecko, out: Path):
             meta["reserve_now"] = float(info.get("reserve_in_usd") or 0)
         merged = {int(r[0]): r for r in old + rows}
         f.write_text(json.dumps([merged[k] for k in sorted(merged)]))
+        if time.time() - meta["created_at"] >= WINDOW_H * 3600:
+            meta["complete"] = True          # ya tiene su ventana entera: no hace falta volver a pedirla
         if i % 20 == 0:
             (out / "pools.json").write_text(json.dumps(index, indent=1))
-            log.info("%d/%d", i, len(index))
+            log.info("%d/%d", i, len(todo))
     (out / "pools.json").write_text(json.dumps(index, indent=1))
 
 

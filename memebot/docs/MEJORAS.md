@@ -71,3 +71,36 @@ qué métrica hay que revisar la vez siguiente.
   (registro del servicio `collector`; probablemente GeckoTerminal limitando la IP) y repartir mejor el cupo.
 - Deslizamiento de los stops (~6 pts): con datos nuevos, probar en backtest un stop por cierre de vela de 1 min
   o salir por caída de liquidez/volumen antes de tocar el −25 %.
+
+## 2026-12-02 · Sesión programada (miércoles) · informes del 29 08:03 al 2 05:01
+
+**Evaluación del cambio del domingo (vigilante de datos)**
+- ✅ Funcionó: `data_health` mostró el recolector del cerebro parado hasta 122 h; el 2/12 de madrugada volvió
+  (edad 0,2 h) y el cerebro pasó de 15.227 a 15.324 ejemplos y de 290 a 300 tokens. El modelo ML candidato mejora
+  con los datos nuevos (+4,8 %/op en prueba, 28 ops), aún sin aprobar → defensivo.
+
+**Datos**
+- Cripto desde el domingo: 45 operaciones, −339 $. Stop loss 15 (−321 $), time stop 13 (−61 $), candado 17 (+43 $).
+  Los stops siguen siendo casi toda la pérdida (deslizamiento de ~6 pts sobre el −25 %).
+- Saldo conjunto 8.706 $; liquidez 2.609 $; acciones comprometidas 5.510 € (≈ 69 %). Correcto.
+- Acciones: −135 €; en real 0 aciertos en 18 cierres (Retroceso suspendida). Muestra aún pequeña.
+- Cazador −248 $ (acierto 3,6 %). Copia: +16.898 $ con mejor operación ×1.686 → **imposible** (ver cambio 2).
+- Traders: primer trader con «habilidad probable» (1), 65 bots, 5 pierden.
+- **Lanzamientos: solo +7 en 3 días** (166→173). Causa: el recolector de lanzamientos volvía a descargar las velas de
+  TODO su índice en cada vuelta (2 peticiones × ~8 s por lanzamiento); con cientos, cada vuelta duraba horas y apenas
+  se apuntaban lanzamientos nuevos.
+
+**Cambios**
+1. `research/sample_launches.py`: solo se descargan los lanzamientos a los que les falta su ventana de 26 h (los
+   completos se marcan `complete` y no se repiten). Evidencia: test con 50 completos + 6 pendientes → 12 peticiones
+   en vez de 112. Debería multiplicar los lanzamientos estudiados por día.
+2. Fallo (con test): el cazador/copia compraba con el precio de DexScreener cuando Jupiter no tenía precio; ese
+   precio a veces es erróneo y al vender con Jupiter fabricaba ×1.686. Ahora solo compran con precio de Jupiter, y
+   las cerradas imposibles (> ×50) se anulan y se descuentan del saldo simulado.
+
+**Qué revisar el domingo**
+- `hunter.study.launches` debe crecer decenas al día (no 2-3). Copia: saldo sin operaciones anuladas y
+  ¿«habilidad probable» se mantiene con más datos?
+- `data_health` de ambos recolectores < 3-6 h y `crypto_brain.samples` creciendo.
+- Si el modelo ML aprueba (LCB > 0) con los datos nuevos, comprobar su resultado real frente al esperado.
+- Stops de cripto: con más datos, backtest de salida anticipada por caída de liquidez/volumen.

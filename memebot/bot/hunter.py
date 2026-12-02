@@ -146,6 +146,11 @@ class Hunter:
             for p in s["positions"].values():
                 if p.get("entry") and p.get("last", 0) > p["entry"] * 50:
                     p["last"], p["peak"], p["suspect_price"] = p["entry"], 1.0, True
+            for c in s["closed"]:                      # operaciones cerradas imposibles (> ×50): se anulan
+                if c.get("ret", 0) > 49 and not c.get("suspect_price"):
+                    s["cash"] -= c.get("got_usd", 0) - c.get("cost_usd", 0)
+                    c.update(got_usd=c.get("cost_usd", 0), ret=0.0, suspect_price=True,
+                             reason=f"{c.get('reason', '')} · ANULADA: precio de entrada erróneo")
         self.db["summary"] = {k: summary(s) for k, s in self.db["sleeves"].items()}
 
     # ---------------------------------------------------------------- datos de mercado
@@ -169,12 +174,13 @@ class Hunter:
         return max(ps, key=lambda p: (p.get("liquidity") or {}).get("usd") or 0) if ps else None
 
     def entry_price(self, mint: str, dex_price: float) -> float:
-        """Precio de entrada: el de Jupiter (fiable y al momento) si lo hay; si no, DexScreener."""
+        """Precio de entrada: SOLO el de Jupiter. Si Jupiter no lo tiene, no se compra (0): DexScreener da a veces
+        precios erróneos en tokens nuevos y una entrada mal valorada fabricaba ganancias de ×1.000."""
         from .market import jupiter_prices
         try:
-            return jupiter_prices([mint], client=self.http).get(mint) or dex_price
+            return jupiter_prices([mint], client=self.http).get(mint) or 0.0
         except Exception:  # noqa: BLE001
-            return dex_price
+            return 0.0
 
     def rug_ok(self, mint: str) -> bool:
         try:
