@@ -1,31 +1,31 @@
 {
- "generated_at": 1796187709,
+ "generated_at": 1796222317,
  "days": 30,
- "version": "d62d0a4bac24",
+ "version": "868ec7385afa",
  "crypto": {
   "status": {
    "mode": "paper",
    "strategy": "ml v1 (cerebro)",
    "paused": false,
-   "equity": 8847.988169659204,
+   "equity": 8847.85739161215,
    "cash": 8732.292780800744,
    "start_equity": 10000.0,
    "daily_pnl": -73.64306987499998,
    "risk_off": "",
    "last_scan": {
-    "ts": 1796187608,
+    "ts": 1796189262,
     "discovered": 200,
     "with_data": 198,
-    "prefilter": 9,
-    "analyzed": 8,
+    "prefilter": 7,
+    "analyzed": 7,
     "signals": 0,
     "rejected": {
-     "volumen": 153,
-     "pocas": 114,
-     "dex": 9,
-     "liquidez": 93,
-     "edad": 79,
-     "sin": 2,
+     "dex": 12,
+     "liquidez": 99,
+     "volumen": 151,
+     "pocas": 115,
+     "edad": 73,
+     "sin": 5,
      "FDV": 3
     },
     "filters": {
@@ -35,17 +35,17 @@
      "max_age_h": 2160.0,
      "relaxed": true
     },
-    "queue": 1
+    "queue": 0
    },
    "interval": 20,
    "joint": {
-    "cash": 2609.003768300745,
-    "equity": 8706.14721154104,
-    "stocks_invested_usd": 5985.237499999999,
-    "stocks_pnl_usd": -141.84095811816405,
-    "crypto_equity": 8847.988169659204,
+    "cash": 2608.327317500744,
+    "equity": 8706.000764067081,
+    "stocks_invested_usd": 5985.898700000001,
+    "stocks_pnl_usd": -141.8566275450678,
+    "crypto_equity": 8847.85739161215,
     "crypto_cash": 8732.292780800744,
-    "usd_per_eur": 1.08625
+    "usd_per_eur": 1.08637
    },
    "heat_pct": 0.7
   },
@@ -1431,12 +1431,23 @@
      "take profit +101%",
      "candado de beneficio (-99.5%, máximo +111%)"
     ]
+   },
+   {
+    "symbol": "3MG",
+    "opened": "2026-12-02T03:37:06+00:00",
+    "closed": "2026-12-02T14:38:08+00:00",
+    "ret": -0.6647945610404966,
+    "cost": 67.66,
+    "got": 22.68,
+    "reasons": [
+     "candado de beneficio (-65.3%, máximo +82%)"
+    ]
    }
   ],
   "closed_stats": {
-   "n": 125,
-   "win_rate": 35.2,
-   "avg_ret_pct": -8.42
+   "n": 126,
+   "win_rate": 34.9,
+   "avg_ret_pct": -8.88
   }
  },
  "crypto_brain": {
@@ -1513,9 +1524,9 @@
    "promoted_at": 1795727038
   },
   "reality": {
-   "n": 79,
-   "expectancy": -8.47,
-   "win_rate": 35.4,
+   "n": 80,
+   "expectancy": -8.38,
+   "win_rate": 35.0,
    "expected": 8.69,
    "by_exit": {
     "time": {
@@ -1523,8 +1534,8 @@
      "avg": -7.7
     },
     "candado": {
-     "n": 29,
-     "avg": 10.0
+     "n": 30,
+     "avg": 9.6
     },
     "stop": {
      "n": 27,
@@ -1537,42 +1548,8 @@
    "samples": 3000,
    "pools": 60
   },
-  "updated_at": 1796186096,
+  "updated_at": 1796187905,
   "history": [
-   {
-    "ts": 1796133627,
-    "decision": "defensivo",
-    "version": 1,
-    "best": "ml",
-    "best_score": -14.14,
-    "samples": 15227,
-    "pools": 289,
-    "mode": "rápido",
-    "champion": "ml",
-    "champion_exp": 11.08,
-    "candidates": [
-     {
-      "s": "momentum",
-      "e": -17.69,
-      "n": 9
-     },
-     {
-      "s": "dip",
-      "e": -19.84,
-      "n": 4
-     },
-     {
-      "s": "breakout",
-      "e": -14.8,
-      "n": 5
-     },
-     {
-      "s": "ml",
-      "e": -9.1,
-      "n": 48
-     }
-    ]
-   },
    {
     "ts": 1796135456,
     "decision": "defensivo",
@@ -2543,6 +2520,40 @@
       "n": 28
      }
     ]
+   },
+   {
+    "ts": 1796187906,
+    "decision": "defensivo",
+    "version": 1,
+    "best": "ml",
+    "best_score": -4.88,
+    "samples": 15324,
+    "pools": 300,
+    "mode": "rápido",
+    "champion": "ml",
+    "champion_exp": 11.08,
+    "candidates": [
+     {
+      "s": "momentum",
+      "e": -17.69,
+      "n": 9
+     },
+     {
+      "s": "dip",
+      "e": -19.84,
+      "n": 4
+     },
+     {
+      "s": "breakout",
+      "e": -14.8,
+      "n": 5
+     },
+     {
+      "s": "ml",
+      "e": 4.81,
+      "n": 28
+     }
+    ]
    }
   ]
  },
@@ -2553,7 +2564,7 @@
    "broker": "XTB",
    "broker_note": "0 € hasta 100.000 €/mes; 0,5 % de cambio de divisa fuera del euro; 10 €/mes tras 1 año sin operar",
    "capital": 10000.0,
-   "cash": 2401.84,
+   "cash": 2400.96,
    "equity": 2647.25,
    "ret_pct": -73.53,
    "history": [
@@ -4228,6 +4239,10 @@
     [
      1796187473,
      2647.25
+    ],
+    [
+     1796188550,
+     2647.25
     ]
    ],
    "open": 28,
@@ -4245,8 +4260,8 @@
    "joint": true
   },
   "universe": 555,
-  "ts": 1796187473,
-  "live_ts": 1796187659,
+  "ts": 1796188550,
+  "live_ts": 1796189356,
   "committed_eur": 5510.0,
   "market_up": true,
   "closed": [
@@ -9894,7 +9909,7 @@
    ]
   },
   "study": {
-   "ts": 1796178403,
+   "ts": 1796222292,
    "launches": 173,
    "cost_side_pct": 3.0,
    "distribution": {
@@ -9946,7 +9961,7 @@
    "note": "Ninguna regla demuestra ganar después de costes en datos no vistos: el cazador solo opera en simulado y en silencio, para seguir midiendo."
   },
   "copy": {
-   "ts": 1796178403,
+   "ts": 1796222292,
    "pools": 9,
    "observations": 318,
    "bots_excluded": 0,
@@ -9996,18 +10011,18 @@
  "data_health": {
   "data": {
    "name": "recolector de datos del cerebro",
-   "age_h": 0.2,
+   "age_h": 9.5,
    "max_h": 3
   },
   "data_launches": {
    "name": "recolector de lanzamientos",
-   "age_h": 0.2,
+   "age_h": 9.3,
    "max_h": 6
   }
  },
  "updates": {
   "state": "al día",
-  "current": "d62d0a4bac24f7e623a3f4729e77a74c85920497",
-  "applied_at": 1795948636
+  "current": "868ec7385afa3a2ccb61f2188bb507cad9ba6c80",
+  "applied_at": 1796222314
  }
 }
