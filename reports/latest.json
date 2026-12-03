@@ -1,5 +1,5 @@
 {
- "generated_at": 1796274085,
+ "generated_at": 1796308075,
  "days": 30,
  "version": "868ec7385afa",
  "crypto": {
@@ -13,20 +13,20 @@
    "daily_pnl": 0.0,
    "risk_off": "",
    "last_scan": {
-    "ts": 1796273985,
+    "ts": 1796274940,
     "discovered": 200,
-    "with_data": 198,
-    "prefilter": 14,
+    "with_data": 199,
+    "prefilter": 18,
     "analyzed": 8,
     "signals": 0,
     "rejected": {
-     "dex": 16,
-     "liquidez": 89,
-     "volumen": 155,
-     "pocas": 110,
-     "edad": 68,
-     "FDV": 2,
-     "sin": 4
+     "dex": 17,
+     "liquidez": 81,
+     "volumen": 149,
+     "pocas": 105,
+     "sin": 5,
+     "edad": 73,
+     "FDV": 3
     },
     "filters": {
      "min_liq": 40000,
@@ -35,7 +35,7 @@
      "max_age_h": 2160.0,
      "relaxed": true
     },
-    "queue": 6
+    "queue": 10
    },
    "interval": 20,
    "joint": {
@@ -1508,8 +1508,8 @@
  "crypto_brain": {
   "status": "mantener",
   "status_text": "La estrategia actual sigue siendo la mejor; ningún aspirante la supera con margen suficiente.",
-  "samples": 20009,
-  "pools": 404,
+  "samples": 20163,
+  "pools": 406,
   "version": 1,
   "champion": {
    "kind": "ml",
@@ -1537,20 +1537,20 @@
    "exit_style": "por defecto",
    "model_exit": {
     "enabled": false,
-    "threshold": -0.1,
-    "val_gain_pct": -2.67,
-    "test_gain_pct": -14.42,
+    "threshold": -0.05,
+    "val_gain_pct": 1.31,
+    "test_gain_pct": -5.99,
     "n_test": 10,
     "why": "vender antes por el modelo no mejora el resultado en datos no vistos: se usan solo las salidas normales"
    },
-   "threshold": 0.125569963667975,
+   "threshold": 0.11299894750544535,
    "test": {
     "n": 10,
-    "expectancy": 29.93,
-    "win_rate": 80.0,
-    "lcb": 15.75,
-    "median": 13.1,
-    "worst": -29.4
+    "expectancy": 19.22,
+    "win_rate": 70.0,
+    "lcb": 0.05,
+    "median": 12.9,
+    "worst": -91.2
    },
    "score": 0.86,
    "model_path": "model_v1.joblib",
@@ -1603,42 +1603,8 @@
    "samples": 3000,
    "pools": 60
   },
-  "updated_at": 1796272960,
+  "updated_at": 1796274756,
   "history": [
-   {
-    "ts": 1796187906,
-    "decision": "defensivo",
-    "version": 1,
-    "best": "ml",
-    "best_score": -4.88,
-    "samples": 15324,
-    "pools": 300,
-    "mode": "rápido",
-    "champion": "ml",
-    "champion_exp": 11.08,
-    "candidates": [
-     {
-      "s": "momentum",
-      "e": -17.69,
-      "n": 9
-     },
-     {
-      "s": "dip",
-      "e": -19.84,
-      "n": 4
-     },
-     {
-      "s": "breakout",
-      "e": -14.8,
-      "n": 5
-     },
-     {
-      "s": "ml",
-      "e": 4.81,
-      "n": 28
-     }
-    ]
-   },
    {
     "ts": 1796222325,
     "decision": "defensivo",
@@ -2492,6 +2458,35 @@
     "mode": "rápido",
     "champion": "ml",
     "champion_exp": 29.93,
+    "candidates": [
+     {
+      "s": "momentum",
+      "e": 27.81,
+      "n": 4
+     },
+     {
+      "s": "dip",
+      "e": 13.4,
+      "n": 3
+     },
+     {
+      "s": "breakout",
+      "e": -14.37,
+      "n": 9
+     }
+    ]
+   },
+   {
+    "ts": 1796274756,
+    "decision": "mantener",
+    "version": 1,
+    "best": null,
+    "best_score": null,
+    "samples": 20163,
+    "pools": 406,
+    "mode": "rápido",
+    "champion": "ml",
+    "champion_exp": 19.22,
     "candidates": [
      {
       "s": "momentum",
@@ -4394,6 +4389,10 @@
     [
      1796273892,
      2668.11
+    ],
+    [
+     1796274967,
+     2668.11
     ]
    ],
    "open": 27,
@@ -4411,8 +4410,8 @@
    "joint": true
   },
   "universe": 561,
-  "ts": 1796273892,
-  "live_ts": 1796274078,
+  "ts": 1796274967,
+  "live_ts": 1796275029,
   "committed_eur": 5410.0,
   "market_up": true,
   "closed": [
@@ -10178,12 +10177,12 @@
  "data_health": {
   "data": {
    "name": "recolector de datos del cerebro",
-   "age_h": 0.0,
+   "age_h": 9.4,
    "max_h": 3
   },
   "data_launches": {
    "name": "recolector de lanzamientos",
-   "age_h": 0.5,
+   "age_h": 9.9,
    "max_h": 6
   }
  },
