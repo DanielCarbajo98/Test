@@ -104,3 +104,35 @@ qué métrica hay que revisar la vez siguiente.
 - `data_health` de ambos recolectores < 3-6 h y `crypto_brain.samples` creciendo.
 - Si el modelo ML aprueba (LCB > 0) con los datos nuevos, comprobar su resultado real frente al esperado.
 - Stops de cripto: con más datos, backtest de salida anticipada por caída de liquidez/volumen.
+
+## 2026-12-06 · Sesión programada (domingo) · informes del 2/12 05:01 al 5/12 02:00
+
+**Evaluación de los cambios del miércoles**
+- ✅ Lanzamientos: de +7 en 3 días a +67 en 2,5 días (173 → 240). El recolector de lanzamientos ya no se atasca.
+- ✅ Copia: las operaciones imposibles quedaron anuladas (de +17.292 $ a ~+555 $). Mejor operación ahora ×28,5.
+
+**Datos**
+- ⚠️ **Sin informes desde el viernes 5 a las 03:00** (más de 31 h): el PC está apagado o dormido, o el bot parado.
+- ⚠️ **El recolector del cerebro se volvió a parar** el 3/12 (45 h sin velas en el último informe). Ejemplos del
+  cerebro casi parados (20.163 → 20.308).
+- Cripto desde el miércoles: 10 operaciones, −146 $ (4 stops −157 $, 6 candados +11 $). En la realidad acumulada
+  (90 ops): −9 %/op frente a +8,7 % esperado; stops a −29,4 % de media.
+- Cerebro: defensivo. Aspirantes con muy pocas operaciones de prueba (momentum +22,7 % en 5, dip +29,9 % en 2):
+  no son fiables todavía; el umbral mínimo de operaciones los mantiene fuera. Correcto.
+- Cazador: −471 $ (acierto 7 %); el estudio con 240 lanzamientos sigue sin ventaja (mediana −53 %).
+- Copia: +555 $ en 300 cerradas, pero fuera de muestra solo 2 copias (−24 %). Traders: ninguno con habilidad
+  probable ahora (el de la semana pasada no se confirmó).
+- Acciones: −67 €; 20 cierres reales sin aciertos (Retroceso suspendida; Ruptura −4,6 %, Momentum −2,3 %).
+
+**Cambio**
+- Causa encontrada de las paradas del recolector: solo actualizaba las pools con `last_trade` de menos de 4 h según
+  sus propias velas. Tras cualquier hueco de más de 4 h (PC dormido, GeckoTerminal limitando) todas quedaban como
+  «inactivas» para siempre y solo entraban pools nunca vistas → días sin datos nuevos. Ahora también actualiza las
+  que GeckoTerminal lista en ese momento como activas.
+- Evidencia: test `tests/test_collect.py` que reproduce el hueco de 6 h: falla con el código anterior (0 pools
+  actualizadas) y pasa con el arreglo (las 2 que siguen activas).
+
+**Qué revisar el miércoles**
+- Que vuelvan los informes (encender el PC / pasar al servidor).
+- `data_health.data.age_h` < 3 de forma estable y `crypto_brain.samples` creciendo varios cientos al día.
+- Con más datos, si algún aspirante del cerebro supera las 25 operaciones de prueba con LCB > 0.

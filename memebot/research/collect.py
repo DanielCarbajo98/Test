@@ -147,8 +147,10 @@ def collect_round(g: Gecko, out: Path, pages: int, hours: float, max_pools: int,
         meta["selected_at"] = now
         index[addr] = meta
         added += 1
-    # actualizar todas las pools que siguen vivas (operaron en las últimas `alive_hours` h)
-    todo = [a for a, m in index.items() if now - m.get("last_trade", now) < alive_hours * 3600]
+    # actualizar las pools vivas: las que operaron en las últimas `alive_hours` h según nuestras velas Y las que
+    # GeckoTerminal lista ahora como activas. Sin lo segundo, tras más de `alive_hours` sin actualizar (PC dormido,
+    # GeckoTerminal limitando) todas quedaban como «inactivas» para siempre y el recolector dejaba de traer datos.
+    todo = [a for a, m in index.items() if a in new or now - m.get("last_trade", now) < alive_hours * 3600]
     log.info("Ronda: %d pools nuevas, %d a actualizar, %d en el índice", added, len(todo), len(index))
     for i, addr in enumerate(todo, 1):
         meta = index[addr]
