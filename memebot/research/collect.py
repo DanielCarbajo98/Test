@@ -71,15 +71,25 @@ def universe(g: Gecko, pages: int, max_age_h: float) -> dict[str, dict]:
     pools: dict[str, dict] = {}
     now = datetime.now(timezone.utc)
     sources = [("pools", {"sort": "h24_volume_usd_desc"}), ("pools", {"sort": "h24_tx_count_desc"})]
+    errors = 0
+
+    def page_data(url, params):
+        nonlocal errors
+        try:                                       # una página que falla (429, red) no tumba toda la ronda
+            return g.get(url, params).get("data", [])
+        except Exception as e:  # noqa: BLE001
+            errors += 1
+            log.warning("Lista de GeckoTerminal no disponible (%s): %s", params, e)
+            return []
     for path, params in sources:
         for page in range(1, pages + 1):
-            data = g.get(f"{G}/{path}", {**params, "page": page}).get("data", [])
-            for p in data:
+            for p in page_data(f"{G}/{path}", {**params, "page": page}):
                 _add(pools, p, now, max_age_h, f"{params['sort']}")
     for dur in ("1h", "6h", "24h"):
         for page in range(1, 4):
-            for p in g.get(f"{G}/trending_pools", {"duration": dur, "page": page}).get("data", []):
+            for p in page_data(f"{G}/trending_pools", {"duration": dur, "page": page}):
                 _add(pools, p, now, max_age_h, f"trending_{dur}")
+    universe.errors = errors
     return pools
 
 
@@ -137,7 +147,13 @@ def collect_round(g: Gecko, out: Path, pages: int, hours: float, max_pools: int,
     idx_file = out / "pools.json"
     index = json.loads(idx_file.read_text()) if idx_file.exists() else {}
     now = int(time.time())
-    new = universe(g, pages, hours)
+    status = {"round_started": now, "errors": [], "universe_errors": 0}
+    try:
+        new = universe(g, pages, hours)
+        status["universe_errors"] = getattr(universe, "errors", 0)
+    except Exception as e:  # noqa: BLE001
+        new = {}
+        status["errors"].append(f"lista de pools: {e}")
     added = 0
     for addr, meta in list(new.items())[:max_pools]:
         if addr in index:
@@ -147,10 +163,15 @@ def collect_round(g: Gecko, out: Path, pages: int, hours: float, max_pools: int,
         meta["selected_at"] = now
         index[addr] = meta
         added += 1
+    for addr in new:
+        if addr in index:
+            index[addr]["seen_at"] = now           # GeckoTerminal la lista como activa
     # actualizar las pools vivas: las que operaron en las últimas `alive_hours` h según nuestras velas Y las que
     # GeckoTerminal lista ahora como activas. Sin lo segundo, tras más de `alive_hours` sin actualizar (PC dormido,
     # GeckoTerminal limitando) todas quedaban como «inactivas» para siempre y el recolector dejaba de traer datos.
-    todo = [a for a, m in index.items() if a in new or now - m.get("last_trade", now) < alive_hours * 3600]
+    # si GeckoTerminal no dio la lista esta vez, usar las que listó como activas en las últimas 24 h
+    todo = [a for a, m in index.items() if a in new or now - m.get("last_trade", now) < alive_hours * 3600
+            or (not new and now - m.get("seen_at", 0) < 86400)]
     log.info("Ronda: %d pools nuevas, %d a actualizar, %d en el índice", added, len(todo), len(index))
     for i, addr in enumerate(todo, 1):
         meta = index[addr]
@@ -161,16 +182,22 @@ def collect_round(g: Gecko, out: Path, pages: int, hours: float, max_pools: int,
             rows = fetch_ohlcv(g, addr, since)
         except Exception as e:  # noqa: BLE001
             log.warning("%s falló: %s", meta["name"], e)
+            status["fetch_errors"] = status.get("fetch_errors", 0) + 1
+            status["last_error"] = str(e)[:200]
             continue
         merged = {int(r[0]): r for r in old + rows}
         data = [merged[k] for k in sorted(merged)]
         f.write_text(json.dumps(data))
+        status["written"] = status.get("written", 0) + 1
         meta["collected_at"] = int(time.time())
         meta["last_trade"] = int(data[-1][0]) if data else meta["created_at"]
         if i % 20 == 0:
             idx_file.write_text(json.dumps(index, indent=1))
             log.info("%d/%d actualizadas", i, len(todo))
     idx_file.write_text(json.dumps(index, indent=1))
+    status.update(round_finished=int(time.time()), new_pools=added, todo=len(todo), index=len(index))
+    (out / "collector_status.json").write_text(json.dumps(status))
+    return status
 
 
 def main():
@@ -189,7 +216,15 @@ def main():
     g = Gecko(a.interval)
     while True:
         t0 = time.time()
-        collect_round(g, out, a.pages, a.hours, a.max_pools)
+        try:
+            collect_round(g, out, a.pages, a.hours, a.max_pools)
+        except Exception as e:  # noqa: BLE001     # nunca caerse: Docker lo reiniciaría en bucle sin datos
+            log.exception("Ronda de recogida fallida")
+            try:
+                (out / "collector_status.json").write_text(json.dumps({"round_failed": int(time.time()),
+                                                                        "errors": [str(e)[:300]]}))
+            except OSError:
+                pass
         if not a.loop:
             break
         from bot import version

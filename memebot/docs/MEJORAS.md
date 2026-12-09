@@ -136,3 +136,32 @@ qué métrica hay que revisar la vez siguiente.
 - Que vuelvan los informes (encender el PC / pasar al servidor).
 - `data_health.data.age_h` < 3 de forma estable y `crypto_brain.samples` creciendo varios cientos al día.
 - Con más datos, si algún aspirante del cerebro supera las 25 operaciones de prueba con LCB > 0.
+
+## 2026-12-09 · Sesión programada (miércoles) · informes del 5/12 02:00 al 9/12 00:01
+
+**Datos**
+- El bot estuvo apagado del 5/12 02:00 al 8/12 ~17:40 (3,5 días sin informes). Desde que volvió: 0 operaciones de
+  cripto (defensivo, pocas señales); saldo conjunto 8.379 $ (cripto 8.654 $, acciones −275 $).
+- ⚠️ **El recolector del cerebro sigue sin traer datos aunque ya tiene el arreglo del domingo** (138 h). El de
+  lanzamientos sí funciona (edad 0,3 h; 240 → 249). Hipótesis: el recolector se cae en cada ronda antes de escribir
+  (p. ej. `universe()` lanza «demasiados reintentos» con GeckoTerminal limitando) y Docker lo reinicia en bucle; sin
+  registro no se puede confirmar.
+- Copia: −5,7 % de media en las últimas 100, −27,8 % sin la mejor. **Descartada como estrategia** (suerte).
+  Cazador −683 $ (acierto 7 %). Estudio sin ventaja con 249 lanzamientos.
+- Acciones: −257 € (22 cerradas, 0 aciertos en real; Ruptura −9,8 % en 5). El histórico promete +1,2 a +5,7 % pero
+  la realidad no lo confirma todavía; las estrategias se suspenden solas si siguen así.
+- Cerebro: campeón ML con solo 6 operaciones de prueba; sigue defensivo (correcto).
+
+**Cambio**
+- `research/collect.py`: el recolector ya no se cae si GeckoTerminal falla: cada página de la lista se intenta por
+  separado, una lista vacía no impide actualizar las pools que vio activas en las últimas 24 h, y cualquier error
+  de ronda queda registrado sin tumbar el proceso.
+- Escribe `data/collector_status.json` (última ronda, páginas fallidas, velas escritas, último error) y el informe
+  lo incluye en `data_health.data.status`: la próxima sesión verá la causa exacta si vuelve a pararse.
+- Evidencia: test con GeckoTerminal caído (todas las listas dan error): antes la ronda lanzaba excepción y no
+  escribía nada; ahora actualiza la pool vista hace 1 h y deja el estado.
+
+**Qué revisar el domingo**
+- `data_health.data.age_h` < 3 y `data_health.data.status` (errores de lista / último error).
+- Si sigue parado con el estado en 0 escritas y errores 429: repartir el cupo de GeckoTerminal (bajar el ritmo del
+  cazador/panel o subir el intervalo del recolector) o añadir otra fuente de velas.

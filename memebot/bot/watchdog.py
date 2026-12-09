@@ -49,6 +49,10 @@ def data_health(work: Path, now: float | None = None) -> dict:
     for sub, (name, max_h) in DATA_CHECKS.items():
         m = newest_mtime(work / sub)
         out[sub] = {"name": name, "age_h": None if m is None else round((now - m) / 3600, 1), "max_h": max_h}
+        try:                                       # qué dice el propio recolector de su última ronda
+            out[sub]["status"] = json.loads((work / sub / "collector_status.json").read_text())
+        except (OSError, ValueError):
+            pass
     return out
 
 
