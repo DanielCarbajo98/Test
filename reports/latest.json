@@ -1,5 +1,5 @@
 {
- "generated_at": 1797100782,
+ "generated_at": 1797105661,
  "days": 30,
  "version": "4adeed98dd52",
  "crypto": {
@@ -13,20 +13,20 @@
    "daily_pnl": 0.0,
    "risk_off": "",
    "last_scan": {
-    "ts": 1797073778,
+    "ts": 1797105545,
     "discovered": 200,
-    "with_data": 200,
-    "prefilter": 10,
+    "with_data": 198,
+    "prefilter": 8,
     "analyzed": 8,
     "signals": 0,
     "rejected": {
-     "edad": 95,
-     "volumen": 161,
-     "dex": 10,
-     "liquidez": 81,
-     "pocas": 125,
-     "sin": 3,
-     "FDV": 3,
+     "liquidez": 84,
+     "edad": 100,
+     "volumen": 160,
+     "pocas": 116,
+     "dex": 14,
+     "FDV": 5,
+     "sin": 4,
      "parece": 1
     },
     "filters": {
@@ -36,7 +36,7 @@
      "max_age_h": 2160.0,
      "relaxed": true
     },
-    "queue": 2
+    "queue": 0
    },
    "interval": 20,
    "joint": {
@@ -1575,8 +1575,8 @@
  "crypto_brain": {
   "status": "defensivo",
   "status_text": "Ninguna estrategia demuestra ventaja en datos no vistos. Modo defensivo: en real no se abren posiciones.",
-  "samples": 23331,
-  "pools": 469,
+  "samples": 23424,
+  "pools": 470,
   "version": 1,
   "champion": {
    "kind": "ml",
@@ -1670,95 +1670,8 @@
    "samples": 3000,
    "pools": 60
   },
-  "updated_at": 1797073475,
+  "updated_at": 1797104404,
   "history": [
-   {
-    "ts": 1796755443,
-    "decision": "defensivo",
-    "version": 1,
-    "best": null,
-    "best_score": null,
-    "samples": 20308,
-    "pools": 409,
-    "mode": "rápido",
-    "champion": "ml",
-    "champion_exp": 33.68,
-    "candidates": [
-     {
-      "s": "momentum",
-      "e": 22.65,
-      "n": 5
-     },
-     {
-      "s": "dip",
-      "e": 29.92,
-      "n": 2
-     },
-     {
-      "s": "breakout",
-      "e": -14.37,
-      "n": 9
-     }
-    ]
-   },
-   {
-    "ts": 1796757255,
-    "decision": "defensivo",
-    "version": 1,
-    "best": null,
-    "best_score": null,
-    "samples": 20308,
-    "pools": 409,
-    "mode": "rápido",
-    "champion": "ml",
-    "champion_exp": 33.68,
-    "candidates": [
-     {
-      "s": "momentum",
-      "e": 22.65,
-      "n": 5
-     },
-     {
-      "s": "dip",
-      "e": 29.92,
-      "n": 2
-     },
-     {
-      "s": "breakout",
-      "e": -14.37,
-      "n": 9
-     }
-    ]
-   },
-   {
-    "ts": 1796759059,
-    "decision": "defensivo",
-    "version": 1,
-    "best": null,
-    "best_score": null,
-    "samples": 20308,
-    "pools": 409,
-    "mode": "rápido",
-    "champion": "ml",
-    "champion_exp": 33.68,
-    "candidates": [
-     {
-      "s": "momentum",
-      "e": 22.65,
-      "n": 5
-     },
-     {
-      "s": "dip",
-      "e": 29.92,
-      "n": 2
-     },
-     {
-      "s": "breakout",
-      "e": -14.37,
-      "n": 9
-     }
-    ]
-   },
    {
     "ts": 1796760871,
     "decision": "defensivo",
@@ -2556,6 +2469,98 @@
       "n": 5
      }
     ]
+   },
+   {
+    "ts": 1797100830,
+    "decision": "defensivo",
+    "version": 1,
+    "best": "ml",
+    "best_score": -11.52,
+    "samples": 23331,
+    "pools": 469,
+    "mode": "completo",
+    "champion": "ml",
+    "champion_exp": 9.81,
+    "candidates": [
+     {
+      "s": "momentum",
+      "e": 9.07,
+      "n": 8
+     },
+     {
+      "s": "dip",
+      "e": 0,
+      "n": 0
+     },
+     {
+      "s": "breakout",
+      "e": -26.63,
+      "n": 5
+     },
+     {
+      "s": "ml",
+      "e": -3.12,
+      "n": 26
+     }
+    ]
+   },
+   {
+    "ts": 1797102606,
+    "decision": "defensivo",
+    "version": 1,
+    "best": null,
+    "best_score": null,
+    "samples": 23331,
+    "pools": 469,
+    "mode": "rápido",
+    "champion": "ml",
+    "champion_exp": 9.81,
+    "candidates": [
+     {
+      "s": "momentum",
+      "e": 9.07,
+      "n": 8
+     },
+     {
+      "s": "dip",
+      "e": 0,
+      "n": 0
+     },
+     {
+      "s": "breakout",
+      "e": -26.63,
+      "n": 5
+     }
+    ]
+   },
+   {
+    "ts": 1797104404,
+    "decision": "defensivo",
+    "version": 1,
+    "best": null,
+    "best_score": null,
+    "samples": 23424,
+    "pools": 470,
+    "mode": "rápido",
+    "champion": "ml",
+    "champion_exp": 9.81,
+    "candidates": [
+     {
+      "s": "momentum",
+      "e": 9.07,
+      "n": 8
+     },
+     {
+      "s": "dip",
+      "e": 0,
+      "n": 0
+     },
+     {
+      "s": "breakout",
+      "e": -26.63,
+      "n": 5
+     }
+    ]
    }
   ]
  },
@@ -2570,26 +2575,6 @@
    "equity": 2450.68,
    "ret_pct": -75.49,
    "history": [
-    [
-     1795788421,
-     2643.76
-    ],
-    [
-     1795789498,
-     2643.58
-    ],
-    [
-     1795790575,
-     2674.55
-    ],
-    [
-     1795791656,
-     2658.65
-    ],
-    [
-     1795792728,
-     2668.5
-    ],
     [
      1795793802,
      2672.68
@@ -4569,6 +4554,26 @@
     [
      1797072891,
      2450.68
+    ],
+    [
+     1797100946,
+     2450.68
+    ],
+    [
+     1797102180,
+     2450.68
+    ],
+    [
+     1797103255,
+     2450.68
+    ],
+    [
+     1797104332,
+     2450.68
+    ],
+    [
+     1797105408,
+     2450.68
     ]
    ],
    "open": 26,
@@ -4585,9 +4590,9 @@
    "worst": -81.53,
    "joint": true
   },
-  "universe": 544,
-  "ts": 1797072891,
-  "live_ts": 1797073758,
+  "universe": 542,
+  "ts": 1797105408,
+  "live_ts": 1797105655,
   "committed_eur": 5050.0,
   "market_up": false,
   "closed": [
@@ -5266,9 +5271,9 @@
   ],
   "brain_meta": {
    "model": 4,
-   "stocks": 1251,
-   "split_ts": 1751376600,
-   "ts": 1797013783,
+   "stocks": 1274,
+   "split_ts": 1751463000,
+   "ts": 1797101105,
    "position_eur": 100.0,
    "broker": "xtb",
    "broker_name": "XTB",
@@ -5290,51 +5295,51 @@
      "US"
     ],
     "in_sample": {
-     "n": 6445,
+     "n": 6554,
      "win_rate": 34.0,
-     "expectancy": 0.08,
-     "lcb": -0.07
+     "expectancy": 0.06,
+     "lcb": -0.09
     },
     "out_of_sample": {
-     "n": 3671,
-     "win_rate": 36.8,
-     "expectancy": 1.12,
-     "lcb": 0.89
+     "n": 3747,
+     "win_rate": 36.4,
+     "expectancy": 1.03,
+     "lcb": 0.8
     },
     "out_of_sample_all": {
-     "n": 3671,
-     "win_rate": 36.8,
-     "expectancy": 1.12,
-     "lcb": 0.89
+     "n": 3747,
+     "win_rate": 36.4,
+     "expectancy": 1.03,
+     "lcb": 0.8
     },
     "by_region": {
      "EU": {
       "in_sample": {
-       "n": 537,
-       "win_rate": 38.0,
-       "expectancy": 0.64,
-       "lcb": 0.29
+       "n": 535,
+       "win_rate": 38.1,
+       "expectancy": 0.66,
+       "lcb": 0.31
       },
       "out_of_sample": {
-       "n": 259,
-       "win_rate": 37.8,
-       "expectancy": 0.78,
-       "lcb": 0.27
+       "n": 258,
+       "win_rate": 37.2,
+       "expectancy": 0.71,
+       "lcb": 0.19
       },
       "edge": true
      },
      "US": {
       "in_sample": {
-       "n": 5908,
+       "n": 6019,
        "win_rate": 33.6,
-       "expectancy": 0.03,
-       "lcb": -0.13
+       "expectancy": 0.01,
+       "lcb": -0.15
       },
       "out_of_sample": {
-       "n": 3412,
-       "win_rate": 36.8,
-       "expectancy": 1.15,
-       "lcb": 0.9
+       "n": 3489,
+       "win_rate": 36.3,
+       "expectancy": 1.06,
+       "lcb": 0.81
       },
       "edge": true
      }
@@ -5342,82 +5347,82 @@
     "by_broker": {
      "trade_republic": {
       "all": {
-       "n": 3743,
-       "win_rate": 34.3,
-       "expectancy": 0.06,
-       "lcb": -0.18
+       "n": 3821,
+       "win_rate": 33.9,
+       "expectancy": -0.02,
+       "lcb": -0.25
       },
       "EU": {
-       "n": 275,
-       "win_rate": 31.6,
-       "expectancy": -1.19,
-       "lcb": -1.68
+       "n": 274,
+       "win_rate": 31.4,
+       "expectancy": -1.25,
+       "lcb": -1.74
       },
       "US": {
-       "n": 3468,
-       "win_rate": 34.5,
-       "expectancy": 0.16,
-       "lcb": -0.09
+       "n": 3547,
+       "win_rate": 34.1,
+       "expectancy": 0.07,
+       "lcb": -0.17
       }
      },
      "xtb": {
       "all": {
-       "n": 3671,
-       "win_rate": 36.8,
-       "expectancy": 1.12,
-       "lcb": 0.89
+       "n": 3747,
+       "win_rate": 36.4,
+       "expectancy": 1.03,
+       "lcb": 0.8
       },
       "EU": {
-       "n": 259,
-       "win_rate": 37.8,
-       "expectancy": 0.78,
-       "lcb": 0.27
+       "n": 258,
+       "win_rate": 37.2,
+       "expectancy": 0.71,
+       "lcb": 0.19
       },
       "US": {
-       "n": 3412,
-       "win_rate": 36.8,
-       "expectancy": 1.15,
-       "lcb": 0.9
+       "n": 3489,
+       "win_rate": 36.3,
+       "expectancy": 1.06,
+       "lcb": 0.81
       }
      },
      "degiro": {
       "all": {
-       "n": 3960,
-       "win_rate": 29.6,
-       "expectancy": -2.44,
-       "lcb": -2.66
+       "n": 4045,
+       "win_rate": 29.2,
+       "expectancy": -2.51,
+       "lcb": -2.73
       },
       "EU": {
-       "n": 308,
-       "win_rate": 26.0,
-       "expectancy": -3.41,
-       "lcb": -3.84
+       "n": 307,
+       "win_rate": 25.1,
+       "expectancy": -3.49,
+       "lcb": -3.92
       },
       "US": {
-       "n": 3652,
-       "win_rate": 30.0,
-       "expectancy": -2.35,
-       "lcb": -2.59
+       "n": 3738,
+       "win_rate": 29.6,
+       "expectancy": -2.43,
+       "lcb": -2.66
       }
      },
      "ibkr": {
       "all": {
-       "n": 3700,
-       "win_rate": 36.5,
-       "expectancy": 1.05,
-       "lcb": 0.81
+       "n": 3776,
+       "win_rate": 36.1,
+       "expectancy": 0.97,
+       "lcb": 0.73
       },
       "EU": {
-       "n": 296,
-       "win_rate": 27.7,
-       "expectancy": -2.79,
-       "lcb": -3.25
+       "n": 295,
+       "win_rate": 26.8,
+       "expectancy": -2.88,
+       "lcb": -3.34
       },
       "US": {
-       "n": 3404,
-       "win_rate": 37.3,
-       "expectancy": 1.39,
-       "lcb": 1.13
+       "n": 3481,
+       "win_rate": 36.9,
+       "expectancy": 1.29,
+       "lcb": 1.04
       }
      }
     },
@@ -5428,12 +5433,12 @@
      "lcb": -4.88
     },
     "suspended": true,
-    "suspended_why": "en real rinde -4.08% por alerta frente a +1.12% esperado (16 alertas)",
+    "suspended_why": "en real rinde -4.08% por alerta frente a +1.03% esperado (16 alertas)",
     "exit_reasons_oos": {
-     "stop": 650,
-     "tendencia rota": 1488,
-     "plazo": 721,
-     "objetivo": 812
+     "stop": 670,
+     "tendencia rota": 1529,
+     "plazo": 723,
+     "objetivo": 825
     }
    },
    "Ruptura": {
@@ -5451,51 +5456,51 @@
      "US"
     ],
     "in_sample": {
-     "n": 4914,
+     "n": 5009,
      "win_rate": 33.1,
-     "expectancy": -0.37,
-     "lcb": -0.56
+     "expectancy": -0.33,
+     "lcb": -0.52
     },
     "out_of_sample": {
-     "n": 2731,
-     "win_rate": 37.4,
-     "expectancy": 1.12,
-     "lcb": 0.75
+     "n": 2776,
+     "win_rate": 37.1,
+     "expectancy": 1.02,
+     "lcb": 0.65
     },
     "out_of_sample_all": {
-     "n": 2731,
-     "win_rate": 37.4,
-     "expectancy": 1.12,
-     "lcb": 0.75
+     "n": 2776,
+     "win_rate": 37.1,
+     "expectancy": 1.02,
+     "lcb": 0.65
     },
     "by_region": {
      "EU": {
       "in_sample": {
-       "n": 360,
-       "win_rate": 35.3,
+       "n": 361,
+       "win_rate": 35.2,
        "expectancy": -0.22,
        "lcb": -0.64
       },
       "out_of_sample": {
-       "n": 175,
-       "win_rate": 40.0,
-       "expectancy": 0.49,
-       "lcb": -0.17
+       "n": 174,
+       "win_rate": 39.7,
+       "expectancy": 0.46,
+       "lcb": -0.21
       },
       "edge": false
      },
      "US": {
       "in_sample": {
-       "n": 4554,
-       "win_rate": 32.9,
-       "expectancy": -0.38,
-       "lcb": -0.58
+       "n": 4648,
+       "win_rate": 33.0,
+       "expectancy": -0.34,
+       "lcb": -0.54
       },
       "out_of_sample": {
-       "n": 2556,
-       "win_rate": 37.2,
-       "expectancy": 1.17,
-       "lcb": 0.77
+       "n": 2602,
+       "win_rate": 36.9,
+       "expectancy": 1.05,
+       "lcb": 0.67
       },
       "edge": false
      }
@@ -5503,82 +5508,82 @@
     "by_broker": {
      "trade_republic": {
       "all": {
-       "n": 2739,
-       "win_rate": 34.1,
-       "expectancy": 0.04,
-       "lcb": -0.32
+       "n": 2785,
+       "win_rate": 33.9,
+       "expectancy": -0.06,
+       "lcb": -0.42
       },
       "EU": {
-       "n": 176,
-       "win_rate": 28.4,
-       "expectancy": -1.8,
-       "lcb": -2.44
+       "n": 175,
+       "win_rate": 28.0,
+       "expectancy": -1.83,
+       "lcb": -2.46
       },
       "US": {
-       "n": 2563,
-       "win_rate": 34.5,
-       "expectancy": 0.17,
-       "lcb": -0.22
+       "n": 2610,
+       "win_rate": 34.3,
+       "expectancy": 0.05,
+       "lcb": -0.33
       }
      },
      "xtb": {
       "all": {
-       "n": 2731,
-       "win_rate": 37.4,
-       "expectancy": 1.12,
-       "lcb": 0.75
+       "n": 2776,
+       "win_rate": 37.1,
+       "expectancy": 1.02,
+       "lcb": 0.65
       },
       "EU": {
-       "n": 175,
-       "win_rate": 40.0,
-       "expectancy": 0.49,
-       "lcb": -0.17
+       "n": 174,
+       "win_rate": 39.7,
+       "expectancy": 0.46,
+       "lcb": -0.21
       },
       "US": {
-       "n": 2556,
-       "win_rate": 37.2,
-       "expectancy": 1.17,
-       "lcb": 0.77
+       "n": 2602,
+       "win_rate": 36.9,
+       "expectancy": 1.05,
+       "lcb": 0.67
       }
      },
      "degiro": {
       "all": {
-       "n": 2772,
-       "win_rate": 28.6,
-       "expectancy": -2.59,
-       "lcb": -2.94
+       "n": 2822,
+       "win_rate": 28.3,
+       "expectancy": -2.71,
+       "lcb": -3.06
       },
       "EU": {
-       "n": 183,
-       "win_rate": 21.3,
-       "expectancy": -3.83,
-       "lcb": -4.42
+       "n": 182,
+       "win_rate": 20.9,
+       "expectancy": -3.84,
+       "lcb": -4.44
       },
       "US": {
-       "n": 2589,
-       "win_rate": 29.2,
-       "expectancy": -2.5,
-       "lcb": -2.88
+       "n": 2640,
+       "win_rate": 28.8,
+       "expectancy": -2.64,
+       "lcb": -3.0
       }
      },
      "ibkr": {
       "all": {
-       "n": 2730,
-       "win_rate": 37.0,
-       "expectancy": 1.14,
-       "lcb": 0.77
+       "n": 2776,
+       "win_rate": 36.8,
+       "expectancy": 1.04,
+       "lcb": 0.68
       },
       "EU": {
-       "n": 179,
-       "win_rate": 23.5,
+       "n": 178,
+       "win_rate": 23.0,
        "expectancy": -3.33,
        "lcb": -3.93
       },
       "US": {
-       "n": 2551,
-       "win_rate": 38.0,
-       "expectancy": 1.45,
-       "lcb": 1.06
+       "n": 2598,
+       "win_rate": 37.7,
+       "expectancy": 1.34,
+       "lcb": 0.95
       }
      }
     },
@@ -5591,9 +5596,9 @@
     "suspended": false,
     "suspended_why": "",
     "exit_reasons_oos": {
-     "objetivo": 772,
-     "tendencia rota": 902,
-     "stop": 920,
+     "objetivo": 782,
+     "tendencia rota": 919,
+     "stop": 938,
      "plazo": 137
     }
    },
@@ -5613,22 +5618,22 @@
      "US"
     ],
     "in_sample": {
-     "n": 2330,
-     "win_rate": 41.1,
-     "expectancy": 2.2,
-     "lcb": 1.67
+     "n": 2358,
+     "win_rate": 41.0,
+     "expectancy": 2.18,
+     "lcb": 1.65
     },
     "out_of_sample": {
-     "n": 2081,
-     "win_rate": 45.1,
-     "expectancy": 5.38,
-     "lcb": 4.76
+     "n": 2101,
+     "win_rate": 45.0,
+     "expectancy": 5.33,
+     "lcb": 4.72
     },
     "out_of_sample_all": {
-     "n": 2081,
-     "win_rate": 45.1,
-     "expectancy": 5.38,
-     "lcb": 4.76
+     "n": 2101,
+     "win_rate": 45.0,
+     "expectancy": 5.33,
+     "lcb": 4.72
     },
     "by_region": {
      "EU": {
@@ -5641,23 +5646,23 @@
       "out_of_sample": {
        "n": 44,
        "win_rate": 47.7,
-       "expectancy": 2.24,
-       "lcb": -0.48
+       "expectancy": 2.16,
+       "lcb": -0.55
       },
       "edge": true
      },
      "US": {
       "in_sample": {
-       "n": 2289,
+       "n": 2317,
        "win_rate": 40.9,
-       "expectancy": 2.2,
-       "lcb": 1.66
+       "expectancy": 2.18,
+       "lcb": 1.65
       },
       "out_of_sample": {
-       "n": 2037,
-       "win_rate": 45.0,
-       "expectancy": 5.44,
-       "lcb": 4.81
+       "n": 2057,
+       "win_rate": 44.9,
+       "expectancy": 5.4,
+       "lcb": 4.77
       },
       "edge": true
      }
@@ -5665,82 +5670,82 @@
     "by_broker": {
      "trade_republic": {
       "all": {
-       "n": 2109,
-       "win_rate": 43.2,
-       "expectancy": 4.31,
-       "lcb": 3.7
+       "n": 2129,
+       "win_rate": 43.1,
+       "expectancy": 4.26,
+       "lcb": 3.66
       },
       "EU": {
        "n": 44,
-       "win_rate": 40.9,
-       "expectancy": -0.04,
-       "lcb": -2.72
+       "win_rate": 38.6,
+       "expectancy": -0.11,
+       "lcb": -2.79
       },
       "US": {
-       "n": 2065,
+       "n": 2085,
        "win_rate": 43.2,
-       "expectancy": 4.4,
-       "lcb": 3.78
+       "expectancy": 4.36,
+       "lcb": 3.74
       }
      },
      "xtb": {
       "all": {
-       "n": 2081,
-       "win_rate": 45.1,
-       "expectancy": 5.38,
-       "lcb": 4.76
+       "n": 2101,
+       "win_rate": 45.0,
+       "expectancy": 5.33,
+       "lcb": 4.72
       },
       "EU": {
        "n": 44,
        "win_rate": 47.7,
-       "expectancy": 2.24,
-       "lcb": -0.48
+       "expectancy": 2.16,
+       "lcb": -0.55
       },
       "US": {
-       "n": 2037,
-       "win_rate": 45.0,
-       "expectancy": 5.44,
-       "lcb": 4.81
+       "n": 2057,
+       "win_rate": 44.9,
+       "expectancy": 5.4,
+       "lcb": 4.77
       }
      },
      "degiro": {
       "all": {
-       "n": 2172,
-       "win_rate": 39.1,
-       "expectancy": 1.61,
-       "lcb": 1.03
+       "n": 2192,
+       "win_rate": 39.0,
+       "expectancy": 1.56,
+       "lcb": 0.98
       },
       "EU": {
        "n": 44,
        "win_rate": 34.1,
-       "expectancy": -2.08,
-       "lcb": -4.74
+       "expectancy": -2.15,
+       "lcb": -4.82
       },
       "US": {
-       "n": 2128,
-       "win_rate": 39.2,
-       "expectancy": 1.69,
-       "lcb": 1.1
+       "n": 2148,
+       "win_rate": 39.1,
+       "expectancy": 1.63,
+       "lcb": 1.05
       }
      },
      "ibkr": {
       "all": {
-       "n": 2074,
-       "win_rate": 45.0,
-       "expectancy": 5.52,
-       "lcb": 4.9
+       "n": 2094,
+       "win_rate": 44.9,
+       "expectancy": 5.47,
+       "lcb": 4.86
       },
       "EU": {
        "n": 44,
        "win_rate": 34.1,
-       "expectancy": -1.69,
-       "lcb": -4.37
+       "expectancy": -1.76,
+       "lcb": -4.44
       },
       "US": {
-       "n": 2030,
-       "win_rate": 45.3,
-       "expectancy": 5.68,
-       "lcb": 5.04
+       "n": 2050,
+       "win_rate": 45.1,
+       "expectancy": 5.63,
+       "lcb": 5.0
       }
      }
     },
@@ -5753,30 +5758,30 @@
     "suspended": false,
     "suspended_why": "",
     "exit_reasons_oos": {
-     "plazo": 813,
-     "stop": 620,
-     "tendencia rota": 304,
-     "objetivo": 344
+     "plazo": 819,
+     "stop": 627,
+     "tendencia rota": 306,
+     "objetivo": 349
     }
    }
   },
   "lessons": [
-   "«Retroceso en tendencia»: con stop a 3.0 ATR, objetivo a 5.0 ATR y plazo de 40 días, en datos recientes no vistos acierta el 36.8% con +1.12% de media por operación (3671 operaciones).",
-   "«Retroceso en tendencia»: la salida más frecuente es «tendencia rota» (1488 de 3671).",
-   "«Retroceso en tendencia»: solo se activa en Europa (euros), EE. UU.: en el resto no gana después de costes (contando todas las bolsas saldría +1.12%).",
-   "«Retroceso en tendencia» por broker (media por operación con 100 €): XTB +1.12% · Interactive Brokers +1.05% · Trade Republic +0.06% · DEGIRO -2.44%.",
+   "«Retroceso en tendencia»: con stop a 3.0 ATR, objetivo a 5.0 ATR y plazo de 40 días, en datos recientes no vistos acierta el 36.4% con +1.03% de media por operación (3747 operaciones).",
+   "«Retroceso en tendencia»: la salida más frecuente es «tendencia rota» (1529 de 3747).",
+   "«Retroceso en tendencia»: solo se activa en Europa (euros), EE. UU.: en el resto no gana después de costes (contando todas las bolsas saldría +1.03%).",
+   "«Retroceso en tendencia» por broker (media por operación con 100 €): XTB +1.03% · Interactive Brokers +0.97% · Trade Republic -0.02% · DEGIRO -2.51%.",
    "«Retroceso en tendencia»: con tu broker, compensa a partir de ~100 € por operación (por debajo, la comisión se come la ganancia).",
-   "«Retroceso en tendencia» en real: 16 alertas cerradas, acierto 0.0%, media -4.08%. SUSPENDIDA: en real rinde -4.08% por alerta frente a +1.12% esperado (16 alertas).",
-   "«Ruptura»: con stop a 3.0 ATR, objetivo a 6.0 ATR y plazo de 60 días, en datos recientes no vistos acierta el 37.4% con +1.12% de media por operación (2731 operaciones).",
-   "«Ruptura»: la salida más frecuente es «stop» (920 de 2731).",
-   "«Ruptura»: solo se activa en Europa (euros), EE. UU.: en el resto no gana después de costes (contando todas las bolsas saldría +1.12%).",
-   "«Ruptura» por broker (media por operación con 100 €): Interactive Brokers +1.14% · XTB +1.12% · Trade Republic +0.04% · DEGIRO -2.59%.",
+   "«Retroceso en tendencia» en real: 16 alertas cerradas, acierto 0.0%, media -4.08%. SUSPENDIDA: en real rinde -4.08% por alerta frente a +1.03% esperado (16 alertas).",
+   "«Ruptura»: con stop a 3.0 ATR, objetivo a 6.0 ATR y plazo de 60 días, en datos recientes no vistos acierta el 37.1% con +1.02% de media por operación (2776 operaciones).",
+   "«Ruptura»: la salida más frecuente es «stop» (938 de 2776).",
+   "«Ruptura»: solo se activa en Europa (euros), EE. UU.: en el resto no gana después de costes (contando todas las bolsas saldría +1.02%).",
+   "«Ruptura» por broker (media por operación con 100 €): Interactive Brokers +1.04% · XTB +1.02% · Trade Republic -0.06% · DEGIRO -2.71%.",
    "«Ruptura»: con tu broker, compensa a partir de ~100 € por operación (por debajo, la comisión se come la ganancia).",
    "«Ruptura» en real: 5 alertas cerradas, acierto 0.0%, media -9.76%.",
-   "«Momentum»: con stop a 4.0 ATR, objetivo a 10.0 ATR y plazo de 60 días, en datos recientes no vistos acierta el 45.1% con +5.38% de media por operación (2081 operaciones).",
-   "«Momentum»: la salida más frecuente es «plazo» (813 de 2081).",
-   "«Momentum»: solo se activa en Europa (euros), EE. UU.: en el resto no gana después de costes (contando todas las bolsas saldría +5.38%).",
-   "«Momentum» por broker (media por operación con 100 €): Interactive Brokers +5.52% · XTB +5.38% · Trade Republic +4.31% · DEGIRO +1.61%.",
+   "«Momentum»: con stop a 4.0 ATR, objetivo a 10.0 ATR y plazo de 60 días, en datos recientes no vistos acierta el 45.0% con +5.33% de media por operación (2101 operaciones).",
+   "«Momentum»: la salida más frecuente es «plazo» (819 de 2101).",
+   "«Momentum»: solo se activa en Europa (euros), EE. UU.: en el resto no gana después de costes (contando todas las bolsas saldría +5.33%).",
+   "«Momentum» por broker (media por operación con 100 €): Interactive Brokers +5.47% · XTB +5.33% · Trade Republic +4.26% · DEGIRO +1.56%.",
    "«Momentum»: con tu broker, compensa a partir de ~100 € por operación (por debajo, la comisión se come la ganancia).",
    "«Momentum» en real: 5 alertas cerradas, acierto 0.0%, media -2.30%."
   ],
@@ -5986,100 +5991,49 @@
      "active": true,
      "oos_exp": 5.38
     }
+   },
+   {
+    "ts": 1797101105,
+    "Retroceso en tendencia": {
+     "active": false,
+     "oos_exp": 1.03
+    },
+    "Ruptura": {
+     "active": true,
+     "oos_exp": 1.02
+    },
+    "Momentum": {
+     "active": true,
+     "oos_exp": 5.33
+    }
    }
   ]
  },
  "hunter": {
   "summary": {
    "cazador": {
-    "equity": 305.04,
-    "pnl": -694.96,
-    "open": 6,
+    "equity": 291.78,
+    "pnl": -708.22,
+    "open": 3,
     "closed": 300,
-    "win_rate": 7.3,
+    "win_rate": 7.7,
     "best_x": 4.89,
     "worst_pct": -100.0,
-    "mean_pct": -22.07
+    "mean_pct": -21.72
    },
    "copia": {
-    "equity": 1271.04,
-    "pnl": 271.04,
+    "equity": 1365.75,
+    "pnl": 365.75,
     "open": 25,
     "closed": 300,
-    "win_rate": 25.3,
+    "win_rate": 26.3,
     "best_x": 28.46,
     "worst_pct": -100.0,
-    "mean_pct": -2.18
+    "mean_pct": 3.67
    }
   },
   "closed": {
    "cazador": [
-    {
-     "pair": "HrKTfWwamHSqJcdCJ6aaSVDJLhBxvS3TZhfPCdvsX9gc",
-     "mint": "BR3LGgEqvuQLtBZLqLmSPgwweGTUsB2w7rw56mM5neFB",
-     "name": "PUFF / SPCX",
-     "source": "cazador",
-     "entry": 5.545472765568445e-06,
-     "qty": 901636.3818509293,
-     "cost_usd": 10.0,
-     "got_usd": 19.612768081086514,
-     "ts": 1796397700,
-     "half": true,
-     "peak": 3.6501209394541747,
-     "last": 8.83288832255122e-06,
-     "stop": 0.5,
-     "trail": 0.3,
-     "hours": 24,
-     "missing_since": null,
-     "exit": 8.83288832255122e-06,
-     "exit_ts": 1796398060,
-     "reason": "stop dinámico (30 % desde el máximo 3.7x)",
-     "ret": 0.9612768081086513
-    },
-    {
-     "pair": "A2P4xwsmqaYvc7EAXAJYNPqyg1KMqrMtPczNna2JvMjV",
-     "mint": "6VKuGfDW869rG8Lx6qYWcktXFkkbuStRu3mz36NTpump",
-     "name": "WINNER / SOL",
-     "source": "cazador",
-     "entry": 8.162386411166638e-05,
-     "qty": 122513.19033756349,
-     "cost_usd": 10.0,
-     "got_usd": 3.1946899197431775,
-     "ts": 1796398300,
-     "half": false,
-     "peak": 1.0,
-     "last": 2.6882776895672937e-05,
-     "stop": 0.5,
-     "trail": 0.3,
-     "hours": 24,
-     "missing_since": null,
-     "exit": 2.6882776895672937e-05,
-     "exit_ts": 1796398720,
-     "reason": "stop −50 %",
-     "ret": -0.6805310080256822
-    },
-    {
-     "pair": "7s8YLG9vWin9x6q7Msh8AKwBi3MsThqigLzF7erDNTSa",
-     "mint": "HwSxgGHrV9hBLz2K96zvwSctaBQZgvEoJPkckFhcV9RD",
-     "name": "GROKSIE / SOL",
-     "source": "cazador",
-     "entry": 6.500441769763664e-05,
-     "qty": 153835.69846766844,
-     "cost_usd": 10.0,
-     "got_usd": 0.0001577223671251775,
-     "ts": 1796398540,
-     "half": false,
-     "peak": 1.0,
-     "last": 1.0569742920479414e-09,
-     "stop": 0.5,
-     "trail": 0.3,
-     "hours": 24,
-     "missing_since": null,
-     "exit": 1.0569742920479414e-09,
-     "exit_ts": 1796398780,
-     "reason": "stop −50 %",
-     "ret": -0.9999842277632874
-    },
     {
      "pair": "XZRb8L9ed3L7FFsDxSZj45irzBzeDDbExyyVUvzSZSP",
      "mint": "QF1mVhqG1jeQHGuTG1tiQdgsKts6mhUFRdHGkQrPur6",
@@ -8213,308 +8167,75 @@
      "exit_ts": 1797018304,
      "reason": "stop dinámico (30 % desde el máximo 2.2x)",
      "ret": 0.7503455308604086
+    },
+    {
+     "pair": "5XZ4Siz3Sf6HTAif4gKXet4EYxZ5nyvAb3rKUbjtvEaD",
+     "mint": "27oEA3jxtkX2yUX8FQAUMQZNG7Z37wFHadiLpCHvpump",
+     "name": "TA / SOL",
+     "source": "cazador",
+     "entry": 3.1220695705941e-05,
+     "qty": 320300.35762774805,
+     "cost_usd": 10.0,
+     "got_usd": 0.3409148274273146,
+     "ts": 1797073602,
+     "half": false,
+     "peak": 1.0,
+     "last": 1.0972781534795442e-06,
+     "stop": 0.5,
+     "trail": 0.3,
+     "hours": 24,
+     "missing_since": null,
+     "exit": 1.0972781534795442e-06,
+     "exit_ts": 1797101770,
+     "reason": "stop −50 %",
+     "ret": -0.9659085172572686
+    },
+    {
+     "pair": "CLnF5agfMpvf9uFWuTSG6Jo5L7LSEMWuN1oKTNNFgj8H",
+     "mint": "28boYkp7EWqbSKVdeai3xiHi6X5skvdsb2DPwKsEKLWv",
+     "name": "POISHOUSE / SOL",
+     "source": "cazador",
+     "entry": 4.062605761779884e-05,
+     "qty": 246147.43803294518,
+     "cost_usd": 10.0,
+     "got_usd": 10.45782005226771,
+     "ts": 1797016744,
+     "half": false,
+     "peak": 1.0,
+     "last": 4.38e-05,
+     "stop": 0.5,
+     "trail": 0.3,
+     "hours": 24,
+     "missing_since": null,
+     "exit": 4.38e-05,
+     "exit_ts": 1797103158,
+     "reason": "plazo de 24 h",
+     "ret": 0.045782005226771005
+    },
+    {
+     "pair": "B9dwyM8RF6wmoLMjCMozNXHnyd2FJMewjjD2r7r1ZR1u",
+     "mint": "14BFbX54dwAxDxs5kgg7xhDUvHAPfFVb8B9vnkVWpump",
+     "name": "DRAGON / SPCX",
+     "source": "cazador",
+     "entry": 3.44825977588564e-06,
+     "qty": 2900013.5285432874,
+     "cost_usd": 10.0,
+     "got_usd": 8.849739283973266,
+     "ts": 1797018664,
+     "half": false,
+     "peak": 1.0,
+     "last": 3.146e-06,
+     "stop": 0.5,
+     "trail": 0.3,
+     "hours": 24,
+     "missing_since": null,
+     "exit": 3.146e-06,
+     "exit_ts": 1797105078,
+     "reason": "plazo de 24 h",
+     "ret": -0.11502607160267342
     }
    ],
    "copia": [
-    {
-     "pair": "EhAyadcjwbJgSgNikvrbvC1mewrRUnBbR9Czcy7PZ63N",
-     "mint": "2QDymtwH6y18X5CsDhbm3FNuecjwKR265BXYuV4Z8KD4",
-     "name": "Shitcoin",
-     "source": "copia",
-     "wallet": "Fn9n3ftUzjhcmoLwXbTqJdATzamCp3xPEu4LmLSS8ELr",
-     "entry": 5.199721528823987e-06,
-     "qty": 1923179.9134946528,
-     "cost_usd": 10.0,
-     "got_usd": 0.0,
-     "ts": 1796744662,
-     "half": false,
-     "peak": 1.0,
-     "last": 0.0,
-     "stop": 0.5,
-     "trail": 0.3,
-     "hours": 24,
-     "missing_since": 1796754982.9918313,
-     "exit": 0.0,
-     "exit_ts": 1796762295,
-     "reason": "desaparecido (posible rug)",
-     "ret": -1.0
-    },
-    {
-     "pair": "2ouznumY92dYCUgBkQ5eHkQtVs86V2DaQ88LnyJbAJHD",
-     "mint": "BTNAtxu6XVkufaMLNLtdGHQecL1LaqiNSGwERgfPNbja",
-     "name": "PEAK",
-     "source": "copia",
-     "wallet": "H9SaZazTkfFYgqXoEYDzfQNVLnDLph7C65BB4vX9c9Sw",
-     "entry": 5.151044295316598e-06,
-     "qty": 1941353.9132428237,
-     "cost_usd": 10.0,
-     "got_usd": 0.0,
-     "ts": 1796744782,
-     "half": false,
-     "peak": 1.0,
-     "last": 0.0,
-     "stop": 0.5,
-     "trail": 0.3,
-     "hours": 24,
-     "missing_since": 1796754982.9918313,
-     "exit": 0.0,
-     "exit_ts": 1796762295,
-     "reason": "desaparecido (posible rug)",
-     "ret": -1.0
-    },
-    {
-     "pair": "G8npKL1cV9d8RSFfUpCzNLBNUetA5n3EAZUDsjRMeiY8",
-     "mint": "6tfbLrzkNzeGqDWwrvsM4Za5RyvBEARW6mdgH6oEXZgL",
-     "name": "NEURALESE",
-     "source": "copia",
-     "wallet": "Fn9n3ftUzjhcmoLwXbTqJdATzamCp3xPEu4LmLSS8ELr",
-     "entry": 8.8314388299227e-06,
-     "qty": 1132318.3223687152,
-     "cost_usd": 10.0,
-     "got_usd": 0.0,
-     "ts": 1796744902,
-     "half": false,
-     "peak": 1.0,
-     "last": 0.0,
-     "stop": 0.5,
-     "trail": 0.3,
-     "hours": 24,
-     "missing_since": 1796754982.9918313,
-     "exit": 0.0,
-     "exit_ts": 1796762295,
-     "reason": "desaparecido (posible rug)",
-     "ret": -1.0
-    },
-    {
-     "pair": "9aAX5LfPT2reSdPtK2MzTegP5UdzqsCb6XzgA8V9j34B",
-     "mint": "Dj6ZSGAwyi3d9fQ2BSuaXc9wLZxzbsunRF7vs7QvajGE",
-     "name": "PEAK",
-     "source": "copia",
-     "wallet": "Fn9n3ftUzjhcmoLwXbTqJdATzamCp3xPEu4LmLSS8ELr",
-     "entry": 3.972239877225921e-06,
-     "qty": 1258735.6641441886,
-     "cost_usd": 10.0,
-     "got_usd": 10.60158505157403,
-     "ts": 1796745022,
-     "half": true,
-     "peak": 2.89753150662191,
-     "last": 0.0,
-     "stop": 0.5,
-     "trail": 0.3,
-     "hours": 24,
-     "missing_since": 1796754982.9918313,
-     "exit": 0.0,
-     "exit_ts": 1796762295,
-     "reason": "desaparecido (posible rug)",
-     "ret": 0.06015850515740295
-    },
-    {
-     "pair": "HwmrscPnthyTwkW7LtcZxaxND5pJwF8HYfKevuh9ttQE",
-     "mint": "9uNXAJaHWQNLNoUGytq82hMuVRcrQPf4WFTNTeaHATmM",
-     "name": "Blip",
-     "source": "copia",
-     "wallet": "Fn9n3ftUzjhcmoLwXbTqJdATzamCp3xPEu4LmLSS8ELr",
-     "entry": 5.2813555991454325e-06,
-     "qty": 946726.6322322704,
-     "cost_usd": 10.0,
-     "got_usd": 10.04940165108288,
-     "ts": 1796745262,
-     "half": true,
-     "peak": 2.3452150105041807,
-     "last": 0.0,
-     "stop": 0.5,
-     "trail": 0.3,
-     "hours": 24,
-     "missing_since": 1796754982.9918313,
-     "exit": 0.0,
-     "exit_ts": 1796762295,
-     "reason": "desaparecido (posible rug)",
-     "ret": 0.004940165108287875
-    },
-    {
-     "pair": "Hc5sZ4GeddYWsQNYMyT5K6JcXd6mvHXrVMwDoAEg7nNJ",
-     "mint": "4DCtB9dbEWYT3oe8RnYkScyq8RwxW8qimPY8Fg7phrGF",
-     "name": "Kibo",
-     "source": "copia",
-     "wallet": "Fn9n3ftUzjhcmoLwXbTqJdATzamCp3xPEu4LmLSS8ELr",
-     "entry": 5.834068707857076e-06,
-     "qty": 1714069.6314619032,
-     "cost_usd": 10.0,
-     "got_usd": 0.0,
-     "ts": 1796746342,
-     "half": false,
-     "peak": 1.0,
-     "last": 0.0,
-     "stop": 0.5,
-     "trail": 0.3,
-     "hours": 24,
-     "missing_since": 1796754982.9918313,
-     "exit": 0.0,
-     "exit_ts": 1796762415,
-     "reason": "desaparecido (posible rug)",
-     "ret": -1.0
-    },
-    {
-     "pair": "681DgCHEP2cEBdNgEZCjGW2p9v3v4THvkW6p1PiJLb2K",
-     "mint": "BonPRnAmMFMNifSJGdqEVDE3Cxm3KWfqFf82BmRhWrVU",
-     "name": "梁杰财",
-     "source": "copia",
-     "wallet": "Fn9n3ftUzjhcmoLwXbTqJdATzamCp3xPEu4LmLSS8ELr",
-     "entry": 1.0342436941465967e-05,
-     "qty": 966890.1107733098,
-     "cost_usd": 10.0,
-     "got_usd": 0.0,
-     "ts": 1796746582,
-     "half": false,
-     "peak": 1.0,
-     "last": 0.0,
-     "stop": 0.5,
-     "trail": 0.3,
-     "hours": 24,
-     "missing_since": 1796754982.9918313,
-     "exit": 0.0,
-     "exit_ts": 1796762415,
-     "reason": "desaparecido (posible rug)",
-     "ret": -1.0
-    },
-    {
-     "pair": "HChDgzFk9CLD8PHkCYiFP14gmznAViorGdhfuSTdUDT8",
-     "mint": "72PKGo2LhBXRAXXAJjcvaqmweWT1wAyNMTxozsUcwhgs",
-     "name": "STC",
-     "source": "copia",
-     "wallet": "Fn9n3ftUzjhcmoLwXbTqJdATzamCp3xPEu4LmLSS8ELr",
-     "entry": 0.00013247181737680236,
-     "qty": 75487.75428630254,
-     "cost_usd": 10.0,
-     "got_usd": 0.0,
-     "ts": 1796753062,
-     "half": false,
-     "peak": 1.0,
-     "last": 0.0,
-     "stop": 0.5,
-     "trail": 0.3,
-     "hours": 24,
-     "missing_since": 1796756602.994627,
-     "exit": 0.0,
-     "exit_ts": 1796762415,
-     "reason": "desaparecido (posible rug)",
-     "ret": -1.0
-    },
-    {
-     "pair": "3Nk55N9wv4DSwu1s62F2huvvJT7GPQSqF9ZiZ3nHZter",
-     "mint": "6vi63H1cvDf9uNtSL91vCEA6es5HJbMCi8qySJkVpump",
-     "name": "MUSK WOW",
-     "source": "copia",
-     "wallet": "H9SaZazTkfFYgqXoEYDzfQNVLnDLph7C65BB4vX9c9Sw",
-     "entry": 2.6290928566776636e-05,
-     "qty": 380359.330960901,
-     "cost_usd": 10.0,
-     "got_usd": 0.4225033243183376,
-     "ts": 1796762475,
-     "half": false,
-     "peak": 1.0,
-     "last": 1.1451551256576366e-06,
-     "stop": 0.5,
-     "trail": 0.3,
-     "hours": 24,
-     "missing_since": null,
-     "exit": 1.1451551256576366e-06,
-     "exit_ts": 1796762558,
-     "reason": "stop −50 %",
-     "ret": -0.9577496675681663
-    },
-    {
-     "pair": "BvPC4icagfCduLK3mvj12PLSQzRnDUM9m4ZTQhxggmPk",
-     "mint": "2qKQPkYWiKkF5Vzp6KJQe9KPrnB6oMQEFGdBmzYLoR2Y",
-     "name": "Tamtry",
-     "source": "copia",
-     "wallet": "H9SaZazTkfFYgqXoEYDzfQNVLnDLph7C65BB4vX9c9Sw",
-     "entry": 9.227857755844114e-06,
-     "qty": 1083675.13507313,
-     "cost_usd": 10.0,
-     "got_usd": 0.9598186528602167,
-     "ts": 1796762475,
-     "half": false,
-     "peak": 1.0,
-     "last": 9.131e-07,
-     "stop": 0.5,
-     "trail": 0.3,
-     "hours": 24,
-     "missing_since": null,
-     "exit": 9.131e-07,
-     "exit_ts": 1796763680,
-     "reason": "stop −50 %",
-     "ret": -0.9040181347139783
-    },
-    {
-     "pair": "9dJkqJ5MV8HrZgWLFCyJeDW8bFfstEfnrQqyqkGvGc6b",
-     "mint": "BKKzDNjF69Lju3jfgCmyamPXC69Pu91LEwtXNhgrpump",
-     "name": "INU",
-     "source": "copia",
-     "wallet": "H9SaZazTkfFYgqXoEYDzfQNVLnDLph7C65BB4vX9c9Sw",
-     "entry": 2.7339269227982885e-05,
-     "qty": 182887.11224520556,
-     "cost_usd": 10.0,
-     "got_usd": 10.265721363565987,
-     "ts": 1796762475,
-     "half": true,
-     "peak": 2.2204889523616362,
-     "last": 2.4339236679826854e-06,
-     "stop": 0.5,
-     "trail": 0.3,
-     "hours": 24,
-     "missing_since": null,
-     "exit": 2.4339236679826854e-06,
-     "exit_ts": 1796764437,
-     "reason": "stop dinámico (30 % desde el máximo 2.2x)",
-     "ret": 0.02657213635659872
-    },
-    {
-     "pair": "3AFxQxz38vX83Q9aGM8MbtMN1CU6hNnYFwGeebnUjMy7",
-     "mint": "24EhawFivVSoy9tGm2VVYRT3XHPk42XQZ6RF7WPiDbVg",
-     "name": "Gold",
-     "source": "copia",
-     "wallet": "Fn9n3ftUzjhcmoLwXbTqJdATzamCp3xPEu4LmLSS8ELr",
-     "entry": 5.533895830411229e-06,
-     "qty": 1807045.2184960789,
-     "cost_usd": 10.0,
-     "got_usd": 0.5044655854666764,
-     "ts": 1796764557,
-     "half": false,
-     "peak": 1.0,
-     "last": 2.878e-07,
-     "stop": 0.5,
-     "trail": 0.3,
-     "hours": 24,
-     "missing_since": null,
-     "exit": 2.878e-07,
-     "exit_ts": 1796764677,
-     "reason": "stop −50 %",
-     "ret": -0.9495534414533323
-    },
-    {
-     "pair": "7nfJeznqo7aufq3ahK8pGXZ6qbTLKKtK4VdXaNU8ugwt",
-     "mint": "FNGBeusJkebuyCgHwGU1ajdFya8J9uAghYFnLmWnpump",
-     "name": "Starknet",
-     "source": "copia",
-     "wallet": "Fn9n3ftUzjhcmoLwXbTqJdATzamCp3xPEu4LmLSS8ELr",
-     "entry": 2.8168658568270622e-05,
-     "qty": 177502.24022495822,
-     "cost_usd": 10.0,
-     "got_usd": 10.291661328942986,
-     "ts": 1796762475,
-     "half": true,
-     "peak": 4.515656991322937,
-     "last": 1.231231399227628e-06,
-     "stop": 0.5,
-     "trail": 0.3,
-     "hours": 24,
-     "missing_since": null,
-     "exit": 1.231231399227628e-06,
-     "exit_ts": 1796764737,
-     "reason": "stop dinámico (30 % desde el máximo 4.5x)",
-     "ret": 0.029166132894298702
-    },
     {
      "pair": "CsZvRsV1CRcKggQq7CX8m9vq7dRZRkVYFQfW8CLPtFHu",
      "mint": "122fyyHEsS55FhYkXdZo38gsymzaZD4BB7T6b4UdENxj",
@@ -10515,11 +10236,310 @@
      "exit_ts": 1797072897,
      "reason": "stop −50 %",
      "ret": -0.6308801907575554
+    },
+    {
+     "pair": "4XF62H1xZsF3PNqpryuNHYbN81MEiJRvyHe5w1UgsE73",
+     "mint": "CQQXdTEPMCJbWAjYUgB2rfU3f9fmwLSZpKsJVY23Ddv",
+     "name": "ETCHY",
+     "source": "copia",
+     "wallet": "Fn9n3ftUzjhcmoLwXbTqJdATzamCp3xPEu4LmLSS8ELr",
+     "entry": 4.08605976525368e-05,
+     "qty": 244734.5505084446,
+     "cost_usd": 10.0,
+     "got_usd": 3.919350406027588,
+     "ts": 1797073242,
+     "half": false,
+     "peak": 1.0,
+     "last": 1.651e-05,
+     "stop": 0.5,
+     "trail": 0.3,
+     "hours": 24,
+     "missing_since": null,
+     "exit": 1.651e-05,
+     "exit_ts": 1797100779,
+     "reason": "stop −50 %",
+     "ret": -0.6080649593972411
+    },
+    {
+     "pair": "4P1nKjnW8enijMRD7r9ueJT4ZuKrfRddC7K5boqTdyUy",
+     "mint": "7x7gRqz2khJiixmJHwo5VhrKZ3CRHRfLhY9DXrWg17RS",
+     "name": "PREDICT",
+     "source": "copia",
+     "wallet": "Fn9n3ftUzjhcmoLwXbTqJdATzamCp3xPEu4LmLSS8ELr",
+     "entry": 0.002954163773701717,
+     "qty": 3385.052680227506,
+     "cost_usd": 10.0,
+     "got_usd": 1.2208057089133288,
+     "ts": 1797073482,
+     "half": false,
+     "peak": 1.0,
+     "last": 0.0003718,
+     "stop": 0.5,
+     "trail": 0.3,
+     "hours": 24,
+     "missing_since": null,
+     "exit": 0.0003718,
+     "exit_ts": 1797100779,
+     "reason": "stop −50 %",
+     "ret": -0.8779194291086672
+    },
+    {
+     "pair": "9eUVvrdLk54ATu5P7kiSAc4shuyhTjEgiDPmX91BEPAK",
+     "mint": "2XA9uAxHHqoHc7ucb2zm5m2SdU4PdGAurg26r1Wvpump",
+     "name": "NDAQPHX",
+     "source": "copia",
+     "wallet": "Fn9n3ftUzjhcmoLwXbTqJdATzamCp3xPEu4LmLSS8ELr",
+     "entry": 4.237491972306517e-05,
+     "qty": 235988.647656526,
+     "cost_usd": 10.0,
+     "got_usd": 4.415654382895554,
+     "ts": 1797073602,
+     "half": false,
+     "peak": 1.0,
+     "last": 1.929e-05,
+     "stop": 0.5,
+     "trail": 0.3,
+     "hours": 24,
+     "missing_since": null,
+     "exit": 1.929e-05,
+     "exit_ts": 1797100779,
+     "reason": "stop −50 %",
+     "ret": -0.5584345617104446
+    },
+    {
+     "pair": "5XZ4Siz3Sf6HTAif4gKXet4EYxZ5nyvAb3rKUbjtvEaD",
+     "mint": "27oEA3jxtkX2yUX8FQAUMQZNG7Z37wFHadiLpCHvpump",
+     "name": "TA",
+     "source": "copia",
+     "wallet": "Fn9n3ftUzjhcmoLwXbTqJdATzamCp3xPEu4LmLSS8ELr",
+     "entry": 2.9992205344026776e-05,
+     "qty": 333419.96313024015,
+     "cost_usd": 10.0,
+     "got_usd": 0.3548788082324646,
+     "ts": 1797073362,
+     "half": false,
+     "peak": 1.0,
+     "last": 1.0972781534795442e-06,
+     "stop": 0.5,
+     "trail": 0.3,
+     "hours": 24,
+     "missing_since": null,
+     "exit": 1.0972781534795442e-06,
+     "exit_ts": 1797101770,
+     "reason": "stop −50 %",
+     "ret": -0.9645121191767535
+    },
+    {
+     "pair": "FEiK2eRbidCD6z1t3pdP1fh3h1epBZjJsSCP8AQ4rYAg",
+     "mint": "Grdn7iUTpmKmhaGRtvDf4sJzccE3Xg54R5HMFpbnmeta",
+     "name": "GARDEN",
+     "source": "copia",
+     "wallet": "Fn9n3ftUzjhcmoLwXbTqJdATzamCp3xPEu4LmLSS8ELr",
+     "entry": 0.004651688276185037,
+     "qty": 2149.757121773698,
+     "cost_usd": 10.0,
+     "got_usd": 9.841540711634034,
+     "ts": 1797015964,
+     "half": false,
+     "peak": 1.0,
+     "last": 0.004719564901845956,
+     "stop": 0.5,
+     "trail": 0.3,
+     "hours": 24,
+     "missing_since": null,
+     "exit": 0.004719564901845956,
+     "exit_ts": 1797102484,
+     "reason": "plazo de 24 h",
+     "ret": -0.015845928836596634
+    },
+    {
+     "pair": "BytyoxGquk5HXSwsCTBiqff3QUzgZPW6VGALCrMsnpB5",
+     "mint": "6t5v7yyMhLhae9Dfmf72QGAu7xRL2uwM9DrTwGmfmoon",
+     "name": "CAPBELL",
+     "source": "copia",
+     "wallet": "Fn9n3ftUzjhcmoLwXbTqJdATzamCp3xPEu4LmLSS8ELr",
+     "entry": 0.044547315452816934,
+     "qty": 224.48041814307922,
+     "cost_usd": 10.0,
+     "got_usd": 11.536183376623727,
+     "ts": 1797016804,
+     "half": false,
+     "peak": 1.0,
+     "last": 0.05298,
+     "stop": 0.5,
+     "trail": 0.3,
+     "hours": 24,
+     "missing_since": null,
+     "exit": 0.05298,
+     "exit_ts": 1797103218,
+     "reason": "plazo de 24 h",
+     "ret": 0.15361833766237276
+    },
+    {
+     "pair": "8nefwnAwFwC36gnEC26PGENM3x3qU6bKFVhsDnWYsR6W",
+     "mint": "ET1JhwjQQW73iWqF2qLUbvL9dRGj58Xk9RD3s7Rmikhc",
+     "name": "梁杰财",
+     "source": "copia",
+     "wallet": "Fn9n3ftUzjhcmoLwXbTqJdATzamCp3xPEu4LmLSS8ELr",
+     "entry": 0.003004703340327505,
+     "qty": 1664.057789963056,
+     "cost_usd": 10.0,
+     "got_usd": 43.48321121970032,
+     "ts": 1797017884,
+     "half": true,
+     "peak": 6.799340129789047,
+     "last": 0.02043,
+     "stop": 0.5,
+     "trail": 0.3,
+     "hours": 24,
+     "missing_since": null,
+     "exit": 0.02043,
+     "exit_ts": 1797104298,
+     "reason": "plazo de 24 h",
+     "ret": 3.3483211219700326
+    },
+    {
+     "pair": "8nsmXdhCdWUG6ZbxVsPmat6yC32mn1BmRJtGwdP9jbR9",
+     "mint": "6mWFYDJdbhuspkYuZFar1drnJTWUwfrewZaMFmhspump",
+     "name": "NOTHING",
+     "source": "copia",
+     "wallet": "Fn9n3ftUzjhcmoLwXbTqJdATzamCp3xPEu4LmLSS8ELr",
+     "entry": 1.106915680001484e-06,
+     "qty": 9034111.7943027,
+     "cost_usd": 10.0,
+     "got_usd": 9.681378204260875,
+     "ts": 1797018004,
+     "half": false,
+     "peak": 1.0,
+     "last": 1.104790653435152e-06,
+     "stop": 0.5,
+     "trail": 0.3,
+     "hours": 24,
+     "missing_since": null,
+     "exit": 1.104790653435152e-06,
+     "exit_ts": 1797104418,
+     "reason": "plazo de 24 h",
+     "ret": -0.031862179573912464
+    },
+    {
+     "pair": "Hbq85L93qQn1PWAxmq3iRUiFCHwqgd8Yuia9F8nCFSkf",
+     "mint": "69pWjQ8upU1QWk5ru95tdFMRCYsemKAmqaHRDZS86cxa",
+     "name": "FAUCAT",
+     "source": "copia",
+     "wallet": "Fn9n3ftUzjhcmoLwXbTqJdATzamCp3xPEu4LmLSS8ELr",
+     "entry": 2.8368252668701327e-05,
+     "qty": 352506.7305619776,
+     "cost_usd": 10.0,
+     "got_usd": 3.0127586988921364,
+     "ts": 1797104358,
+     "half": false,
+     "peak": 1.0,
+     "last": 8.811e-06,
+     "stop": 0.5,
+     "trail": 0.3,
+     "hours": 24,
+     "missing_since": null,
+     "exit": 8.811e-06,
+     "exit_ts": 1797104418,
+     "reason": "stop −50 %",
+     "ret": -0.6987241301107864
+    },
+    {
+     "pair": "BHsmfbDa9dMEyyHBfZ52m1XCCddCXTYyx4US9y6VNRZF",
+     "mint": "9X3A5WnKyDJB54yNCohe79jHGwpDh5yq5xdR96FUH7r4",
+     "name": "Grogneur",
+     "source": "copia",
+     "wallet": "Fn9n3ftUzjhcmoLwXbTqJdATzamCp3xPEu4LmLSS8ELr",
+     "entry": 0.0003023580126806969,
+     "qty": 16536.68760311709,
+     "cost_usd": 10.0,
+     "got_usd": 30.41653843187961,
+     "ts": 1797018124,
+     "half": true,
+     "peak": 4.263158064083585,
+     "last": 0.001253,
+     "stop": 0.5,
+     "trail": 0.3,
+     "hours": 24,
+     "missing_since": null,
+     "exit": 0.001253,
+     "exit_ts": 1797104538,
+     "reason": "plazo de 24 h",
+     "ret": 2.041653843187961
+    },
+    {
+     "pair": "AKDK5sAJdvyhziheQWkgABVRcxBDtSAuapnyZeeTcbRf",
+     "mint": "5qhnGwqsnosdcsm8zCyN1AXuwd5gsPs9JBzXkTotjU8Z",
+     "name": "Democat",
+     "source": "copia",
+     "wallet": "Fn9n3ftUzjhcmoLwXbTqJdATzamCp3xPEu4LmLSS8ELr",
+     "entry": 9.802106942546366e-06,
+     "qty": 510094.4143240609,
+     "cost_usd": 10.0,
+     "got_usd": 47.404303465740185,
+     "ts": 1797104598,
+     "half": true,
+     "peak": 8.803209402404644,
+     "last": 9.51660868208385e-06,
+     "stop": 0.5,
+     "trail": 0.3,
+     "hours": 24,
+     "missing_since": null,
+     "exit": 9.51660868208385e-06,
+     "exit_ts": 1797104658,
+     "reason": "stop dinámico (30 % desde el máximo 8.8x)",
+     "ret": 3.7404303465740183
+    },
+    {
+     "pair": "D9n1Pvs9XBZvSG8MSbmPZP7WwPAFRrD1izy8T2FTdSw8",
+     "mint": "5BvJcdeeVF7AjSLsGq3RNQoF9UHrxdQ5T4QWNRuypump",
+     "name": "CALYPSO",
+     "source": "copia",
+     "wallet": "Fn9n3ftUzjhcmoLwXbTqJdATzamCp3xPEu4LmLSS8ELr",
+     "entry": 5.984535842814673e-06,
+     "qty": 1670973.3657968629,
+     "cost_usd": 10.0,
+     "got_usd": 4.742590026271972,
+     "ts": 1797104478,
+     "half": false,
+     "peak": 1.0,
+     "last": 2.926e-06,
+     "stop": 0.5,
+     "trail": 0.3,
+     "hours": 24,
+     "missing_since": null,
+     "exit": 2.926e-06,
+     "exit_ts": 1797104958,
+     "reason": "stop −50 %",
+     "ret": -0.5257409973728028
+    },
+    {
+     "pair": "DqpbWtNofWX8mBPSFz9esTEFiSTypVSXLiBwMftttffL",
+     "mint": "3apL7GzJf3cpEJHqHpKrV5FSbGFEdQ4khZ4T5RLMpump",
+     "name": "PULSE",
+     "source": "copia",
+     "wallet": "Fn9n3ftUzjhcmoLwXbTqJdATzamCp3xPEu4LmLSS8ELr",
+     "entry": 3.4102477729490834e-05,
+     "qty": 146616.9126965266,
+     "cost_usd": 10.0,
+     "got_usd": 51.28964569302909,
+     "ts": 1797102604,
+     "half": true,
+     "peak": 24.572994567937858,
+     "last": 0.0002817,
+     "stop": 0.5,
+     "trail": 0.3,
+     "hours": 24,
+     "missing_since": null,
+     "exit": 0.0002817,
+     "exit_ts": 1797105198,
+     "reason": "stop dinámico (30 % desde el máximo 24.6x)",
+     "ret": 4.128964569302909
     }
    ]
   },
   "study": {
-   "ts": 1797071652,
+   "ts": 1797100789,
    "launches": 265,
    "cost_side_pct": 3.0,
    "distribution": {
@@ -10571,7 +10591,7 @@
    "note": "Ninguna regla demuestra ganar después de costes en datos no vistos: el cazador solo opera en simulado y en silencio, para seguir midiendo."
   },
   "copy": {
-   "ts": 1797071652,
+   "ts": 1797100789,
    "pools": 20,
    "observations": 531,
    "bots_excluded": 0,
@@ -10600,12 +10620,12 @@
  "data_health": {
   "data": {
    "name": "recolector de datos del cerebro",
-   "age_h": 22.1,
+   "age_h": 0.2,
    "max_h": 3
   },
   "data_launches": {
    "name": "recolector de lanzamientos",
-   "age_h": 22.0,
+   "age_h": 0.0,
    "max_h": 6
   }
  },
