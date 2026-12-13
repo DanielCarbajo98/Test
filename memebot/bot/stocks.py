@@ -230,6 +230,8 @@ def analyze(b: Bars, learned: dict | None = None) -> dict:
                         "stop_atr": sp["stop_atr"], "tp_atr": sp["tp_atr"],
                         "expected": ((learned.get(signal) or (None, None, {}))[2] or {}).get("out_of_sample")}
     last["checks"] = {k: ch for k, ch, _ in setups}
+    ci = -2 if (b.market_open and len(c) > 1) else -1    # última vela diaria TERMINADA
+    last["closed_bar"] = {"close": float(c[ci]), "sma50": float(s50[ci]), "sma200": float(s200[ci]), "ts": float(b.ts[ci])}
     last["reasoning"] = reasoning(last)
     last["sma50_series"], last["sma200_series"] = s50, s200
     return last
@@ -293,12 +295,22 @@ def exit_reason(pos: dict, a: dict, now: float | None = None) -> str:
         return f"STOP LOSS en {pos['stop']:.2f}"
     if pos.get("tp") and p >= pos["tp"]:
         return f"TAKE PROFIT alcanzado ({pos['tp']:.2f})"
-    # un «retroceso» compra precisamente bajo la media de 50: su tendencia se rompe al perder la de 200
-    if pos.get("setup") in ("Retroceso en tendencia", "Momentum"):
-        if p < a["sma200"]:
-            return "pierde la media de 200 días (tendencia rota)"
-    elif p < a["sma50"]:
-        return "pierde la media de 50 días (tendencia rota)"
+    # Tendencia rota: igual que en el histórico con el que se aprendió, con el CIERRE de una vela diaria ya
+    # terminada y nunca el mismo día de la compra. Con el precio de cada momento, una bajada pasajera durante la
+    # sesión vendía en horas (12 de 26 cierres reales, varios el mismo día).
+    cb = a.get("closed_bar")
+    if cb is None:                                   # sin datos de la vela cerrada: comportamiento antiguo
+        cb = {"close": p, "sma50": a["sma50"], "sma200": a["sma200"], "ts": now}
+    from datetime import datetime, timezone
+    bar_day = datetime.fromtimestamp(cb["ts"], timezone.utc).date()
+    entry_day = datetime.fromtimestamp(pos.get("entry_ts", now), timezone.utc).date()
+    if bar_day > entry_day:
+        if pos.get("setup") in ("Retroceso en tendencia", "Momentum"):
+            # un «retroceso» compra precisamente bajo la media de 50: su tendencia se rompe al perder la de 200
+            if cb["close"] < cb["sma200"]:
+                return "cierra por debajo de la media de 200 días (tendencia rota)"
+        elif cb["close"] < cb["sma50"]:
+            return "cierra por debajo de la media de 50 días (tendencia rota)"
     days = pos.get("max_days", 30)
     if now - pos.get("entry_ts", now) > days * 86400 * 1.45:     # días hábiles -> naturales
         return f"plazo máximo cumplido ({days} días de mercado)"

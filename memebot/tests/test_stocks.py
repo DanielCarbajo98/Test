@@ -204,3 +204,25 @@ def test_live_tick_values_and_sells_at_stop_in_real_time(tmp_path):
     st.live_tick(tmp_path, None, up(p["stop"] - 0.5))                     # toca el stop: vende ya
     d = json.loads((tmp_path / "stocks.json").read_text())
     assert "TEST" not in d["positions"] and d["closed"][-1]["reason"].startswith("STOP")
+
+
+def test_trend_break_uses_completed_daily_close_not_intraday_dips():
+    """Caso real: «Retroceso» compra cerca de la media de 200 y una bajada pasajera durante la sesión lo vendía en
+    horas. Como en el histórico, la tendencia rota se mira con velas diarias cerradas y no el día de la compra."""
+    import time as _t
+    day = 86400
+    entry_ts = 1_796_000_000.0
+    pos = {"setup": "Retroceso en tendencia", "stop": 80.0, "tp": 130.0, "entry_ts": entry_ts, "max_days": 20}
+    # mismo día: el precio de este momento cae bajo la media, la última vela cerrada (ayer) estaba por encima
+    a = {"price": 98.0, "sma50": 102.0, "sma200": 99.0,
+         "closed_bar": {"close": 101.0, "sma50": 102.0, "sma200": 99.0, "ts": entry_ts - day}}
+    assert st.exit_reason(pos, a, entry_ts + 3600) == ""
+    # al día siguiente, con la sesión abierta y una bajada pasajera, sigue sin vender si el cierre de la vela
+    # terminada (la del día de compra) no rompió la media
+    a2 = dict(a, closed_bar={"close": 100.0, "sma50": 102.0, "sma200": 99.0, "ts": entry_ts + 1000})
+    assert st.exit_reason(pos, a2, entry_ts + day) == ""
+    # dos días después: la vela del día siguiente CERRÓ por debajo de la media de 200 → tendencia rota
+    a3 = dict(a, closed_bar={"close": 97.0, "sma50": 102.0, "sma200": 99.0, "ts": entry_ts + day + 1000})
+    assert "tendencia rota" in st.exit_reason(pos, a3, entry_ts + 2 * day)
+    # el stop sí actúa al momento, como en el histórico (mínimos del día)
+    assert st.exit_reason(pos, dict(a, price=79.0), entry_ts + 3600).startswith("STOP")

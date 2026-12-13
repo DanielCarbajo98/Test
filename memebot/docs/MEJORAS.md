@@ -165,3 +165,35 @@ qué métrica hay que revisar la vez siguiente.
 - `data_health.data.age_h` < 3 y `data_health.data.status` (errores de lista / último error).
 - Si sigue parado con el estado en 0 escritas y errores 429: repartir el cupo de GeckoTerminal (bajar el ritmo del
   cazador/panel o subir el intervalo del recolector) o añadir otra fuente de velas.
+
+## 2026-12-13 · Sesión programada (domingo) · informes del 9/12 al 12/12 20:01
+
+**Evaluación del cambio del miércoles (recolector resistente)**
+- ✅ El recolector del cerebro vuelve a traer datos desde el 11/12: edad 0,2 h; ejemplos 20.328 → 23.424 y tokens
+  411 → 470. (El PC estuvo apagado del 9/12 17:29 al 11/12 18:24.) Pendiente: `collector_status.json` aún no
+  aparece en el informe; revisar si el recolector completa rondas.
+
+**Datos**
+- Cripto: 1 operación desde el miércoles (+9,7 $); defensivo. El prefiltro relajado ya deja pasar 8 de 198 (antes 2).
+  Realidad acumulada: −8,6 %/op en 92 ops; stops a −29,4 % de media.
+- Cerebro: aspirantes aún con pocas operaciones de prueba (momentum +9,1 % en 8; ML −3,1 % en 26) → defensivo.
+- Cazador −708 $; copia +366 $ (descartada como estrategia: suerte). Traders: ninguno con habilidad.
+- **Acciones: 26 cierres reales y 0 aciertos (−331 €).** Desglose: 9 ventas forzadas del reequilibrio (eligen las
+  peores, sesgo a propósito), 2 antiguas, 3 stops, y **12 por «pierde la media de 200/50 días», varias el mismo día
+  de la compra** (NEOG 0 días, P y NTAP 0,2 días, CENT 0,5).
+
+**Cambio**
+- Fallo de coherencia con el histórico: `stocks_brain.simulate` aplica la tendencia rota con el CIERRE diario y desde
+  el día siguiente a la entrada; en directo se aplicaba con el precio de cada momento (también pre-market). Como
+  «Retroceso» compra justo encima de la media de 200, cualquier bajada intradía lo vendía en horas.
+- Ahora `analyze` guarda la última vela diaria terminada y `exit_reason` aplica la tendencia rota solo con su cierre
+  y solo si es de un día posterior a la compra. Stop y objetivo siguen al momento (como en el histórico, por mínimos
+  y máximos del día).
+- Evidencia: 12 de 26 cierres reales por esta regla, varios en < 1 día; test que reproduce una bajada intradía bajo
+  la media el día de compra y al día siguiente (no vende) y un cierre diario por debajo (vende).
+
+**Qué revisar el miércoles**
+- Duración media de las operaciones de acciones (debería acercarse a la del histórico, días o semanas) y que dejen
+  de cerrarse por tendencia el mismo día.
+- Acierto real de acciones frente al del histórico (~40 %) con las nuevas operaciones.
+- Que `data_health.data.status` aparezca (rondas completas del recolector).
