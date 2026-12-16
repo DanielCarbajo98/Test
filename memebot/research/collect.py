@@ -173,6 +173,17 @@ def collect_round(g: Gecko, out: Path, pages: int, hours: float, max_pools: int,
     todo = [a for a, m in index.items() if a in new or now - m.get("last_trade", now) < alive_hours * 3600
             or (not new and now - m.get("seen_at", 0) < 86400)]
     log.info("Ronda: %d pools nuevas, %d a actualizar, %d en el índice", added, len(todo), len(index))
+    status.update(new_pools=added, todo=len(todo), index=len(index), written=0)
+
+    def save_status():
+        # se guarda durante la ronda (no solo al final): una ronda dura horas y si el PC se duerme antes de acabar,
+        # el informe se quedaba sin saber qué hacía el recolector
+        status["updated"] = int(time.time())
+        try:
+            (out / "collector_status.json").write_text(json.dumps(status))
+        except OSError:
+            pass
+    save_status()
     for i, addr in enumerate(todo, 1):
         meta = index[addr]
         f = out / "ohlcv" / f"{addr}.json"
@@ -194,6 +205,8 @@ def collect_round(g: Gecko, out: Path, pages: int, hours: float, max_pools: int,
         if i % 20 == 0:
             idx_file.write_text(json.dumps(index, indent=1))
             log.info("%d/%d actualizadas", i, len(todo))
+            status["progress"] = f"{i}/{len(todo)}"
+            save_status()
     idx_file.write_text(json.dumps(index, indent=1))
     status.update(round_finished=int(time.time()), new_pools=added, todo=len(todo), index=len(index))
     (out / "collector_status.json").write_text(json.dumps(status))

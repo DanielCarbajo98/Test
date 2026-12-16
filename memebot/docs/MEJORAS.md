@@ -197,3 +197,24 @@ qué métrica hay que revisar la vez siguiente.
   de cerrarse por tendencia el mismo día.
 - Acierto real de acciones frente al del histórico (~40 %) con las nuevas operaciones.
 - Que `data_health.data.status` aparezca (rondas completas del recolector).
+
+## 2026-12-16 · Sesión programada (miércoles) · informes del 12/12 21:00 al 15/12 04:55
+
+**Datos**
+- ⚠️ Un solo informe desde el domingo (15/12 04:55) y ninguno después: el PC ha estado apagado casi todo el tiempo.
+  Sin operaciones nuevas de acciones no se puede evaluar todavía el arreglo de la tendencia rota (13/12).
+- Cripto sin cambios (8.670 $, defensivo). Cerebro 23.641 ejemplos / 479 tokens: crece solo cuando el PC está
+  encendido. El recolector tenía 54,9 h sin datos en ese informe (el PC acababa de arrancar).
+- `data_health.data.status` no ha aparecido en ningún informe, ni los días en que el recolector sí traía datos.
+
+**Cambio**
+- `collector_status.json` solo se escribía al terminar una ronda completa, que dura horas; con el PC durmiéndose o
+  reiniciándose antes de acabar, nunca llegaba a existir. Ahora se escribe al empezar (pools a actualizar, nuevas,
+  errores de la lista) y cada 20 pools actualizadas (progreso, velas escritas, último error).
+- Evidencia: ningún informe del 9 al 15/12 trae el estado; test que corta una ronda a mitad (25 de 30) y comprueba
+  que el estado existe con el progreso «20/30».
+
+**Qué revisar el domingo**
+- Que haya informes seguidos (PC encendido o servidor) y que `data_health.data.status` aparezca.
+- Acciones: duración media y acierto real de las operaciones abiertas después del 13/12.
+- **Recomendación al usuario:** pasar el bot al servidor gratuito; con el PC apagándose, el cerebro apenas aprende.
