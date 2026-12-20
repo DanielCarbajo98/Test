@@ -218,3 +218,11 @@ qué métrica hay que revisar la vez siguiente.
 - Que haya informes seguidos (PC encendido o servidor) y que `data_health.data.status` aparezca.
 - Acciones: duración media y acierto real de las operaciones abiertas después del 13/12.
 - **Recomendación al usuario:** pasar el bot al servidor gratuito; con el PC apagándose, el cerebro apenas aprende.
+
+## 2026-12-20 · Sesión programada (domingo) · sin informes nuevos
+
+- Último informe: 15/12 04:55. Más de 5 días sin datos: el bot (PC) está apagado. Sin datos no se cambia código.
+- Pendiente de comprobar cuando vuelva: el arreglo de la tendencia rota en acciones (13/12), el estado del
+  recolector durante la ronda (16/12) y que el cerebro siga creciendo.
+- Recomendación: pasar el bot al servidor gratuito (guía «Mudanza a Oracle»); en las últimas tres semanas el PC ha
+  estado apagado más de la mitad del tiempo y el cerebro apenas ha podido aprender.
