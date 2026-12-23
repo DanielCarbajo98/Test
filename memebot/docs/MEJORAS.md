@@ -226,3 +226,8 @@ qué métrica hay que revisar la vez siguiente.
   recolector durante la ronda (16/12) y que el cerebro siga creciendo.
 - Recomendación: pasar el bot al servidor gratuito (guía «Mudanza a Oracle»); en las últimas tres semanas el PC ha
   estado apagado más de la mitad del tiempo y el cerebro apenas ha podido aprender.
+
+## 2026-12-23 · Sesión programada (miércoles) · sin informes nuevos
+
+- Sigue sin haber informes desde el 15/12 04:55 (8 días). Sin datos no se cambia código; queda todo lo pendiente
+  del 20/12.
