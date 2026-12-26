@@ -1,5 +1,5 @@
 {
- "generated_at": 1797310521,
+ "generated_at": 1798271430,
  "days": 30,
  "version": "bb49516fd7a1",
  "crypto": {
@@ -13,20 +13,21 @@
    "daily_pnl": 0.0,
    "risk_off": "",
    "last_scan": {
-    "ts": 1797113044,
+    "ts": 1797311204,
     "discovered": 200,
-    "with_data": 199,
-    "prefilter": 6,
-    "analyzed": 6,
+    "with_data": 198,
+    "prefilter": 10,
+    "analyzed": 8,
     "signals": 0,
     "rejected": {
-     "liquidez": 111,
-     "edad": 77,
-     "volumen": 171,
-     "pocas": 126,
-     "dex": 15,
-     "sin": 5,
-     "FDV": 4
+     "liquidez": 88,
+     "volumen": 150,
+     "dex": 20,
+     "pocas": 113,
+     "sin": 8,
+     "edad": 91,
+     "FDV": 6,
+     "parece": 1
     },
     "filters": {
      "min_liq": 40000,
@@ -35,364 +36,22 @@
      "max_age_h": 2160.0,
      "relaxed": true
     },
-    "queue": 0
+    "queue": 2
    },
    "interval": 20,
    "joint": {
-    "cash": 2917.4792908919717,
-    "equity": 8317.213965269162,
-    "stocks_invested_usd": 5449.455,
-    "stocks_pnl_usd": -353.0121716228091,
+    "cash": 2945.307424091972,
+    "equity": 8319.401073450514,
+    "stocks_invested_usd": 5423.094,
+    "stocks_pnl_usd": -350.82506344145867,
     "crypto_equity": 8670.226136891972,
     "crypto_cash": 8670.226136891972,
-    "usd_per_eur": 1.0791
+    "usd_per_eur": 1.07388
    },
    "heat_pct": 0.0
   },
   "open_positions": 0,
   "closed_last_days": [
-   {
-    "symbol": "BOOBS",
-    "opened": "2026-11-25T02:34:17+00:00",
-    "closed": "2026-11-25T02:43:52+00:00",
-    "ret": -0.2687357302355923,
-    "cost": 398.57,
-    "got": 291.46,
-    "reasons": [
-     "stop loss -25.5%"
-    ]
-   },
-   {
-    "symbol": "DongCoin",
-    "opened": "2026-11-25T02:48:14+00:00",
-    "closed": "2026-11-25T03:06:06+00:00",
-    "ret": -0.29970914196880794,
-    "cost": 398.82,
-    "got": 279.29,
-    "reasons": [
-     "stop loss -27.9%"
-    ]
-   },
-   {
-    "symbol": "JIMMY",
-    "opened": "2026-11-25T02:23:40+00:00",
-    "closed": "2026-11-25T03:53:42+00:00",
-    "ret": -0.004052836985890096,
-    "cost": 399.72,
-    "got": 398.1,
-    "reasons": [
-     "time stop (90 min, -1.4%)"
-    ]
-   },
-   {
-    "symbol": "GROKIA",
-    "opened": "2026-11-25T02:48:03+00:00",
-    "closed": "2026-11-25T03:54:44+00:00",
-    "ret": 0.17601925680758224,
-    "cost": 398.82,
-    "got": 469.02,
-    "reasons": [
-     "trailing stop (pico 0.00443)"
-    ]
-   },
-   {
-    "symbol": "4CHAN",
-    "opened": "2026-11-25T02:02:31+00:00",
-    "closed": "2026-11-25T04:51:11+00:00",
-    "ret": 1.1584249999999998,
-    "cost": 400.0,
-    "got": 863.3699999999999,
-    "reasons": [
-     "take profit +110%",
-     "trailing stop (pico 0.00179)"
-    ]
-   },
-   {
-    "symbol": "BASKET",
-    "opened": "2026-11-25T06:39:38+00:00",
-    "closed": "2026-11-25T06:41:55+00:00",
-    "ret": -0.3375706557337279,
-    "cost": 412.21,
-    "got": 273.06,
-    "reasons": [
-     "stop loss -29.1%"
-    ]
-   },
-   {
-    "symbol": "PERRO",
-    "opened": "2026-11-25T07:01:52+00:00",
-    "closed": "2026-11-25T07:35:24+00:00",
-    "ret": -0.2613961519486926,
-    "cost": 405.4,
-    "got": 299.43,
-    "reasons": [
-     "stop loss -25.4%"
-    ]
-   },
-   {
-    "symbol": "4CHAN",
-    "opened": "2026-11-25T08:40:33+00:00",
-    "closed": "2026-11-25T09:37:16+00:00",
-    "ret": -0.2924877612385379,
-    "cost": 402.41,
-    "got": 284.71,
-    "reasons": [
-     "stop loss -27.4%"
-    ]
-   },
-   {
-    "symbol": "JIMMY",
-    "opened": "2026-11-25T08:54:44+00:00",
-    "closed": "2026-11-25T10:24:56+00:00",
-    "ret": -0.16638789724642378,
-    "cost": 400.57,
-    "got": 333.92,
-    "reasons": [
-     "time stop (90 min, -15.9%)"
-    ]
-   },
-   {
-    "symbol": "BASKET",
-    "opened": "2026-11-25T10:40:18+00:00",
-    "closed": "2026-11-25T11:36:20+00:00",
-    "ret": -0.2963572386907324,
-    "cost": 395.03,
-    "got": 277.96,
-    "reasons": [
-     "stop loss -26.8%"
-    ]
-   },
-   {
-    "symbol": "JIMMY",
-    "opened": "2026-11-25T12:55:06+00:00",
-    "closed": "2026-11-25T15:11:53+00:00",
-    "ret": 0.010119123863199686,
-    "cost": 390.35,
-    "got": 394.3,
-    "reasons": [
-     "time stop (137 min, +9.8%)"
-    ]
-   },
-   {
-    "symbol": "4CHAN",
-    "opened": "2026-11-25T13:44:59+00:00",
-    "closed": "2026-11-25T15:19:19+00:00",
-    "ret": -0.002652452243107395,
-    "cost": 392.09,
-    "got": 391.05,
-    "reasons": [
-     "time stop (94 min, +9.4%)"
-    ]
-   },
-   {
-    "symbol": "PERRO",
-    "opened": "2026-11-25T15:03:07+00:00",
-    "closed": "2026-11-25T16:01:09+00:00",
-    "ret": -0.2880904856952762,
-    "cost": 75.15,
-    "got": 53.5,
-    "reasons": [
-     "stop loss -29.6%"
-    ]
-   },
-   {
-    "symbol": "Pompom",
-    "opened": "2026-11-25T15:17:25+00:00",
-    "closed": "2026-11-25T16:01:37+00:00",
-    "ret": 0.07463873790269115,
-    "cost": 75.43,
-    "got": 81.06,
-    "reasons": [
-     "candado de beneficio (+20.1%, máximo +55%)"
-    ]
-   },
-   {
-    "symbol": "BASKET",
-    "opened": "2026-11-25T16:41:28+00:00",
-    "closed": "2026-11-25T17:57:30+00:00",
-    "ret": -0.25927970194563266,
-    "cost": 72.47,
-    "got": 53.68,
-    "reasons": [
-     "stop loss -25.5%"
-    ]
-   },
-   {
-    "symbol": "JIMMY",
-    "opened": "2026-11-25T17:40:03+00:00",
-    "closed": "2026-11-25T19:10:16+00:00",
-    "ret": -0.13790311698826063,
-    "cost": 74.11,
-    "got": 63.89,
-    "reasons": [
-     "time stop (90 min, -13.3%)"
-    ]
-   },
-   {
-    "symbol": "LENDR",
-    "opened": "2026-11-25T19:40:19+00:00",
-    "closed": "2026-11-25T20:22:29+00:00",
-    "ret": 0.09622277364212839,
-    "cost": 72.54,
-    "got": 79.52,
-    "reasons": [
-     "candado de beneficio (+7.6%, máximo +21%)"
-    ]
-   },
-   {
-    "symbol": "Pompom",
-    "opened": "2026-11-25T20:06:16+00:00",
-    "closed": "2026-11-25T20:40:05+00:00",
-    "ret": -0.2668408028594995,
-    "cost": 72.74,
-    "got": 53.33,
-    "reasons": [
-     "stop loss -26.3%"
-    ]
-   },
-   {
-    "symbol": "4CHAN",
-    "opened": "2026-11-25T18:02:26+00:00",
-    "closed": "2026-11-25T20:43:59+00:00",
-    "ret": -0.26956879978028014,
-    "cost": 72.82,
-    "got": 53.19,
-    "reasons": [
-     "stop loss -25.2%"
-    ]
-   },
-   {
-    "symbol": "BASKET",
-    "opened": "2026-11-25T20:46:42+00:00",
-    "closed": "2026-11-25T21:06:10+00:00",
-    "ret": -0.30908563976235337,
-    "cost": 69.01,
-    "got": 47.68,
-    "reasons": [
-     "stop loss -30.3%"
-    ]
-   },
-   {
-    "symbol": "NORFEATH",
-    "opened": "2026-11-25T22:13:03+00:00",
-    "closed": "2026-11-25T22:25:53+00:00",
-    "ret": 0.10758641328744578,
-    "cost": 66.83,
-    "got": 74.02,
-    "reasons": [
-     "candado de beneficio (+12.0%, máximo +33%)"
-    ]
-   },
-   {
-    "symbol": "PVE",
-    "opened": "2026-11-26T00:33:51+00:00",
-    "closed": "2026-11-26T00:36:47+00:00",
-    "ret": -0.32602862254025045,
-    "cost": 89.44,
-    "got": 60.28,
-    "reasons": [
-     "stop loss -27.9%"
-    ]
-   },
-   {
-    "symbol": "Grodia",
-    "opened": "2026-11-26T00:50:51+00:00",
-    "closed": "2026-11-26T00:58:11+00:00",
-    "ret": -0.2747607517583305,
-    "cost": 86.73,
-    "got": 62.9,
-    "reasons": [
-     "stop loss -26.1%"
-    ]
-   },
-   {
-    "symbol": "JIMMY",
-    "opened": "2026-11-25T23:42:54+00:00",
-    "closed": "2026-11-26T01:13:02+00:00",
-    "ret": -0.045872921615201956,
-    "cost": 67.36,
-    "got": 64.27,
-    "reasons": [
-     "time stop: en 90 min nunca llegó a +10% (ahora -2.3%); se cierra para no esperar al stop de −25%"
-    ]
-   },
-   {
-    "symbol": "Zero",
-    "opened": "2026-11-26T02:11:28+00:00",
-    "closed": "2026-11-26T02:16:03+00:00",
-    "ret": -0.3317846080533714,
-    "cost": 83.94,
-    "got": 56.09,
-    "reasons": [
-     "stop loss -31.9%"
-    ]
-   },
-   {
-    "symbol": "MemeStonks",
-    "opened": "2026-11-26T02:48:15+00:00",
-    "closed": "2026-11-26T02:51:17+00:00",
-    "ret": -0.8910201588271228,
-    "cost": 81.85,
-    "got": 8.92,
-    "reasons": [
-     "liquidez -40% (posible rug)"
-    ]
-   },
-   {
-    "symbol": "Pumpcat",
-    "opened": "2026-11-26T01:38:37+00:00",
-    "closed": "2026-11-26T03:08:46+00:00",
-    "ret": -0.14478672985781993,
-    "cost": 84.4,
-    "got": 72.18,
-    "reasons": [
-     "time stop: en 90 min nunca llegó a +10% (ahora -13.8%); se cierra para no esperar al stop de −25%"
-    ]
-   },
-   {
-    "symbol": "NORFEATH",
-    "opened": "2026-11-26T02:36:08+00:00",
-    "closed": "2026-11-26T03:09:51+00:00",
-    "ret": 0.27266081871345027,
-    "cost": 82.08,
-    "got": 104.46,
-    "reasons": [
-     "candado de beneficio (+26.8%, máximo +61%)"
-    ]
-   },
-   {
-    "symbol": "UHI",
-    "opened": "2026-11-26T01:32:04+00:00",
-    "closed": "2026-11-26T03:33:12+00:00",
-    "ret": 0.08565335860680023,
-    "cost": 84.41,
-    "got": 91.64,
-    "reasons": [
-     "candado de beneficio (+10.0%, máximo +22%)"
-    ]
-   },
-   {
-    "symbol": "BASKET",
-    "opened": "2026-11-26T02:34:53+00:00",
-    "closed": "2026-11-26T04:05:09+00:00",
-    "ret": -0.13697294662442128,
-    "cost": 82.06,
-    "got": 70.82,
-    "reasons": [
-     "time stop: en 90 min nunca llegó a +10% (ahora -13.0%); se cierra para no esperar al stop de −25%"
-    ]
-   },
-   {
-    "symbol": "BASKET",
-    "opened": "2026-11-26T06:47:39+00:00",
-    "closed": "2026-11-26T06:59:05+00:00",
-    "ret": 0.12175282078194694,
-    "cost": 76.22,
-    "got": 85.5,
-    "reasons": [
-     "candado de beneficio (+13.4%, máximo +31%)"
-    ]
-   },
    {
     "symbol": "Grodia",
     "opened": "2026-11-26T07:15:04+00:00",
@@ -1566,16 +1225,16 @@
    }
   ],
   "closed_stats": {
-   "n": 137,
-   "win_rate": 37.2,
-   "avg_ret_pct": -8.57
+   "n": 106,
+   "win_rate": 39.6,
+   "avg_ret_pct": -7.77
   }
  },
  "crypto_brain": {
   "status": "defensivo",
   "status_text": "Ninguna estrategia demuestra ventaja en datos no vistos. Modo defensivo: en real no se abren posiciones.",
   "samples": 23641,
-  "pools": 479,
+  "pools": 481,
   "version": 1,
   "champion": {
    "kind": "ml",
@@ -1669,37 +1328,8 @@
    "samples": 3000,
    "pools": 60
   },
-  "updated_at": 1797111659,
+  "updated_at": 1797310507,
   "history": [
-   {
-    "ts": 1796768119,
-    "decision": "defensivo",
-    "version": 1,
-    "best": null,
-    "best_score": null,
-    "samples": 20308,
-    "pools": 410,
-    "mode": "rápido",
-    "champion": "ml",
-    "champion_exp": 33.68,
-    "candidates": [
-     {
-      "s": "momentum",
-      "e": 22.65,
-      "n": 5
-     },
-     {
-      "s": "dip",
-      "e": 29.92,
-      "n": 2
-     },
-     {
-      "s": "breakout",
-      "e": -14.37,
-      "n": 9
-     }
-    ]
-   },
    {
     "ts": 1796769931,
     "decision": "defensivo",
@@ -2560,6 +2190,35 @@
       "n": 5
      }
     ]
+   },
+   {
+    "ts": 1797310554,
+    "decision": "defensivo",
+    "version": 1,
+    "best": null,
+    "best_score": null,
+    "samples": 23641,
+    "pools": 481,
+    "mode": "completo",
+    "champion": "ml",
+    "champion_exp": 9.81,
+    "candidates": [
+     {
+      "s": "momentum",
+      "e": 9.07,
+      "n": 8
+     },
+     {
+      "s": "dip",
+      "e": 0,
+      "n": 0
+     },
+     {
+      "s": "breakout",
+      "e": -26.63,
+      "n": 5
+     }
+    ]
    }
   ]
  },
@@ -2570,14 +2229,10 @@
    "broker": "XTB",
    "broker_note": "0 € hasta 100.000 €/mes; 0,5 % de cambio de divisa fuera del euro; 10 €/mes tras 1 año sin operar",
    "capital": 10000.0,
-   "cash": 2703.62,
-   "equity": 2450.68,
+   "cash": 2742.68,
+   "equity": 2451.13,
    "ret_pct": -75.49,
    "history": [
-    [
-     1795801365,
-     2687.75
-    ],
     [
      1795802471,
      2693.3
@@ -4573,25 +4228,29 @@
     [
      1797112919,
      2450.68
+    ],
+    [
+     1797310654,
+     2451.13
     ]
    ],
    "open": 26,
    "fees_open": 46.98,
-   "move_open": 0.9,
+   "move_open": 1.35,
    "pending_open": 1,
    "invested_open": 5050.0,
-   "open_pnl": -46.08,
+   "open_pnl": -45.63,
    "realized": -285.06,
-   "total": -331.14,
+   "total": -330.69,
    "closed": 26,
    "win_rate": 0.0,
    "best": -1.49,
    "worst": -81.53,
    "joint": true
   },
-  "universe": 542,
-  "ts": 1797112919,
-  "live_ts": 1797113167,
+  "universe": 547,
+  "ts": 1797310996,
+  "live_ts": 1797311305,
   "committed_eur": 5050.0,
   "market_up": false,
   "closed": [
@@ -5270,9 +4929,9 @@
   ],
   "brain_meta": {
    "model": 4,
-   "stocks": 1274,
+   "stocks": 1301,
    "split_ts": 1751463000,
-   "ts": 1797101105,
+   "ts": 1797310823,
    "position_eur": 100.0,
    "broker": "xtb",
    "broker_name": "XTB",
@@ -5294,22 +4953,22 @@
      "US"
     ],
     "in_sample": {
-     "n": 6554,
+     "n": 6707,
      "win_rate": 34.0,
-     "expectancy": 0.06,
-     "lcb": -0.09
+     "expectancy": 0.07,
+     "lcb": -0.08
     },
     "out_of_sample": {
-     "n": 3747,
-     "win_rate": 36.4,
-     "expectancy": 1.03,
-     "lcb": 0.8
+     "n": 3818,
+     "win_rate": 36.5,
+     "expectancy": 1.05,
+     "lcb": 0.82
     },
     "out_of_sample_all": {
-     "n": 3747,
-     "win_rate": 36.4,
-     "expectancy": 1.03,
-     "lcb": 0.8
+     "n": 3818,
+     "win_rate": 36.5,
+     "expectancy": 1.05,
+     "lcb": 0.82
     },
     "by_region": {
      "EU": {
@@ -5329,16 +4988,16 @@
      },
      "US": {
       "in_sample": {
-       "n": 6019,
-       "win_rate": 33.6,
-       "expectancy": 0.01,
-       "lcb": -0.15
+       "n": 6172,
+       "win_rate": 33.7,
+       "expectancy": 0.02,
+       "lcb": -0.14
       },
       "out_of_sample": {
-       "n": 3489,
-       "win_rate": 36.3,
-       "expectancy": 1.06,
-       "lcb": 0.81
+       "n": 3560,
+       "win_rate": 36.4,
+       "expectancy": 1.08,
+       "lcb": 0.83
       },
       "edge": true
      }
@@ -5346,10 +5005,10 @@
     "by_broker": {
      "trade_republic": {
       "all": {
-       "n": 3821,
-       "win_rate": 33.9,
-       "expectancy": -0.02,
-       "lcb": -0.25
+       "n": 3894,
+       "win_rate": 34.0,
+       "expectancy": -0.01,
+       "lcb": -0.23
       },
       "EU": {
        "n": 274,
@@ -5358,18 +5017,18 @@
        "lcb": -1.74
       },
       "US": {
-       "n": 3547,
-       "win_rate": 34.1,
-       "expectancy": 0.07,
-       "lcb": -0.17
+       "n": 3620,
+       "win_rate": 34.2,
+       "expectancy": 0.09,
+       "lcb": -0.15
       }
      },
      "xtb": {
       "all": {
-       "n": 3747,
-       "win_rate": 36.4,
-       "expectancy": 1.03,
-       "lcb": 0.8
+       "n": 3818,
+       "win_rate": 36.5,
+       "expectancy": 1.05,
+       "lcb": 0.82
       },
       "EU": {
        "n": 258,
@@ -5378,18 +5037,18 @@
        "lcb": 0.19
       },
       "US": {
-       "n": 3489,
-       "win_rate": 36.3,
-       "expectancy": 1.06,
-       "lcb": 0.81
+       "n": 3560,
+       "win_rate": 36.4,
+       "expectancy": 1.08,
+       "lcb": 0.83
       }
      },
      "degiro": {
       "all": {
-       "n": 4045,
-       "win_rate": 29.2,
-       "expectancy": -2.51,
-       "lcb": -2.73
+       "n": 4124,
+       "win_rate": 29.4,
+       "expectancy": -2.5,
+       "lcb": -2.71
       },
       "EU": {
        "n": 307,
@@ -5398,18 +5057,18 @@
        "lcb": -3.92
       },
       "US": {
-       "n": 3738,
-       "win_rate": 29.6,
-       "expectancy": -2.43,
-       "lcb": -2.66
+       "n": 3817,
+       "win_rate": 29.7,
+       "expectancy": -2.42,
+       "lcb": -2.65
       }
      },
      "ibkr": {
       "all": {
-       "n": 3776,
-       "win_rate": 36.1,
-       "expectancy": 0.97,
-       "lcb": 0.73
+       "n": 3846,
+       "win_rate": 36.2,
+       "expectancy": 0.99,
+       "lcb": 0.75
       },
       "EU": {
        "n": 295,
@@ -5418,10 +5077,10 @@
        "lcb": -3.34
       },
       "US": {
-       "n": 3481,
-       "win_rate": 36.9,
-       "expectancy": 1.29,
-       "lcb": 1.04
+       "n": 3551,
+       "win_rate": 37.0,
+       "expectancy": 1.31,
+       "lcb": 1.06
       }
      }
     },
@@ -5432,12 +5091,12 @@
      "lcb": -4.88
     },
     "suspended": true,
-    "suspended_why": "en real rinde -4.08% por alerta frente a +1.03% esperado (16 alertas)",
+    "suspended_why": "en real rinde -4.08% por alerta frente a +1.05% esperado (16 alertas)",
     "exit_reasons_oos": {
-     "stop": 670,
-     "tendencia rota": 1529,
-     "plazo": 723,
-     "objetivo": 825
+     "stop": 685,
+     "tendencia rota": 1550,
+     "plazo": 735,
+     "objetivo": 848
     }
    },
    "Ruptura": {
@@ -5455,22 +5114,22 @@
      "US"
     ],
     "in_sample": {
-     "n": 5009,
-     "win_rate": 33.1,
-     "expectancy": -0.33,
-     "lcb": -0.52
+     "n": 5123,
+     "win_rate": 33.4,
+     "expectancy": -0.27,
+     "lcb": -0.46
     },
     "out_of_sample": {
-     "n": 2776,
-     "win_rate": 37.1,
-     "expectancy": 1.02,
-     "lcb": 0.65
+     "n": 2830,
+     "win_rate": 37.0,
+     "expectancy": 0.99,
+     "lcb": 0.63
     },
     "out_of_sample_all": {
-     "n": 2776,
-     "win_rate": 37.1,
-     "expectancy": 1.02,
-     "lcb": 0.65
+     "n": 2830,
+     "win_rate": 37.0,
+     "expectancy": 0.99,
+     "lcb": 0.63
     },
     "by_region": {
      "EU": {
@@ -5483,23 +5142,23 @@
       "out_of_sample": {
        "n": 174,
        "win_rate": 39.7,
-       "expectancy": 0.46,
-       "lcb": -0.21
+       "expectancy": 0.45,
+       "lcb": -0.23
       },
       "edge": false
      },
      "US": {
       "in_sample": {
-       "n": 4648,
-       "win_rate": 33.0,
-       "expectancy": -0.34,
-       "lcb": -0.54
+       "n": 4762,
+       "win_rate": 33.2,
+       "expectancy": -0.28,
+       "lcb": -0.48
       },
       "out_of_sample": {
-       "n": 2602,
-       "win_rate": 36.9,
-       "expectancy": 1.05,
-       "lcb": 0.67
+       "n": 2656,
+       "win_rate": 36.8,
+       "expectancy": 1.02,
+       "lcb": 0.64
       },
       "edge": false
      }
@@ -5507,82 +5166,82 @@
     "by_broker": {
      "trade_republic": {
       "all": {
-       "n": 2785,
-       "win_rate": 33.9,
-       "expectancy": -0.06,
-       "lcb": -0.42
+       "n": 2838,
+       "win_rate": 33.8,
+       "expectancy": -0.08,
+       "lcb": -0.44
       },
       "EU": {
        "n": 175,
-       "win_rate": 28.0,
-       "expectancy": -1.83,
-       "lcb": -2.46
+       "win_rate": 27.4,
+       "expectancy": -1.84,
+       "lcb": -2.48
       },
       "US": {
-       "n": 2610,
-       "win_rate": 34.3,
-       "expectancy": 0.05,
-       "lcb": -0.33
+       "n": 2663,
+       "win_rate": 34.2,
+       "expectancy": 0.03,
+       "lcb": -0.34
       }
      },
      "xtb": {
       "all": {
-       "n": 2776,
-       "win_rate": 37.1,
-       "expectancy": 1.02,
-       "lcb": 0.65
+       "n": 2830,
+       "win_rate": 37.0,
+       "expectancy": 0.99,
+       "lcb": 0.63
       },
       "EU": {
        "n": 174,
        "win_rate": 39.7,
-       "expectancy": 0.46,
-       "lcb": -0.21
+       "expectancy": 0.45,
+       "lcb": -0.23
       },
       "US": {
-       "n": 2602,
-       "win_rate": 36.9,
-       "expectancy": 1.05,
-       "lcb": 0.67
+       "n": 2656,
+       "win_rate": 36.8,
+       "expectancy": 1.02,
+       "lcb": 0.64
       }
      },
      "degiro": {
       "all": {
-       "n": 2822,
-       "win_rate": 28.3,
-       "expectancy": -2.71,
-       "lcb": -3.06
+       "n": 2876,
+       "win_rate": 28.2,
+       "expectancy": -2.74,
+       "lcb": -3.07
       },
       "EU": {
        "n": 182,
        "win_rate": 20.9,
-       "expectancy": -3.84,
-       "lcb": -4.44
+       "expectancy": -3.85,
+       "lcb": -4.45
       },
       "US": {
-       "n": 2640,
-       "win_rate": 28.8,
-       "expectancy": -2.64,
-       "lcb": -3.0
+       "n": 2694,
+       "win_rate": 28.7,
+       "expectancy": -2.66,
+       "lcb": -3.02
       }
      },
      "ibkr": {
       "all": {
-       "n": 2776,
-       "win_rate": 36.8,
-       "expectancy": 1.04,
-       "lcb": 0.68
+       "n": 2830,
+       "win_rate": 36.7,
+       "expectancy": 1.02,
+       "lcb": 0.66
       },
       "EU": {
        "n": 178,
        "win_rate": 23.0,
-       "expectancy": -3.33,
-       "lcb": -3.93
+       "expectancy": -3.35,
+       "lcb": -3.95
       },
       "US": {
-       "n": 2598,
-       "win_rate": 37.7,
-       "expectancy": 1.34,
-       "lcb": 0.95
+       "n": 2652,
+       "win_rate": 37.6,
+       "expectancy": 1.31,
+       "lcb": 0.93
       }
      }
     },
@@ -5595,10 +5254,10 @@
     "suspended": false,
     "suspended_why": "",
     "exit_reasons_oos": {
-     "objetivo": 782,
-     "tendencia rota": 919,
-     "stop": 938,
-     "plazo": 137
+     "objetivo": 797,
+     "tendencia rota": 937,
+     "stop": 957,
+     "plazo": 139
     }
    },
    "Momentum": {
@@ -5617,22 +5276,22 @@
      "US"
     ],
     "in_sample": {
-     "n": 2358,
-     "win_rate": 41.0,
-     "expectancy": 2.18,
-     "lcb": 1.65
+     "n": 2401,
+     "win_rate": 41.1,
+     "expectancy": 2.22,
+     "lcb": 1.7
     },
     "out_of_sample": {
-     "n": 2101,
-     "win_rate": 45.0,
-     "expectancy": 5.33,
-     "lcb": 4.72
+     "n": 2131,
+     "win_rate": 45.1,
+     "expectancy": 5.32,
+     "lcb": 4.71
     },
     "out_of_sample_all": {
-     "n": 2101,
-     "win_rate": 45.0,
-     "expectancy": 5.33,
-     "lcb": 4.72
+     "n": 2131,
+     "win_rate": 45.1,
+     "expectancy": 5.32,
+     "lcb": 4.71
     },
     "by_region": {
      "EU": {
@@ -5652,15 +5311,15 @@
      },
      "US": {
       "in_sample": {
-       "n": 2317,
+       "n": 2360,
        "win_rate": 40.9,
-       "expectancy": 2.18,
-       "lcb": 1.65
+       "expectancy": 2.22,
+       "lcb": 1.69
       },
       "out_of_sample": {
-       "n": 2057,
-       "win_rate": 44.9,
-       "expectancy": 5.4,
+       "n": 2087,
+       "win_rate": 45.0,
+       "expectancy": 5.39,
        "lcb": 4.77
       },
       "edge": true
@@ -5669,10 +5328,10 @@
     "by_broker": {
      "trade_republic": {
       "all": {
-       "n": 2129,
+       "n": 2160,
        "win_rate": 43.1,
-       "expectancy": 4.26,
-       "lcb": 3.66
+       "expectancy": 4.25,
+       "lcb": 3.65
       },
       "EU": {
        "n": 44,
@@ -5681,18 +5340,18 @@
        "lcb": -2.79
       },
       "US": {
-       "n": 2085,
-       "win_rate": 43.2,
-       "expectancy": 4.36,
-       "lcb": 3.74
+       "n": 2116,
+       "win_rate": 43.1,
+       "expectancy": 4.34,
+       "lcb": 3.73
       }
      },
      "xtb": {
       "all": {
-       "n": 2101,
-       "win_rate": 45.0,
-       "expectancy": 5.33,
-       "lcb": 4.72
+       "n": 2131,
+       "win_rate": 45.1,
+       "expectancy": 5.32,
+       "lcb": 4.71
       },
       "EU": {
        "n": 44,
@@ -5701,18 +5360,18 @@
        "lcb": -0.55
       },
       "US": {
-       "n": 2057,
-       "win_rate": 44.9,
-       "expectancy": 5.4,
+       "n": 2087,
+       "win_rate": 45.0,
+       "expectancy": 5.39,
        "lcb": 4.77
       }
      },
      "degiro": {
       "all": {
-       "n": 2192,
+       "n": 2225,
        "win_rate": 39.0,
-       "expectancy": 1.56,
-       "lcb": 0.98
+       "expectancy": 1.53,
+       "lcb": 0.96
       },
       "EU": {
        "n": 44,
@@ -5721,16 +5380,16 @@
        "lcb": -4.82
       },
       "US": {
-       "n": 2148,
+       "n": 2181,
        "win_rate": 39.1,
-       "expectancy": 1.63,
-       "lcb": 1.05
+       "expectancy": 1.6,
+       "lcb": 1.03
       }
      },
      "ibkr": {
       "all": {
-       "n": 2094,
-       "win_rate": 44.9,
+       "n": 2124,
+       "win_rate": 45.0,
        "expectancy": 5.47,
        "lcb": 4.86
       },
@@ -5741,9 +5400,9 @@
        "lcb": -4.44
       },
       "US": {
-       "n": 2050,
-       "win_rate": 45.1,
-       "expectancy": 5.63,
+       "n": 2080,
+       "win_rate": 45.2,
+       "expectancy": 5.62,
        "lcb": 5.0
       }
      }
@@ -5757,30 +5416,30 @@
     "suspended": false,
     "suspended_why": "",
     "exit_reasons_oos": {
-     "plazo": 819,
-     "stop": 627,
-     "tendencia rota": 306,
-     "objetivo": 349
+     "plazo": 830,
+     "stop": 634,
+     "tendencia rota": 312,
+     "objetivo": 355
     }
    }
   },
   "lessons": [
-   "«Retroceso en tendencia»: con stop a 3.0 ATR, objetivo a 5.0 ATR y plazo de 40 días, en datos recientes no vistos acierta el 36.4% con +1.03% de media por operación (3747 operaciones).",
-   "«Retroceso en tendencia»: la salida más frecuente es «tendencia rota» (1529 de 3747).",
-   "«Retroceso en tendencia»: solo se activa en Europa (euros), EE. UU.: en el resto no gana después de costes (contando todas las bolsas saldría +1.03%).",
-   "«Retroceso en tendencia» por broker (media por operación con 100 €): XTB +1.03% · Interactive Brokers +0.97% · Trade Republic -0.02% · DEGIRO -2.51%.",
+   "«Retroceso en tendencia»: con stop a 3.0 ATR, objetivo a 5.0 ATR y plazo de 40 días, en datos recientes no vistos acierta el 36.5% con +1.05% de media por operación (3818 operaciones).",
+   "«Retroceso en tendencia»: la salida más frecuente es «tendencia rota» (1550 de 3818).",
+   "«Retroceso en tendencia»: solo se activa en Europa (euros), EE. UU.: en el resto no gana después de costes (contando todas las bolsas saldría +1.05%).",
+   "«Retroceso en tendencia» por broker (media por operación con 100 €): XTB +1.05% · Interactive Brokers +0.99% · Trade Republic -0.01% · DEGIRO -2.50%.",
    "«Retroceso en tendencia»: con tu broker, compensa a partir de ~100 € por operación (por debajo, la comisión se come la ganancia).",
-   "«Retroceso en tendencia» en real: 16 alertas cerradas, acierto 0.0%, media -4.08%. SUSPENDIDA: en real rinde -4.08% por alerta frente a +1.03% esperado (16 alertas).",
-   "«Ruptura»: con stop a 3.0 ATR, objetivo a 6.0 ATR y plazo de 60 días, en datos recientes no vistos acierta el 37.1% con +1.02% de media por operación (2776 operaciones).",
-   "«Ruptura»: la salida más frecuente es «stop» (938 de 2776).",
-   "«Ruptura»: solo se activa en Europa (euros), EE. UU.: en el resto no gana después de costes (contando todas las bolsas saldría +1.02%).",
-   "«Ruptura» por broker (media por operación con 100 €): Interactive Brokers +1.04% · XTB +1.02% · Trade Republic -0.06% · DEGIRO -2.71%.",
+   "«Retroceso en tendencia» en real: 16 alertas cerradas, acierto 0.0%, media -4.08%. SUSPENDIDA: en real rinde -4.08% por alerta frente a +1.05% esperado (16 alertas).",
+   "«Ruptura»: con stop a 3.0 ATR, objetivo a 6.0 ATR y plazo de 60 días, en datos recientes no vistos acierta el 37.0% con +0.99% de media por operación (2830 operaciones).",
+   "«Ruptura»: la salida más frecuente es «stop» (957 de 2830).",
+   "«Ruptura»: solo se activa en Europa (euros), EE. UU.: en el resto no gana después de costes (contando todas las bolsas saldría +0.99%).",
+   "«Ruptura» por broker (media por operación con 100 €): Interactive Brokers +1.02% · XTB +0.99% · Trade Republic -0.08% · DEGIRO -2.74%.",
    "«Ruptura»: con tu broker, compensa a partir de ~100 € por operación (por debajo, la comisión se come la ganancia).",
    "«Ruptura» en real: 5 alertas cerradas, acierto 0.0%, media -9.76%.",
-   "«Momentum»: con stop a 4.0 ATR, objetivo a 10.0 ATR y plazo de 60 días, en datos recientes no vistos acierta el 45.0% con +5.33% de media por operación (2101 operaciones).",
-   "«Momentum»: la salida más frecuente es «plazo» (819 de 2101).",
-   "«Momentum»: solo se activa en Europa (euros), EE. UU.: en el resto no gana después de costes (contando todas las bolsas saldría +5.33%).",
-   "«Momentum» por broker (media por operación con 100 €): Interactive Brokers +5.47% · XTB +5.33% · Trade Republic +4.26% · DEGIRO +1.56%.",
+   "«Momentum»: con stop a 4.0 ATR, objetivo a 10.0 ATR y plazo de 60 días, en datos recientes no vistos acierta el 45.1% con +5.32% de media por operación (2131 operaciones).",
+   "«Momentum»: la salida más frecuente es «plazo» (830 de 2131).",
+   "«Momentum»: solo se activa en Europa (euros), EE. UU.: en el resto no gana después de costes (contando todas las bolsas saldría +5.32%).",
+   "«Momentum» por broker (media por operación con 100 €): Interactive Brokers +5.47% · XTB +5.32% · Trade Republic +4.25% · DEGIRO +1.53%.",
    "«Momentum»: con tu broker, compensa a partir de ~100 € por operación (por debajo, la comisión se come la ganancia).",
    "«Momentum» en real: 5 alertas cerradas, acierto 0.0%, media -2.30%."
   ],
@@ -6004,6 +5663,21 @@
     "Momentum": {
      "active": true,
      "oos_exp": 5.33
+    }
+   },
+   {
+    "ts": 1797310823,
+    "Retroceso en tendencia": {
+     "active": false,
+     "oos_exp": 1.05
+    },
+    "Ruptura": {
+     "active": true,
+     "oos_exp": 0.99
+    },
+    "Momentum": {
+     "active": true,
+     "oos_exp": 5.32
     }
    }
   ]
@@ -10538,7 +10212,7 @@
    ]
   },
   "study": {
-   "ts": 1797310497,
+   "ts": 1798271414,
    "launches": 266,
    "cost_side_pct": 3.0,
    "distribution": {
@@ -10590,7 +10264,7 @@
    "note": "Ninguna regla demuestra ganar después de costes en datos no vistos: el cazador solo opera en simulado y en silencio, para seguir midiendo."
   },
   "copy": {
-   "ts": 1797310497,
+   "ts": 1798271415,
    "pools": 20,
    "observations": 531,
    "bots_excluded": 0,
@@ -10619,18 +10293,19 @@
  "data_health": {
   "data": {
    "name": "recolector de datos del cerebro",
-   "age_h": 54.9,
+   "age_h": 321.9,
    "max_h": 3
   },
   "data_launches": {
    "name": "recolector de lanzamientos",
-   "age_h": 54.8,
+   "age_h": 266.7,
    "max_h": 6
   }
  },
  "updates": {
-  "state": "al día",
+  "state": "versión rechazada (tests fallidos)",
   "current": "bb49516fd7a1391347860d739aae02d141359930",
-  "applied_at": 1797310517
+  "applied_at": 1797310517,
+  "error": "FAILED tests/test_dashboard.py::test_stock_live_chart_with_entry_and_exit - A... | !!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!! | 1 failed, 28 passed in 23.28s"
  }
 }
