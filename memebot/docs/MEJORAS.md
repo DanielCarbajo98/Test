@@ -231,3 +231,25 @@ qué métrica hay que revisar la vez siguiente.
 
 - Sigue sin haber informes desde el 15/12 04:55 (8 días). Sin datos no se cambia código; queda todo lo pendiente
   del 20/12.
+
+## 2026-12-27 · Sesión programada (domingo) · informes del 26/12 07:50 y 10:50
+
+**Datos** (el bot volvió el 26/12 por la mañana tras 11 días apagado; último informe 26/12 11:50)
+- Recolector del cerebro: trae datos de nuevo (edad 0,0 h); ejemplos 23.641 → 24.484, tokens 481 → 510.
+  `collector_status` aún no aparece: el PC seguía con la versión bb49516 en esos informes (el arreglo del 16/12 no
+  se había aplicado todavía).
+- **Evaluación del arreglo de la tendencia rota en acciones (13/12): ✅.** Las 6 operaciones cerradas después
+  duraron 21–31 días (antes, horas) y 3 ganaron (MEDP +7,2 %, PUIG +4,7 %, RNG +2,5 %). Cartera simulada de −331 € a
+  −151 €, con +149 € latentes en las 22 abiertas. «Ruptura» quedó suspendida por la realidad (9 cierres, −6,6 %),
+  como prevé la regla de seguimiento; «Retroceso» también (18 cierres, −3,1 %, pero arrastra los cierres erróneos
+  previos al arreglo).
+- Cripto: sin operaciones (defensivo). El modelo ML aspirante ya tiene 71 operaciones de prueba y pierde −4,7 %:
+  confirmado que no hay ventaja con los datos actuales. Cazador −739 $; copia +403 $ (descartada).
+
+**Cambio**
+- Ninguno: con dos informes no hay evidencia suficiente para otra mejora, y el arreglo anterior está funcionando.
+
+**Qué revisar el miércoles**
+- Que el PC aplique la versión actual y aparezca `data_health.data.status`.
+- «Retroceso»: su seguimiento real mezcla cierres anteriores y posteriores al arreglo del 13/12; si con 8+ cierres
+  posteriores rinde como el histórico, valorar reiniciar su seguimiento real desde esa fecha (con evidencia).
