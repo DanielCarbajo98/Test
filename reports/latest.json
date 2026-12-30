@@ -1,5 +1,5 @@
 {
- "generated_at": 1798282249,
+ "generated_at": 1798663978,
  "days": 30,
  "version": "bb49516fd7a1",
  "crypto": {
@@ -13,20 +13,20 @@
    "daily_pnl": 0.0,
    "risk_off": "",
    "last_scan": {
-    "ts": 1798282237,
+    "ts": 1798287645,
     "discovered": 200,
     "with_data": 199,
-    "prefilter": 1,
-    "analyzed": 1,
+    "prefilter": 3,
+    "analyzed": 3,
     "signals": 0,
     "rejected": {
-     "liquidez": 99,
-     "volumen": 178,
-     "pocas": 136,
-     "edad": 89,
-     "dex": 15,
-     "FDV": 3,
-     "sin": 4
+     "liquidez": 97,
+     "volumen": 173,
+     "pocas": 137,
+     "edad": 93,
+     "dex": 12,
+     "sin": 4,
+     "FDV": 2
     },
     "filters": {
      "min_liq": 40000,
@@ -51,711 +51,6 @@
   },
   "open_positions": 0,
   "closed_last_days": [
-   {
-    "symbol": "Grodia",
-    "opened": "2026-11-26T11:21:49+00:00",
-    "closed": "2026-11-26T11:43:45+00:00",
-    "ret": -0.2670214052485186,
-    "cost": 82.69,
-    "got": 60.61,
-    "reasons": [
-     "stop loss -26.8%"
-    ]
-   },
-   {
-    "symbol": "NORFEATH",
-    "opened": "2026-11-26T11:43:47+00:00",
-    "closed": "2026-11-26T11:57:42+00:00",
-    "ret": -0.3124302887594498,
-    "cost": 80.69,
-    "got": 55.48,
-    "reasons": [
-     "stop loss -29.6%"
-    ]
-   },
-   {
-    "symbol": "Elonmas",
-    "opened": "2026-11-26T11:22:40+00:00",
-    "closed": "2026-11-26T12:00:45+00:00",
-    "ret": -0.2598815423667352,
-    "cost": 82.73,
-    "got": 61.23,
-    "reasons": [
-     "stop loss -26.3%"
-    ]
-   },
-   {
-    "symbol": "UHI",
-    "opened": "2026-11-26T05:33:03+00:00",
-    "closed": "2026-11-26T13:09:29+00:00",
-    "ret": 0.28196377001837747,
-    "cost": 76.18,
-    "got": 97.66,
-    "reasons": [
-     "candado de beneficio (+28.4%, máximo +58%)"
-    ]
-   },
-   {
-    "symbol": "PUMPCHAN",
-    "opened": "2026-11-26T12:48:24+00:00",
-    "closed": "2026-11-26T14:18:28+00:00",
-    "ret": -0.1824465310380804,
-    "cost": 76.68,
-    "got": 62.69,
-    "reasons": [
-     "time stop: en 90 min nunca llegó a +10% (ahora -17.2%); se cierra para no esperar al stop de −25%"
-    ]
-   },
-   {
-    "symbol": "JIMMY",
-    "opened": "2026-11-26T14:17:55+00:00",
-    "closed": "2026-11-26T14:31:30+00:00",
-    "ret": 0.09774919614147892,
-    "cost": 77.75,
-    "got": 85.35,
-    "reasons": [
-     "candado de beneficio (+10.5%, máximo +22%)"
-    ]
-   },
-   {
-    "symbol": "UHI",
-    "opened": "2026-11-26T13:57:45+00:00",
-    "closed": "2026-11-26T16:35:56+00:00",
-    "ret": 0.03384813384813379,
-    "cost": 77.7,
-    "got": 80.33,
-    "reasons": [
-     "candado de beneficio (+4.3%, máximo +23%)"
-    ]
-   },
-   {
-    "symbol": "NORFEATH",
-    "opened": "2026-11-26T16:01:53+00:00",
-    "closed": "2026-11-26T16:43:12+00:00",
-    "ret": -0.2758754361028557,
-    "cost": 77.39,
-    "got": 56.04,
-    "reasons": [
-     "stop loss -27.7%"
-    ]
-   },
-   {
-    "symbol": "PAIR",
-    "opened": "2026-11-26T16:00:28+00:00",
-    "closed": "2026-11-26T16:50:32+00:00",
-    "ret": 0.3878998968008258,
-    "cost": 77.52,
-    "got": 107.59,
-    "reasons": [
-     "candado de beneficio (+37.2%, máximo +75%)"
-    ]
-   },
-   {
-    "symbol": "duk",
-    "opened": "2026-11-26T16:56:18+00:00",
-    "closed": "2026-11-26T17:07:50+00:00",
-    "ret": -0.28569605716473145,
-    "cost": 78.37,
-    "got": 55.98,
-    "reasons": [
-     "stop loss -27.2%"
-    ]
-   },
-   {
-    "symbol": "UHI",
-    "opened": "2026-11-26T18:06:17+00:00",
-    "closed": "2026-11-26T18:32:34+00:00",
-    "ret": -0.2792674950948333,
-    "cost": 76.45,
-    "got": 55.1,
-    "reasons": [
-     "stop loss -27.2%"
-    ]
-   },
-   {
-    "symbol": "BASKET",
-    "opened": "2026-11-26T22:37:51+00:00",
-    "closed": "2026-11-27T08:52:32+00:00",
-    "ret": -0.21615193943860123,
-    "cost": 298.54,
-    "got": 234.01,
-    "reasons": [
-     "time stop: en 615 min nunca llegó a +10% (ahora -20.8%); se cierra para no esperar al stop de −25%"
-    ]
-   },
-   {
-    "symbol": "DIGS",
-    "opened": "2026-11-26T22:55:41+00:00",
-    "closed": "2026-11-27T08:52:32+00:00",
-    "ret": 0.053252059749480996,
-    "cost": 298.58,
-    "got": 314.48,
-    "reasons": [
-     "time stop: en 597 min nunca llegó a +10% (ahora +7.1%); se cierra para no esperar al stop de −25%"
-    ]
-   },
-   {
-    "symbol": "HOGE",
-    "opened": "2026-11-26T23:04:15+00:00",
-    "closed": "2026-11-27T08:52:32+00:00",
-    "ret": -0.18090620297609106,
-    "cost": 299.05,
-    "got": 244.95,
-    "reasons": [
-     "time stop: en 588 min nunca llegó a +10% (ahora -16.8%); se cierra para no esperar al stop de −25%"
-    ]
-   },
-   {
-    "symbol": "Huss",
-    "opened": "2026-11-26T22:48:34+00:00",
-    "closed": "2026-11-27T12:05:38+00:00",
-    "ret": 0.10130070917218448,
-    "cost": 297.53,
-    "got": 327.67,
-    "reasons": [
-     "candado de beneficio (+10.4%, máximo +21%)"
-    ]
-   },
-   {
-    "symbol": "Kibo",
-    "opened": "2026-11-27T12:41:04+00:00",
-    "closed": "2026-11-27T13:04:41+00:00",
-    "ret": -0.2643068031911553,
-    "cost": 318.38,
-    "got": 234.23,
-    "reasons": [
-     "stop loss -25.0%"
-    ]
-   },
-   {
-    "symbol": "TWORBIT",
-    "opened": "2026-11-27T14:30:04+00:00",
-    "closed": "2026-11-27T14:35:37+00:00",
-    "ret": -0.2893183779119931,
-    "cost": 289.75,
-    "got": 205.92,
-    "reasons": [
-     "stop loss -26.6%"
-    ]
-   },
-   {
-    "symbol": "Fireball",
-    "opened": "2026-11-27T16:04:29+00:00",
-    "closed": "2026-11-27T16:30:26+00:00",
-    "ret": 0.12610235923720525,
-    "cost": 265.34,
-    "got": 298.8,
-    "reasons": [
-     "candado de beneficio (+13.7%, máximo +33%)"
-    ]
-   },
-   {
-    "symbol": "Meme",
-    "opened": "2026-11-27T17:04:27+00:00",
-    "closed": "2026-11-27T17:07:50+00:00",
-    "ret": -0.011039125556480567,
-    "cost": 276.29,
-    "got": 273.24,
-    "reasons": [
-     "candado de beneficio (+2.2%, máximo +28%)"
-    ]
-   },
-   {
-    "symbol": "Elfball",
-    "opened": "2026-11-27T17:03:39+00:00",
-    "closed": "2026-11-27T17:11:36+00:00",
-    "ret": -0.2787660111852788,
-    "cost": 277.15,
-    "got": 199.89,
-    "reasons": [
-     "stop loss -25.9%"
-    ]
-   },
-   {
-    "symbol": "NBA",
-    "opened": "2026-11-27T17:34:04+00:00",
-    "closed": "2026-11-27T18:14:49+00:00",
-    "ret": -0.2992141688938529,
-    "cost": 250.69,
-    "got": 175.68,
-    "reasons": [
-     "stop loss -28.2%"
-    ]
-   },
-   {
-    "symbol": "Split",
-    "opened": "2026-11-27T19:26:27+00:00",
-    "closed": "2026-11-27T19:37:02+00:00",
-    "ret": 0.10410777385159009,
-    "cost": 226.4,
-    "got": 249.97,
-    "reasons": [
-     "candado de beneficio (+13.4%, máximo +29%)"
-    ]
-   },
-   {
-    "symbol": "DEXDATA",
-    "opened": "2026-11-27T19:16:40+00:00",
-    "closed": "2026-11-27T19:50:41+00:00",
-    "ret": -0.2641675466385075,
-    "cost": 227.28,
-    "got": 167.24,
-    "reasons": [
-     "stop loss -25.2%"
-    ]
-   },
-   {
-    "symbol": "MoonBoy",
-    "opened": "2026-11-27T21:50:40+00:00",
-    "closed": "2026-11-27T21:59:03+00:00",
-    "ret": 0.12274451744239845,
-    "cost": 216.14,
-    "got": 242.67,
-    "reasons": [
-     "candado de beneficio (+12.7%, máximo +25%)"
-    ]
-   },
-   {
-    "symbol": "MAYA",
-    "opened": "2026-11-27T22:34:04+00:00",
-    "closed": "2026-11-27T22:51:27+00:00",
-    "ret": 0.585408299866131,
-    "cost": 224.1,
-    "got": 355.28999999999996,
-    "reasons": [
-     "take profit +102%",
-     "candado de beneficio (+36.7%, máximo +102%)"
-    ]
-   },
-   {
-    "symbol": "WLFI",
-    "opened": "2026-11-28T08:23:45+00:00",
-    "closed": "2026-11-28T09:29:46+00:00",
-    "ret": -0.29144872886510154,
-    "cost": 82.21,
-    "got": 58.25,
-    "reasons": [
-     "stop loss -28.7%"
-    ]
-   },
-   {
-    "symbol": "BITCOINU",
-    "opened": "2026-11-28T09:33:52+00:00",
-    "closed": "2026-11-28T10:07:15+00:00",
-    "ret": 0.07162465685051145,
-    "cost": 80.14,
-    "got": 85.88,
-    "reasons": [
-     "candado de beneficio (+9.3%, máximo +20%)"
-    ]
-   },
-   {
-    "symbol": "Fireball",
-    "opened": "2026-11-28T14:18:29+00:00",
-    "closed": "2026-11-28T14:35:36+00:00",
-    "ret": -0.4737950687647131,
-    "cost": 80.71,
-    "got": 42.47,
-    "reasons": [
-     "stop loss -47.1%"
-    ]
-   },
-   {
-    "symbol": "BASKET",
-    "opened": "2026-11-28T14:25:16+00:00",
-    "closed": "2026-11-28T15:30:53+00:00",
-    "ret": -0.2578608566476851,
-    "cost": 80.78,
-    "got": 59.95,
-    "reasons": [
-     "stop loss -25.1%"
-    ]
-   },
-   {
-    "symbol": "BITCOINU",
-    "opened": "2026-11-28T14:04:30+00:00",
-    "closed": "2026-11-28T15:41:07+00:00",
-    "ret": -0.2637975939476621,
-    "cost": 80.63,
-    "got": 59.36,
-    "reasons": [
-     "stop loss -25.8%"
-    ]
-   },
-   {
-    "symbol": "STEADY",
-    "opened": "2026-11-28T16:00:43+00:00",
-    "closed": "2026-11-28T16:26:54+00:00",
-    "ret": -0.28612089997289236,
-    "cost": 73.78,
-    "got": 52.67,
-    "reasons": [
-     "stop loss -27.5%"
-    ]
-   },
-   {
-    "symbol": "LENDR",
-    "opened": "2026-11-28T15:36:41+00:00",
-    "closed": "2026-11-28T17:07:04+00:00",
-    "ret": -0.09043893382840462,
-    "cost": 75.41,
-    "got": 68.59,
-    "reasons": [
-     "time stop: en 90 min nunca llegó a +10% (ahora -5.4%); se cierra para no esperar al stop de −25%"
-    ]
-   },
-   {
-    "symbol": "MoonBoy",
-    "opened": "2026-11-28T16:47:28+00:00",
-    "closed": "2026-11-28T17:18:13+00:00",
-    "ret": 0.09075747046560112,
-    "cost": 71.95,
-    "got": 78.48,
-    "reasons": [
-     "candado de beneficio (+8.4%, máximo +23%)"
-    ]
-   },
-   {
-    "symbol": "Artcoin",
-    "opened": "2026-11-28T17:32:17+00:00",
-    "closed": "2026-11-28T17:56:55+00:00",
-    "ret": 0.19328896283971164,
-    "cost": 72.12,
-    "got": 86.06,
-    "reasons": [
-     "candado de beneficio (+17.3%, máximo +53%)"
-    ]
-   },
-   {
-    "symbol": "DEXDATA",
-    "opened": "2026-11-28T15:07:05+00:00",
-    "closed": "2026-11-28T18:51:26+00:00",
-    "ret": 0.10091027308192446,
-    "cost": 76.9,
-    "got": 84.66,
-    "reasons": [
-     "candado de beneficio (+11.7%, máximo +23%)"
-    ]
-   },
-   {
-    "symbol": "SI",
-    "opened": "2026-11-28T19:33:03+00:00",
-    "closed": "2026-11-28T19:47:27+00:00",
-    "ret": -0.2693927455508762,
-    "cost": 73.61,
-    "got": 53.78,
-    "reasons": [
-     "stop loss -25.7%"
-    ]
-   },
-   {
-    "symbol": "nelson",
-    "opened": "2026-11-28T19:43:52+00:00",
-    "closed": "2026-11-28T20:08:30+00:00",
-    "ret": 0.27864157119476274,
-    "cost": 73.32,
-    "got": 93.75,
-    "reasons": [
-     "candado de beneficio (+25.4%, máximo +51%)"
-    ]
-   },
-   {
-    "symbol": "duh",
-    "opened": "2026-11-28T19:07:39+00:00",
-    "closed": "2026-11-28T20:37:40+00:00",
-    "ret": -0.04929577464788737,
-    "cost": 73.84,
-    "got": 70.2,
-    "reasons": [
-     "time stop: en 90 min nunca llegó a +10% (ahora -4.1%); se cierra para no esperar al stop de −25%"
-    ]
-   },
-   {
-    "symbol": "LENDR",
-    "opened": "2026-11-28T19:40:51+00:00",
-    "closed": "2026-11-28T21:10:51+00:00",
-    "ret": -0.12801307367560943,
-    "cost": 73.43,
-    "got": 64.03,
-    "reasons": [
-     "time stop: en 90 min nunca llegó a +10% (ahora -8.9%); se cierra para no esperar al stop de −25%"
-    ]
-   },
-   {
-    "symbol": "BASKET",
-    "opened": "2026-11-28T20:16:14+00:00",
-    "closed": "2026-11-28T21:46:18+00:00",
-    "ret": -0.18644067796610164,
-    "cost": 73.75,
-    "got": 60.0,
-    "reasons": [
-     "time stop: en 90 min nunca llegó a +10% (ahora -17.9%); se cierra para no esperar al stop de −25%"
-    ]
-   },
-   {
-    "symbol": "CEO",
-    "opened": "2026-11-28T20:33:43+00:00",
-    "closed": "2026-11-28T22:03:49+00:00",
-    "ret": -0.05350353068984248,
-    "cost": 73.64,
-    "got": 69.7,
-    "reasons": [
-     "time stop: en 90 min nunca llegó a +10% (ahora -4.4%); se cierra para no esperar al stop de −25%"
-    ]
-   },
-   {
-    "symbol": "Huss",
-    "opened": "2026-11-28T23:06:39+00:00",
-    "closed": "2026-11-29T00:37:03+00:00",
-    "ret": -0.020926966292134974,
-    "cost": 71.2,
-    "got": 69.71,
-    "reasons": [
-     "time stop: en 90 min nunca llegó a +10% (ahora -0.3%); se cierra para no esperar al stop de −25%"
-    ]
-   },
-   {
-    "symbol": "BITGOIN",
-    "opened": "2026-11-29T00:31:52+00:00",
-    "closed": "2026-11-29T00:47:49+00:00",
-    "ret": -0.32758403625834076,
-    "cost": 79.43,
-    "got": 53.41,
-    "reasons": [
-     "stop loss -28.9%"
-    ]
-   },
-   {
-    "symbol": "Fortnite2",
-    "opened": "2026-11-29T00:52:15+00:00",
-    "closed": "2026-11-29T01:12:13+00:00",
-    "ret": 0.18292682926829285,
-    "cost": 77.08,
-    "got": 91.18,
-    "reasons": [
-     "candado de beneficio (+22.3%, máximo +57%)"
-    ]
-   },
-   {
-    "symbol": "LENDR",
-    "opened": "2026-11-28T23:44:40+00:00",
-    "closed": "2026-11-29T01:14:50+00:00",
-    "ret": -0.08395339042538263,
-    "cost": 71.23,
-    "got": 65.25,
-    "reasons": [
-     "time stop: en 90 min nunca llegó a +10% (ahora -4.5%); se cierra para no esperar al stop de −25%"
-    ]
-   },
-   {
-    "symbol": "SIDOOR",
-    "opened": "2026-11-29T01:07:53+00:00",
-    "closed": "2026-11-29T03:19:06+00:00",
-    "ret": 0.35118130457113517,
-    "cost": 77.88,
-    "got": 105.23,
-    "reasons": [
-     "candado de beneficio (+39.0%, máximo +79%)"
-    ]
-   },
-   {
-    "symbol": "STEADY",
-    "opened": "2026-11-29T11:14:05+00:00",
-    "closed": "2026-11-29T11:23:15+00:00",
-    "ret": 0.07484276729559758,
-    "cost": 79.5,
-    "got": 85.45,
-    "reasons": [
-     "candado de beneficio (+8.5%, máximo +23%)"
-    ]
-   },
-   {
-    "symbol": "SIDOOR",
-    "opened": "2026-11-29T10:52:53+00:00",
-    "closed": "2026-11-29T12:22:56+00:00",
-    "ret": -0.13404522613065317,
-    "cost": 79.6,
-    "got": 68.93,
-    "reasons": [
-     "time stop: en 90 min nunca llegó a +10% (ahora -12.6%); se cierra para no esperar al stop de −25%"
-    ]
-   },
-   {
-    "symbol": "DOPE",
-    "opened": "2026-11-29T12:08:05+00:00",
-    "closed": "2026-11-29T13:38:05+00:00",
-    "ret": -0.060260586319218046,
-    "cost": 79.82,
-    "got": 75.01,
-    "reasons": [
-     "time stop: en 90 min nunca llegó a +10% (ahora -5.2%); se cierra para no esperar al stop de −25%"
-    ]
-   },
-   {
-    "symbol": "hello",
-    "opened": "2026-11-28T15:40:28+00:00",
-    "closed": "2026-11-29T14:19:44+00:00",
-    "ret": 0.3018592297476761,
-    "cost": 75.3,
-    "got": 98.03,
-    "reasons": [
-     "candado de beneficio (+33.9%, máximo +69%)"
-    ]
-   },
-   {
-    "symbol": "LEAN",
-    "opened": "2026-11-29T14:35:53+00:00",
-    "closed": "2026-11-29T16:06:16+00:00",
-    "ret": -0.02876438219109556,
-    "cost": 79.96,
-    "got": 77.66,
-    "reasons": [
-     "time stop: en 90 min nunca llegó a +10% (ahora -1.1%); se cierra para no esperar al stop de −25%"
-    ]
-   },
-   {
-    "symbol": "SLOPCORE",
-    "opened": "2026-11-29T16:25:28+00:00",
-    "closed": "2026-11-29T16:39:24+00:00",
-    "ret": 0.22144200626959254,
-    "cost": 79.75,
-    "got": 97.41,
-    "reasons": [
-     "candado de beneficio (+25.5%, máximo +53%)"
-    ]
-   },
-   {
-    "symbol": "MemeGuys",
-    "opened": "2026-11-29T16:19:40+00:00",
-    "closed": "2026-11-29T16:41:13+00:00",
-    "ret": -0.2793638868019034,
-    "cost": 79.86,
-    "got": 57.55,
-    "reasons": [
-     "stop loss -26.4%"
-    ]
-   },
-   {
-    "symbol": "BOPZOP",
-    "opened": "2026-11-29T16:33:05+00:00",
-    "closed": "2026-11-29T16:42:00+00:00",
-    "ret": -0.3600050244944102,
-    "cost": 79.61,
-    "got": 50.95,
-    "reasons": [
-     "stop loss -26.7%"
-    ]
-   },
-   {
-    "symbol": "Fortnite2",
-    "opened": "2026-11-30T14:54:41+00:00",
-    "closed": "2026-11-30T15:06:53+00:00",
-    "ret": -0.2868625973373524,
-    "cost": 79.62,
-    "got": 56.78,
-    "reasons": [
-     "stop loss -26.7%"
-    ]
-   },
-   {
-    "symbol": "INFINITE",
-    "opened": "2026-11-30T15:13:03+00:00",
-    "closed": "2026-11-30T15:19:39+00:00",
-    "ret": -0.34424744402743623,
-    "cost": 77.27,
-    "got": 50.67,
-    "reasons": [
-     "stop loss -34.2%"
-    ]
-   },
-   {
-    "symbol": "INFINITE",
-    "opened": "2026-11-30T15:14:51+00:00",
-    "closed": "2026-11-30T15:23:15+00:00",
-    "ret": -0.2776623376623377,
-    "cost": 77.0,
-    "got": 55.62,
-    "reasons": [
-     "stop loss -27.2%"
-    ]
-   },
-   {
-    "symbol": "DIGS",
-    "opened": "2026-11-30T14:24:17+00:00",
-    "closed": "2026-11-30T15:54:25+00:00",
-    "ret": 0.020539314516129004,
-    "cost": 79.36,
-    "got": 80.99,
-    "reasons": [
-     "time stop: en 90 min nunca llegó a +10% (ahora +3.2%); se cierra para no esperar al stop de −25%"
-    ]
-   },
-   {
-    "symbol": "KarenBench",
-    "opened": "2026-11-30T14:24:52+00:00",
-    "closed": "2026-11-30T15:54:53+00:00",
-    "ret": -0.16876733047643055,
-    "cost": 79.34,
-    "got": 65.95,
-    "reasons": [
-     "time stop: en 90 min nunca llegó a +10% (ahora -15.6%); se cierra para no esperar al stop de −25%"
-    ]
-   },
-   {
-    "symbol": "LEAN",
-    "opened": "2026-11-30T15:46:52+00:00",
-    "closed": "2026-11-30T17:17:05+00:00",
-    "ret": -0.18826104802298538,
-    "cost": 73.09,
-    "got": 59.33,
-    "reasons": [
-     "time stop: en 90 min nunca llegó a +10% (ahora -16.9%); se cierra para no esperar al stop de −25%"
-    ]
-   },
-   {
-    "symbol": "JIMMY",
-    "opened": "2026-11-29T11:31:21+00:00",
-    "closed": "2026-11-30T18:14:50+00:00",
-    "ret": 0.1208129469326309,
-    "cost": 79.71,
-    "got": 89.34,
-    "reasons": [
-     "candado de beneficio (+10.9%, máximo +22%)"
-    ]
-   },
-   {
-    "symbol": "INFINITE",
-    "opened": "2026-11-30T19:25:39+00:00",
-    "closed": "2026-11-30T19:45:40+00:00",
-    "ret": 0.10639494026704144,
-    "cost": 71.15,
-    "got": 78.72,
-    "reasons": [
-     "candado de beneficio (+12.8%, máximo +33%)"
-    ]
-   },
-   {
-    "symbol": "KarenBench",
-    "opened": "2026-11-30T18:40:52+00:00",
-    "closed": "2026-11-30T20:10:53+00:00",
-    "ret": -0.014185393258427048,
-    "cost": 71.2,
-    "got": 70.19,
-    "reasons": [
-     "time stop: en 90 min nunca llegó a +10% (ahora +0.3%); se cierra para no esperar al stop de −25%"
-    ]
-   },
-   {
-    "symbol": "DIGS",
-    "opened": "2026-11-30T18:42:05+00:00",
-    "closed": "2026-11-30T20:12:15+00:00",
-    "ret": 0.04887640449438213,
-    "cost": 71.2,
-    "got": 74.68,
-    "reasons": [
-     "time stop: en 90 min nunca llegó a +10% (ahora +5.7%); se cierra para no esperar al stop de −25%"
-    ]
-   },
    {
     "symbol": "WINSTON",
     "opened": "2026-11-30T23:14:15+00:00",
@@ -1190,16 +485,16 @@
    }
   ],
   "closed_stats": {
-   "n": 103,
-   "win_rate": 37.9,
-   "avg_ret_pct": -8.72
+   "n": 39,
+   "win_rate": 38.5,
+   "avg_ret_pct": -11.4
   }
  },
  "crypto_brain": {
   "status": "defensivo",
   "status_text": "Ninguna estrategia demuestra ventaja en datos no vistos. Modo defensivo: en real no se abren posiciones.",
-  "samples": 24484,
-  "pools": 510,
+  "samples": 24916,
+  "pools": 531,
   "version": 1,
   "champion": {
    "kind": "ml",
@@ -1293,95 +588,8 @@
    "samples": 3000,
    "pools": 60
   },
-  "updated_at": 1798280467,
+  "updated_at": 1798285903,
   "history": [
-   {
-    "ts": 1796839170,
-    "decision": "defensivo",
-    "version": 1,
-    "best": null,
-    "best_score": null,
-    "samples": 20328,
-    "pools": 411,
-    "mode": "rápido",
-    "champion": "ml",
-    "champion_exp": 33.68,
-    "candidates": [
-     {
-      "s": "momentum",
-      "e": 22.65,
-      "n": 5
-     },
-     {
-      "s": "dip",
-      "e": 29.92,
-      "n": 2
-     },
-     {
-      "s": "breakout",
-      "e": -14.37,
-      "n": 9
-     }
-    ]
-   },
-   {
-    "ts": 1796840967,
-    "decision": "defensivo",
-    "version": 1,
-    "best": null,
-    "best_score": null,
-    "samples": 20328,
-    "pools": 411,
-    "mode": "rápido",
-    "champion": "ml",
-    "champion_exp": 33.68,
-    "candidates": [
-     {
-      "s": "momentum",
-      "e": 22.65,
-      "n": 5
-     },
-     {
-      "s": "dip",
-      "e": 29.92,
-      "n": 2
-     },
-     {
-      "s": "breakout",
-      "e": -14.37,
-      "n": 9
-     }
-    ]
-   },
-   {
-    "ts": 1796842779,
-    "decision": "defensivo",
-    "version": 1,
-    "best": null,
-    "best_score": null,
-    "samples": 20328,
-    "pools": 411,
-    "mode": "rápido",
-    "champion": "ml",
-    "champion_exp": 33.68,
-    "candidates": [
-     {
-      "s": "momentum",
-      "e": 22.65,
-      "n": 5
-     },
-     {
-      "s": "dip",
-      "e": 29.92,
-      "n": 2
-     },
-     {
-      "s": "breakout",
-      "e": -14.37,
-      "n": 9
-     }
-    ]
-   },
    {
     "ts": 1796844591,
     "decision": "defensivo",
@@ -2189,6 +1397,93 @@
       "n": 71
      }
     ]
+   },
+   {
+    "ts": 1798282282,
+    "decision": "defensivo",
+    "version": 1,
+    "best": null,
+    "best_score": null,
+    "samples": 24560,
+    "pools": 515,
+    "mode": "rápido",
+    "champion": "ml",
+    "champion_exp": 12.29,
+    "candidates": [
+     {
+      "s": "momentum",
+      "e": 9.07,
+      "n": 8
+     },
+     {
+      "s": "dip",
+      "e": 0,
+      "n": 0
+     },
+     {
+      "s": "breakout",
+      "e": -26.63,
+      "n": 5
+     }
+    ]
+   },
+   {
+    "ts": 1798284105,
+    "decision": "defensivo",
+    "version": 1,
+    "best": null,
+    "best_score": null,
+    "samples": 24887,
+    "pools": 519,
+    "mode": "rápido",
+    "champion": "ml",
+    "champion_exp": 12.29,
+    "candidates": [
+     {
+      "s": "momentum",
+      "e": 9.07,
+      "n": 8
+     },
+     {
+      "s": "dip",
+      "e": 0,
+      "n": 0
+     },
+     {
+      "s": "breakout",
+      "e": -26.63,
+      "n": 5
+     }
+    ]
+   },
+   {
+    "ts": 1798285904,
+    "decision": "defensivo",
+    "version": 1,
+    "best": null,
+    "best_score": null,
+    "samples": 24916,
+    "pools": 531,
+    "mode": "rápido",
+    "champion": "ml",
+    "champion_exp": 12.29,
+    "candidates": [
+     {
+      "s": "momentum",
+      "e": 9.07,
+      "n": 8
+     },
+     {
+      "s": "dip",
+      "e": 0,
+      "n": 0
+     },
+     {
+      "s": "breakout",
+      "e": -26.63,
+      "n": 5
+     }
+    ]
    }
   ]
  },
@@ -2203,26 +1498,6 @@
    "equity": 2631.0,
    "ret_pct": -73.69,
    "history": [
-    [
-     1795813378,
-     2699.83
-    ],
-    [
-     1795814464,
-     2699.36
-    ],
-    [
-     1795815548,
-     2700.78
-    ],
-    [
-     1795816625,
-     2699.94
-    ],
-    [
-     1795817674,
-     2697.02
-    ],
     [
      1795818756,
      2697.02
@@ -4202,6 +3477,26 @@
     [
      1798281457,
      2631.0
+    ],
+    [
+     1798282556,
+     2631.0
+    ],
+    [
+     1798283561,
+     2631.0
+    ],
+    [
+     1798284654,
+     2631.0
+    ],
+    [
+     1798285755,
+     2631.0
+    ],
+    [
+     1798286853,
+     2631.0
     ]
    ],
    "open": 22,
@@ -4219,8 +3514,8 @@
    "joint": true
   },
   "universe": 453,
-  "ts": 1798281457,
-  "live_ts": 1798282224,
+  "ts": 1798286853,
+  "live_ts": 1798287685,
   "committed_eur": 5010.0,
   "market_up": true,
   "closed": [
@@ -5873,50 +5168,28 @@
  "hunter": {
   "summary": {
    "cazador": {
-    "equity": 261.25,
-    "pnl": -738.75,
-    "open": 8,
+    "equity": 263.4,
+    "pnl": -736.6,
+    "open": 9,
     "closed": 300,
     "win_rate": 7.7,
     "best_x": 4.89,
     "worst_pct": -100.0,
-    "mean_pct": -21.67
+    "mean_pct": -21.83
    },
    "copia": {
-    "equity": 1403.49,
-    "pnl": 403.49,
+    "equity": 1419.36,
+    "pnl": 419.36,
     "open": 25,
     "closed": 300,
     "win_rate": 29.3,
     "best_x": 28.46,
     "worst_pct": -100.0,
-    "mean_pct": 2.59
+    "mean_pct": 2.43
    }
   },
   "closed": {
    "cazador": [
-    {
-     "pair": "21UPmNGYPDmS9p2EJty4L8hHDwkeMk9aoKTrog8F8qo1",
-     "mint": "CTC2R9cvZoAf2ruB84cD5V8N6HTLK3TCU2hKJ7679NGf",
-     "name": "A / NVDAx",
-     "source": "cazador",
-     "entry": 3.1471376517623714e-06,
-     "qty": 3177490.5029654745,
-     "cost_usd": 10.0,
-     "got_usd": 9.417475728155338,
-     "ts": 1796325577,
-     "half": false,
-     "peak": 1.0,
-     "last": 3.0554734483129817e-06,
-     "stop": 0.3,
-     "trail": 0.3,
-     "hours": 24,
-     "missing_since": null,
-     "exit": 3.0554734483129817e-06,
-     "exit_ts": 1796412016,
-     "reason": "plazo de 24 h",
-     "ret": -0.058252427184466216
-    },
     {
      "pair": "oRarLDmrJWVwK8ectHvdYEAkbjaxAKrBudj8WbFXCnq",
      "mint": "CRFxVDepFLycTJYvQX3kweqU4yzUbyaGnkk9p2tzrhYk",
@@ -8094,32 +7367,31 @@
      "exit_ts": 1798280693,
      "reason": "stop dinámico (30 % desde el máximo 2.4x)",
      "ret": 0.9245908817476418
-    }
-   ],
-   "copia": [
+    },
     {
-     "pair": "7HeMtGSp97saxPSD5umyz9cPQDA1KbVq9hhz6uv9xfSv",
-     "mint": "XX8ht4EjoNfadGnTWBtMb4em7ShAWiAGEqnvudYpump",
-     "name": "USOV",
-     "source": "copia",
-     "wallet": "H9SaZazTkfFYgqXoEYDzfQNVLnDLph7C65BB4vX9c9Sw",
-     "entry": 0.7894149659585985,
-     "qty": 12.667608838472994,
+     "pair": "2TV4QD4botGFxt36rpvqDEtbntbtQMqkYwKdb61RBkcp",
+     "mint": "682sRFsukJAPUA1uwy1rxK73HekBh9Fkrzrg5U59sTHr",
+     "name": "Freenet / SOL",
+     "source": "cazador",
+     "entry": 0.00043569150136071785,
+     "qty": 22952.019878213774,
      "cost_usd": 10.0,
-     "got_usd": 12.901959601984744,
-     "ts": 1796854751,
+     "got_usd": 4.341303752090618,
+     "ts": 1798284293,
      "half": false,
      "peak": 1.0,
-     "last": 1.05,
+     "last": 0.00019499681954755456,
      "stop": 0.5,
      "trail": 0.3,
      "hours": 24,
      "missing_since": null,
-     "exit": 1.05,
-     "exit_ts": 1797013450,
-     "reason": "plazo de 24 h",
-     "ret": 0.2901959601984745
-    },
+     "exit": 0.00019499681954755456,
+     "exit_ts": 1798284533,
+     "reason": "stop −50 %",
+     "ret": -0.5658696247909382
+    }
+   ],
+   "copia": [
     {
      "pair": "7XBeVNcKBKCynX1fGSR7Rh7qHmFZy8NVeH2CHbaUyVTL",
      "mint": "jQ7iK2Ge9zcpdW3k9DpUmmfpNZCQRUiEYGhtpwCpump",
@@ -10396,55 +9668,78 @@
      "exit_ts": 1798281593,
      "reason": "stop dinámico (30 % desde el máximo 16.5x)",
      "ret": 5.598052629260508
+    },
+    {
+     "pair": "2Yxms8T3dKG9t7AAfLPKEBvauMkjUvWV8Z8YUX2SbmAV",
+     "mint": "7hWN3WVfcFhk78FNujKaWdAGUC1DXaqbGvonFYMJEkQF",
+     "name": "USOV",
+     "source": "copia",
+     "wallet": "H9SaZazTkfFYgqXoEYDzfQNVLnDLph7C65BB4vX9c9Sw",
+     "entry": 1.6725541076995532e-05,
+     "qty": 298943.9909287627,
+     "cost_usd": 10.0,
+     "got_usd": 10.268511097241852,
+     "ts": 1798281233,
+     "half": true,
+     "peak": 2.7736763069665136,
+     "last": 5.019967644495213e-07,
+     "stop": 0.5,
+     "trail": 0.3,
+     "hours": 24,
+     "missing_since": null,
+     "exit": 5.019967644495213e-07,
+     "exit_ts": 1798286033,
+     "reason": "stop dinámico (30 % desde el máximo 2.8x)",
+     "ret": 0.02685110972418525
     }
    ]
   },
   "study": {
-   "ts": 1798271414,
-   "launches": 266,
+   "ts": 1798663972,
+   "launches": 287,
    "cost_side_pct": 3.0,
    "distribution": {
-    "n": 257,
+    "n": 278,
     "entry_min": 5,
-    "reach_2x": 14.8,
-    "reach_5x": 3.5,
-    "reach_10x": 0.8,
-    "reach_100x": 0.4,
-    "dead_24h": 14.4,
-    "below_entry_24h": 68.5
+    "reach_2x": 16.2,
+    "reach_5x": 4.7,
+    "reach_10x": 1.8,
+    "reach_100x": 0.7,
+    "dead_24h": 14.7,
+    "below_entry_24h": 68.3
    },
    "distribution_30": {
-    "n": 266,
+    "n": 287,
     "entry_min": 30,
-    "reach_2x": 6.4,
-    "reach_5x": 0.8,
-    "reach_10x": 0.8,
-    "reach_100x": 0.4,
-    "dead_24h": 4.1,
-    "below_entry_24h": 38.3
+    "reach_2x": 7.3,
+    "reach_5x": 1.4,
+    "reach_10x": 0.7,
+    "reach_100x": 0.3,
+    "dead_24h": 4.2,
+    "below_entry_24h": 38.7
    },
    "rule": {
     "entry_min": 5,
     "min_vol": 2000,
     "mom5": 0.0,
-    "runup_max": 10.0,
+    "runup_max": 3.0,
     "stop": 0.5,
     "trail": 0.3,
     "hours": 24
    },
    "in_sample": {
-    "n": 43,
-    "mean_pct": 29.39,
-    "win_rate": 53.5,
-    "lcb_pct": 16.66,
+    "n": 41,
+    "mean_pct": 30.45,
+    "win_rate": 53.7,
+    "lcb_pct": 17.39,
     "best_x": 3.84,
-    "median_pct": 4.4
+    "median_pct": 5.47
    },
    "out_of_sample": {
-    "n": 21,
-    "mean_pct": 14.68,
-    "win_rate": 38.1,
-    "lcb_pct": -10.24,
+    "n": 27,
+    "mean_pct": 22.07,
+    "win_rate": 37.0,
+    "lcb_pct": -0.34,
     "best_x": 5.54,
     "median_pct": -13.86
    },
@@ -10452,7 +9747,7 @@
    "note": "Ninguna regla demuestra ganar después de costes en datos no vistos: el cazador solo opera en simulado y en silencio, para seguir midiendo."
   },
   "copy": {
-   "ts": 1798271415,
+   "ts": 1798663972,
    "pools": 20,
    "observations": 531,
    "bots_excluded": 0,
@@ -10481,12 +9776,12 @@
  "data_health": {
   "data": {
    "name": "recolector de datos del cerebro",
-   "age_h": 0.0,
+   "age_h": 104.6,
    "max_h": 3
   },
   "data_launches": {
    "name": "recolector de lanzamientos",
-   "age_h": 0.0,
+   "age_h": 104.5,
    "max_h": 6
   }
  },
@@ -10494,6 +9789,6 @@
   "state": "versión rechazada (tests fallidos)",
   "current": "bb49516fd7a1391347860d739aae02d141359930",
   "applied_at": 1797310517,
-  "error": "FAILED tests/test_dashboard.py::test_stock_live_chart_with_entry_and_exit - A... | !!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!! | 1 failed, 28 passed in 23.28s"
+  "error": "FAILED tests/test_dashboard.py::test_stock_live_chart_with_entry_and_exit - A... | !!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!! | 1 failed, 28 passed in 22.14s"
  }
 }
